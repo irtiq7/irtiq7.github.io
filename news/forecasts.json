@@ -16817,6 +16817,846 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-11-23-machine-learning",
+   "made": "2026-11-23",
+   "resolves": "2026-12-07",
+   "kind": "term-spread",
+   "term": "machine learning",
+   "label": "Machine Learning",
+   "threshold": 1,
+   "p": 0.29,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"Machine Learning\", so far only in research coverage, reach a tech or business story by 2026-12-07?",
+   "context": {
+    "definition": {
+     "text": "Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalize to unseen data, and thus perform tasks without being explicitly programmed.",
+     "title": "Machine learning",
+     "url": "https://en.wikipedia.org/wiki/Machine_learning",
+     "source": "Wikipedia"
+    },
+    "mentions": {
+     "recent": 5,
+     "base_per_week": 1,
+     "ratio": 3.6,
+     "outlets": 3,
+     "by_category": {
+      "research": 5,
+      "tech": 0,
+      "business": 0
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "days": [
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23"
+     ],
+     "peak": {
+      "day": "2026-11-17",
+      "count": 2,
+      "share": 0.4
+     },
+     "first_seen": {
+      "research": "2026-10-05"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "26106b242d",
+      "title": "BuggyMLE: Scaling Machine Learning Engineering Difficulty with Bug Injection",
+      "url": "https://arxiv.org/abs/2611.25088",
+      "source": "arxiv-cs-ai",
+      "category": "research",
+      "published": "2026-11-20T05:00:00.000Z",
+      "summary": ""
+     },
+     {
+      "id": "606bae58bf",
+      "title": "Exploring Parkinson's Diagnosis Using Machine Learning Techniques",
+      "url": "https://arxiv.org/abs/2611.23248",
+      "source": "arxiv-cs-lg",
+      "category": "research",
+      "published": "2026-11-19T05:00:00.000Z",
+      "summary": ""
+     },
+     {
+      "id": "1ac3744caa",
+      "title": "Learning the language of machine learning",
+      "url": "https://news.mit.edu/2026/learning-language-of-machine-learning-jacob-andreas-1117",
+      "source": "mit-ai",
+      "category": "research",
+      "published": "2026-11-17T05:00:00.000Z",
+      "summary": "When deploying deep learning models in high-stakes scenarios, researchers would like to understand how they work. First, they are studying the science of large language models to understand the algorithms these models deploy as they learn a"
+     }
+    ],
+    "reasoning": {
+     "kind": "spread",
+     "backtest": {
+      "cases": 598,
+      "hits": 173,
+      "horizon_days": 14,
+      "rate": 0.29,
+      "prior": 0.25,
+      "p": 0.29
+     },
+     "final_p": 0.29
+    },
+    "resolution": "Counts distinct tech or business stories published 2026-11-24 to 2026-12-07 (UTC) whose headline contains \"machine learning\". One is enough for yes."
+   },
+   "inputs": {
+    "recent_7d": 5,
+    "base_per_week": 1
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-11-23-ipo",
+   "made": "2026-11-23",
+   "resolves": "2026-11-30",
+   "kind": "term-persistence",
+   "term": "ipo",
+   "label": "IPO",
+   "threshold": 35,
+   "p": 0.72,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"IPO\" be in at least 35 stories between 2026-11-24 and 2026-11-30?",
+   "context": {
+    "definition": null,
+    "mentions": {
+     "recent": 46,
+     "base_per_week": 19.5,
+     "ratio": 2.3,
+     "outlets": 9,
+     "by_category": {
+      "research": 0,
+      "tech": 8,
+      "business": 38
+     },
+     "daily": [
+      2,
+      2,
+      5,
+      4,
+      0,
+      0,
+      0,
+      8,
+      4,
+      1,
+      7,
+      0,
+      2,
+      4,
+      4,
+      6,
+      19,
+      9,
+      1,
+      5,
+      2
+     ],
+     "days": [
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23"
+     ],
+     "peak": {
+      "day": "2026-11-19",
+      "count": 19,
+      "share": 0.41
+     },
+     "first_seen": {
+      "business": "2026-10-04",
+      "tech": "2026-10-06"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "875dc79170",
+      "title": "Poland’s IPO Rush Builds as Defense Firms Join Listings Wave",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-23/poland-s-ipo-rush-builds-as-defense-firms-join-listings-wave",
+      "source": "bloomberg",
+      "category": "business",
+      "published": "2026-11-23T13:08:47.000Z",
+      "summary": "Poland’s IPO revival is gathering momentum, as companies tied to the country’s record military buildup bolster the listings pipeline."
+     },
+     {
+      "id": "04504f1c47",
+      "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
+      "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
+      "source": "techcrunch",
+      "category": "tech",
+      "published": "2026-11-23T01:25:53.000Z",
+      "summary": "When Notable Capital poured roughly 10% of the U.S. portion of its $1 billion-plus fund into Anthropic’s Series E, many limited partners were perplexed by the massive bet. GIC then made its first investment in Anthropic’s Series F, a round "
+     },
+     {
+      "id": "be824d35f3",
+      "title": "Exclusive-Like SpaceX, Anthropic ran an unusual IPO process, chafing some bankers",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivelike-spacex-anthropic-ran-an-unusual-ipo-process-chafing-some-bankers-5043898",
+      "source": "investing",
+      "category": "business",
+      "published": "2026-11-22T13:00:57.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 42,
+     "expected": 42,
+     "threshold": 35,
+     "model_p": 0.88,
+     "backtest": {
+      "cases": 8924,
+      "hits": 4476,
+      "origins": 38,
+      "horizon_days": 7,
+      "rate": 0.5,
+      "mean_model": 0.74,
+      "shift": -1.03
+     },
+     "final_p": 0.72
+    },
+    "resolution": "Counts distinct stories published 2026-11-24 to 2026-11-30 (UTC) whose headline contains \"ipo\", across the 32 sources this site reads. 35 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 46,
+    "base_per_week": 19.5,
+    "lambda": 42
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-11-23-middle-east",
+   "made": "2026-11-23",
+   "resolves": "2026-11-30",
+   "kind": "term-persistence",
+   "term": "middle east",
+   "label": "Middle East",
+   "threshold": 5,
+   "p": 0.48,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"Middle East\" be in at least 5 stories between 2026-11-24 and 2026-11-30?",
+   "context": {
+    "definition": {
+     "text": "The Middle East is a geo-political region that is generally defined as encompassing all of Egypt and all of West Asia except for the Caucasus. It roughly corresponds with what was historically referred to in Western Europe as the Near East, which was juxtaposed with the Far East.",
+     "title": "Middle East",
+     "url": "https://en.wikipedia.org/wiki/Middle_East",
+     "source": "Wikipedia"
+    },
+    "mentions": {
+     "recent": 7,
+     "base_per_week": 0.7,
+     "ratio": 6.3,
+     "outlets": 3,
+     "by_category": {
+      "research": 0,
+      "tech": 0,
+      "business": 7
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      2,
+      1,
+      0,
+      1
+     ],
+     "days": [
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23"
+     ],
+     "peak": {
+      "day": "2026-11-20",
+      "count": 2,
+      "share": 0.33
+     },
+     "first_seen": {
+      "business": "2026-09-30",
+      "tech": "2026-10-06"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "0e1ef746ff",
+      "title": "Oil Futures Start Week Lower as Middle East Flows Continue",
+      "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-risk-off-sentiment-c478ebdc?mod=rss_markets_main",
+      "source": "wsj",
+      "category": "business",
+      "published": "2026-11-23T14:56:00.000Z",
+      "summary": "Oil futures declined with the market focusing on adequate supply out of the Middle East despite continued attacks on shipping in the region."
+     },
+     {
+      "id": "009da9d050",
+      "title": "The 1982 War Still Haunts the Middle East",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-21/the-1982-war-still-haunts-the-middle-east-video",
+      "source": "bloomberg",
+      "category": "business",
+      "published": "2026-11-21T15:19:32.000Z",
+      "summary": ""
+     },
+     {
+      "id": "5382338fb5",
+      "title": "U.S. crude oil declines to $85 a barrel on recovering Middle East exports",
+      "url": "https://www.cnbc.com/2026/11/16/us-crude-oil-declines-to-87-a-barrel-on-recovering-middle-east-exports.html",
+      "source": "cnbc",
+      "category": "business",
+      "published": "2026-11-16T22:19:02.000Z",
+      "summary": "The bank believes Middle East supply to rise above its 2025 average as producers use ship-to-ship transfers and add pipeline capacity."
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 6.1,
+     "expected": 6,
+     "threshold": 5,
+     "model_p": 0.72,
+     "backtest": {
+      "cases": 8924,
+      "hits": 4476,
+      "origins": 38,
+      "horizon_days": 7,
+      "rate": 0.5,
+      "mean_model": 0.74,
+      "shift": -1.03
+     },
+     "final_p": 0.48
+    },
+    "resolution": "Counts distinct stories published 2026-11-24 to 2026-11-30 (UTC) whose headline contains \"middle east\", across the 32 sources this site reads. 5 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 7,
+    "base_per_week": 0.7,
+    "lambda": 6.1
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-11-23-nvidia-earnings",
+   "made": "2026-11-23",
+   "resolves": "2026-11-30",
+   "kind": "term-persistence",
+   "term": "nvidia earnings",
+   "label": "Nvidia Earnings",
+   "threshold": 5,
+   "p": 0.34,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"Nvidia Earnings\" be in at least 5 stories between 2026-11-24 and 2026-11-30?",
+   "context": {
+    "definition": null,
+    "mentions": {
+     "recent": 6,
+     "base_per_week": 0.7,
+     "ratio": 5.4,
+     "outlets": 3,
+     "by_category": {
+      "research": 0,
+      "tech": 0,
+      "business": 6
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      2,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "days": [
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23"
+     ],
+     "peak": {
+      "day": "2026-11-18",
+      "count": 4,
+      "share": 0.67
+     },
+     "first_seen": {
+      "business": "2026-11-13"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "178da9d5e7",
+      "title": "Nvidia Earnings Should Bring An End To The Market Correction",
+      "url": "https://seekingalpha.com/article/4969574-nvidia-earnings-should-bring-end-to-market-correction?source=feed_all_articles",
+      "source": "seeking-alpha",
+      "category": "business",
+      "published": "2026-11-18T13:57:03.000Z",
+      "summary": ""
+     },
+     {
+      "id": "c17f84ada9",
+      "title": "Stocks Rise After Nvidia Earnings; Xi Welcomes Trump",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-18/bloomberg-brief-11-18-2026-video",
+      "source": "bloomberg",
+      "category": "business",
+      "published": "2026-11-18T13:26:00.000Z",
+      "summary": ""
+     },
+     {
+      "id": "5e491b225a",
+      "title": "Nasdaq Futures Rise as Nvidia Earnings Calm AI Fears, Attention Turns to Anthropic",
+      "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-rally-as-nvidia-earnings-calm-ai-trade-fears-96f51546?mod=rss_markets_main",
+      "source": "wsj",
+      "category": "business",
+      "published": "2026-11-18T13:22:00.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 5.2,
+     "expected": 5,
+     "threshold": 5,
+     "model_p": 0.59,
+     "backtest": {
+      "cases": 8924,
+      "hits": 4476,
+      "origins": 38,
+      "horizon_days": 7,
+      "rate": 0.5,
+      "mean_model": 0.74,
+      "shift": -1.03
+     },
+     "final_p": 0.34
+    },
+    "resolution": "Counts distinct stories published 2026-11-24 to 2026-11-30 (UTC) whose headline contains \"nvidia earnings\", across the 32 sources this site reads. 5 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 6,
+    "base_per_week": 0.7,
+    "lambda": 5.2
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-11-23-theft-auto",
+   "made": "2026-11-23",
+   "resolves": "2026-11-30",
+   "kind": "term-persistence",
+   "term": "theft auto",
+   "label": "Grand Theft Auto",
+   "threshold": 6,
+   "p": 0.42,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"Grand Theft Auto\" be in at least 6 stories between 2026-11-24 and 2026-11-30?",
+   "context": {
+    "definition": {
+     "text": "Grand Theft Auto (GTA) is an action-adventure video game series created by the Scottish programmers David Jones and Mike Dailly at DMA Design, now known as Rockstar North. Later titles were developed under the oversight of brothers Dan and Sam Houser, Leslie Benzies and Aaron Garbut.",
+     "title": "Grand Theft Auto",
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+     "source": "Wikipedia"
+    },
+    "mentions": {
+     "recent": 8,
+     "base_per_week": 0,
+     "ratio": 17,
+     "outlets": 4,
+     "by_category": {
+      "research": 0,
+      "tech": 7,
+      "business": 1
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "days": [
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23"
+     ],
+     "peak": {
+      "day": "2026-11-18",
+      "count": 5,
+      "share": 0.63
+     },
+     "first_seen": {
+      "tech": "2026-11-18",
+      "business": "2026-11-18"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "7cad822521",
+      "title": "Tesla’s FSD v15 turns driving visuals into Grand Theft Auto",
+      "url": "https://www.theverge.com/transportation/1039919/tesla-fsd-v15-reality-view-gta-nhtsa-safety-rollout",
+      "source": "the-verge",
+      "category": "tech",
+      "published": "2026-11-23T14:12:28.000Z",
+      "summary": "Tesla has begun rolling out Full Self-Driving (Supervised) v15, calling it a ground-up overhaul of its end-to-end driver assist system. The third-person perspective renders buildings, crosswalks, pedestrians, and surrounding traffic with a "
+     },
+     {
+      "id": "aee7c90e22",
+      "title": "‘Grand Theft Auto 6’ Is a Perfect Game. Rushing Through It Would Be a Mistake",
+      "url": "https://www.wired.com/story/gta-vi-is-finally-out-dont-rush-it/",
+      "source": "wired",
+      "category": "tech",
+      "published": "2026-11-20T10:15:00.000Z",
+      "summary": ""
+     },
+     {
+      "id": "8aaffae923",
+      "title": "Grand Theft Auto 6 Launches To Rave Reviews—Over $1.5 Billion In Estimated Pre-Sales",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/11/18/grand-theft-auto-6-launches-to-rave-reviews-over-15-billion-in-estimated-pre-sales/",
+      "source": "forbes",
+      "category": "business",
+      "published": "2026-11-18T11:07:34.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 6.8,
+     "expected": 7,
+     "threshold": 6,
+     "model_p": 0.67,
+     "backtest": {
+      "cases": 8924,
+      "hits": 4476,
+      "origins": 38,
+      "horizon_days": 7,
+      "rate": 0.5,
+      "mean_model": 0.74,
+      "shift": -1.03
+     },
+     "final_p": 0.42
+    },
+    "resolution": "Counts distinct stories published 2026-11-24 to 2026-11-30 (UTC) whose headline contains \"theft auto\", across the 32 sources this site reads. 6 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 8,
+    "base_per_week": 0,
+    "lambda": 6.8
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-11-23-nasdaq-futures",
+   "made": "2026-11-23",
+   "resolves": "2026-11-30",
+   "kind": "term-persistence",
+   "term": "nasdaq futures",
+   "label": "Nasdaq Futures Rise",
+   "threshold": 4,
+   "p": 0.41,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"Nasdaq Futures Rise\" be in at least 4 stories between 2026-11-24 and 2026-11-30?",
+   "context": {
+    "definition": null,
+    "mentions": {
+     "recent": 5,
+     "base_per_week": 1.7,
+     "ratio": 2.5,
+     "outlets": 4,
+     "by_category": {
+      "research": 0,
+      "tech": 0,
+      "business": 5
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "days": [
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23"
+     ],
+     "peak": {
+      "day": "2026-11-17",
+      "count": 2,
+      "share": 0.4
+     },
+     "first_seen": {
+      "business": "2026-10-07"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "1bb2e3c8d6",
+      "title": "Nasdaq 100 futures slide as tech sell-off shows no signs of letting up",
+      "url": "https://www.investing.com/news/stock-market-news/wall-street-futures-fall-as-anthropic-debut-fails-to-revive-ai-trade-5040450",
+      "source": "investing",
+      "category": "business",
+      "published": "2026-11-20T13:51:10.000Z",
+      "summary": ""
+     },
+     {
+      "id": "f3484073ba",
+      "title": "Anthropic IPO Live: Nasdaq Futures Jump 2% Ahead Of Record Stock Debut",
+      "url": "https://www.forbes.com/sites/fionariley/2026/11/19/anthropic-ipo-live-nasdaq-futures-jump-2-ahead-of-record-stock-debut/",
+      "source": "forbes",
+      "category": "business",
+      "published": "2026-11-19T11:25:13.000Z",
+      "summary": ""
+     },
+     {
+      "id": "5e491b225a",
+      "title": "Nasdaq Futures Rise as Nvidia Earnings Calm AI Fears, Attention Turns to Anthropic",
+      "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-rally-as-nvidia-earnings-calm-ai-trade-fears-96f51546?mod=rss_markets_main",
+      "source": "wsj",
+      "category": "business",
+      "published": "2026-11-18T13:22:00.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 4.5,
+     "expected": 5,
+     "threshold": 4,
+     "model_p": 0.66,
+     "backtest": {
+      "cases": 8924,
+      "hits": 4476,
+      "origins": 38,
+      "horizon_days": 7,
+      "rate": 0.5,
+      "mean_model": 0.74,
+      "shift": -1.03
+     },
+     "final_p": 0.41
+    },
+    "resolution": "Counts distinct stories published 2026-11-24 to 2026-11-30 (UTC) whose headline contains \"nasdaq futures\", across the 32 sources this site reads. 4 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 5,
+    "base_per_week": 1.7,
+    "lambda": 4.5
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -16829,7 +17669,7 @@
    },
    "burst-persistence-v2": {
     "resolved": 19,
-    "open": 8,
+    "open": 14,
     "mean_brier": 0.204
    },
    "indicator-v1": {
@@ -16838,7 +17678,7 @@
     "mean_brier": 0.264
    }
   },
-  "open": 26,
+  "open": 32,
   "resolved": 73,
   "voided": 0,
   "mean_brier": 0.26,
