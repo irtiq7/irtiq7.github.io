@@ -12677,10 +12677,11 @@
     "resolution": "Counts papers submitted to arXiv from 2026-11-16 to 2026-11-22 (UTC) whose abstract matches the search. Yes if the count is above the average of the last 8 weeks. Papers cross-listed or withdrawn later are not recounted."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 3,
+   "brier": 0.212,
+   "log_score": 0.616,
+   "result_note": "The value was 3 against a bar of 5 (-2)."
   },
   {
    "id": "f-2026-11-12-us-jobless-claims",
@@ -14842,10 +14843,11 @@
     "resolution": "Uses the last value on or before 20 November 2026 (not older than four days) from Board of Governors of the Federal Reserve, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 1,
+   "observed": 6.8066,
+   "brier": 0.26,
+   "log_score": 0.713,
+   "result_note": "The value was 6.807, against 6.775 at the start (+0.032)."
   },
   {
    "id": "f-2026-11-17-arxiv-underwater",
@@ -15937,10 +15939,11 @@
     "resolution": "Uses the last value on or before 23 November 2026 (not older than four days) from Chicago Board Options Exchange, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 1,
+   "observed": 26.62,
+   "brier": 0.27,
+   "log_score": 0.734,
+   "result_note": "The value was 26.62, against 22.91 at the start (+3.71)."
   },
   {
    "id": "f-2026-11-19-us-stocks",
@@ -17657,6 +17660,663 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-11-24-usd-dkk",
+   "made": "2026-11-24",
+   "resolves": "2026-12-03",
+   "kind": "indicator",
+   "indicator": "usd-dkk",
+   "domain": "economy",
+   "label": "US dollar in Danish kroner",
+   "term": "usd-dkk",
+   "h_steps": 1,
+   "target_date": "2026-11-27",
+   "threshold": 6.8066,
+   "direction": "higher",
+   "p": 0.49,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the US dollar in Danish kroner close higher on 27 November 2026 than on 20 November 2026 (6.807)?",
+   "context": {
+    "measure": {
+     "why": "How many Danish kroner one US dollar buys. The krone is tied to the euro, so this moves with the euro–dollar rate. It matters for anyone paid in dollars and living in Denmark, or the other way round.",
+     "unit": "DKK per USD",
+     "source": {
+      "kind": "fred",
+      "series": "DEXDNUS",
+      "name": "Board of Governors of the Federal Reserve, via FRED",
+      "url": "https://fred.stlouisfed.org/series/DEXDNUS"
+     },
+     "lag": "daily, noon buying rate in New York",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-11-20",
+     "value": 6.8066
+    },
+    "history": [
+     {
+      "d": "2026-03-20",
+      "v": 6.4728
+     },
+     {
+      "d": "2026-03-27",
+      "v": 6.4867
+     },
+     {
+      "d": "2026-04-03",
+      "v": 6.4853
+     },
+     {
+      "d": "2026-04-10",
+      "v": 6.3741
+     },
+     {
+      "d": "2026-04-17",
+      "v": 6.332
+     },
+     {
+      "d": "2026-04-24",
+      "v": 6.3769
+     },
+     {
+      "d": "2026-05-01",
+      "v": 6.3568
+     },
+     {
+      "d": "2026-05-08",
+      "v": 6.3467
+     },
+     {
+      "d": "2026-05-15",
+      "v": 6.4279
+     },
+     {
+      "d": "2026-05-22",
+      "v": 6.4394
+     },
+     {
+      "d": "2026-05-29",
+      "v": 6.3992
+     },
+     {
+      "d": "2026-06-05",
+      "v": 6.4803
+     },
+     {
+      "d": "2026-06-12",
+      "v": 6.458
+     },
+     {
+      "d": "2026-06-19",
+      "v": 6.5163
+     },
+     {
+      "d": "2026-06-26",
+      "v": 6.554
+     },
+     {
+      "d": "2026-07-03",
+      "v": 6.5288
+     },
+     {
+      "d": "2026-07-10",
+      "v": 6.5348
+     },
+     {
+      "d": "2026-07-17",
+      "v": 6.534
+     },
+     {
+      "d": "2026-07-24",
+      "v": 6.5665
+     },
+     {
+      "d": "2026-07-31",
+      "v": 6.4886
+     },
+     {
+      "d": "2026-08-07",
+      "v": 6.4675
+     },
+     {
+      "d": "2026-08-14",
+      "v": 6.4549
+     },
+     {
+      "d": "2026-08-21",
+      "v": 6.3981
+     },
+     {
+      "d": "2026-08-28",
+      "v": 6.4445
+     },
+     {
+      "d": "2026-09-04",
+      "v": 6.4327
+     },
+     {
+      "d": "2026-09-11",
+      "v": 6.4417
+     },
+     {
+      "d": "2026-09-18",
+      "v": 6.5197
+     },
+     {
+      "d": "2026-09-25",
+      "v": 6.5575
+     },
+     {
+      "d": "2026-10-02",
+      "v": 6.6574
+     },
+     {
+      "d": "2026-10-09",
+      "v": 6.678
+     },
+     {
+      "d": "2026-10-16",
+      "v": 6.6554
+     },
+     {
+      "d": "2026-10-23",
+      "v": 6.6729
+     },
+     {
+      "d": "2026-10-30",
+      "v": 6.6946
+     },
+     {
+      "d": "2026-11-06",
+      "v": 6.7016
+     },
+     {
+      "d": "2026-11-13",
+      "v": 6.7751
+     },
+     {
+      "d": "2026-11-20",
+      "v": 6.8066
+     }
+    ],
+    "trend": {
+     "change": 0.2491,
+     "over": "8 weeks",
+     "high_52": 6.8066,
+     "low_52": 6.2832
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 2907,
+     "window_hits": null,
+     "model_p": 0.57,
+     "expected": 6.8173,
+     "sd": 0.0581,
+     "threshold": 6.8066,
+     "backtest": {
+      "n": 2887,
+      "ok": true,
+      "base": 0.49,
+      "brier_model": 0.256,
+      "brier_base": 0.25,
+      "skill": -0.026,
+      "hit_rate": 0.525
+     },
+     "weight": 0,
+     "base_rate": 0.49,
+     "final_p": 0.49
+    },
+    "resolution": "Uses the last value on or before 27 November 2026 (not older than four days) from Board of Governors of the Federal Reserve, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-11-24-us-vix",
+   "made": "2026-11-24",
+   "resolves": "2026-12-06",
+   "kind": "indicator",
+   "indicator": "us-vix",
+   "domain": "economy",
+   "label": "VIX volatility index",
+   "term": "us-vix",
+   "h_steps": 1,
+   "target_date": "2026-11-30",
+   "threshold": 26.62,
+   "direction": "higher",
+   "p": 0.48,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the VIX volatility index close higher on 30 November 2026 than on 23 November 2026 (26.62)?",
+   "context": {
+    "measure": {
+     "why": "The market's expected swing in US stocks over the next 30 days, drawn from option prices and often called the fear gauge. Low readings mean calm, spikes mean investors are paying for protection.",
+     "unit": "points",
+     "source": {
+      "kind": "fred",
+      "series": "VIXCLS",
+      "name": "Chicago Board Options Exchange, via FRED",
+      "url": "https://fred.stlouisfed.org/series/VIXCLS"
+     },
+     "lag": "daily close",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-11-23",
+     "value": 26.62
+    },
+    "history": [
+     {
+      "d": "2026-03-23",
+      "v": 26.15
+     },
+     {
+      "d": "2026-03-30",
+      "v": 30.61
+     },
+     {
+      "d": "2026-04-06",
+      "v": 24.17
+     },
+     {
+      "d": "2026-04-13",
+      "v": 19.12
+     },
+     {
+      "d": "2026-04-20",
+      "v": 18.87
+     },
+     {
+      "d": "2026-04-27",
+      "v": 18.02
+     },
+     {
+      "d": "2026-05-04",
+      "v": 18.29
+     },
+     {
+      "d": "2026-05-11",
+      "v": 18.38
+     },
+     {
+      "d": "2026-05-18",
+      "v": 17.82
+     },
+     {
+      "d": "2026-05-25",
+      "v": 16.59
+     },
+     {
+      "d": "2026-06-01",
+      "v": 16.05
+     },
+     {
+      "d": "2026-06-08",
+      "v": 18.92
+     },
+     {
+      "d": "2026-06-15",
+      "v": 16.2
+     },
+     {
+      "d": "2026-06-22",
+      "v": 17.28
+     },
+     {
+      "d": "2026-06-29",
+      "v": 17.65
+     },
+     {
+      "d": "2026-07-06",
+      "v": 15.57
+     },
+     {
+      "d": "2026-07-13",
+      "v": 17.16
+     },
+     {
+      "d": "2026-07-20",
+      "v": 18.65
+     },
+     {
+      "d": "2026-07-27",
+      "v": 18.67
+     },
+     {
+      "d": "2026-08-03",
+      "v": 15.86
+     },
+     {
+      "d": "2026-08-10",
+      "v": 15.46
+     },
+     {
+      "d": "2026-08-17",
+      "v": 15.19
+     },
+     {
+      "d": "2026-08-24",
+      "v": 15.85
+     },
+     {
+      "d": "2026-08-31",
+      "v": 14.92
+     },
+     {
+      "d": "2026-09-07",
+      "v": 15.3
+     },
+     {
+      "d": "2026-09-14",
+      "v": 17.1
+     },
+     {
+      "d": "2026-09-21",
+      "v": 14.87
+     },
+     {
+      "d": "2026-09-28",
+      "v": 16.07
+     },
+     {
+      "d": "2026-10-05",
+      "v": 15.52
+     },
+     {
+      "d": "2026-10-12",
+      "v": 15.21
+     },
+     {
+      "d": "2026-10-19",
+      "v": 18.44
+     },
+     {
+      "d": "2026-10-26",
+      "v": 18.39
+     },
+     {
+      "d": "2026-11-02",
+      "v": 21.15
+     },
+     {
+      "d": "2026-11-09",
+      "v": 19.92
+     },
+     {
+      "d": "2026-11-16",
+      "v": 22.91
+     },
+     {
+      "d": "2026-11-23",
+      "v": 26.62
+     }
+    ],
+    "trend": {
+     "change": 10.55,
+     "over": "8 weeks",
+     "high_52": 30.61,
+     "low_52": 14.08
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 1917,
+     "window_hits": null,
+     "model_p": 0.67,
+     "expected": 27.571,
+     "sd": 2.136,
+     "threshold": 26.62,
+     "backtest": {
+      "n": 1897,
+      "ok": true,
+      "base": 0.479,
+      "brier_model": 0.269,
+      "brier_base": 0.25,
+      "skill": -0.078,
+      "hit_rate": 0.425
+     },
+     "weight": 0,
+     "base_rate": 0.479,
+     "final_p": 0.48
+    },
+    "resolution": "Uses the last value on or before 30 November 2026 (not older than four days) from Chicago Board Options Exchange, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-11-24-arxiv-sound-localization",
+   "made": "2026-11-24",
+   "resolves": "2026-12-08",
+   "kind": "indicator",
+   "indicator": "arxiv-sound-localization",
+   "domain": "research",
+   "label": "arXiv papers on sound source localization",
+   "term": "arxiv-sound-localization",
+   "h_steps": 2,
+   "target_date": "2026-11-30",
+   "threshold": 4,
+   "direction": "above_avg",
+   "p": 0.44,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will arXiv receive more than 4 papers on sound source localization in the week starting 30 November 2026, the average of the last 8 weeks?",
+   "context": {
+    "measure": {
+     "why": "Papers submitted to arXiv in a week about locating sound sources or estimating direction of arrival, the field behind robot hearing and passive sonar.",
+     "unit": "papers",
+     "source": {
+      "kind": "arxiv",
+      "query": "(abs:\"sound source localization\" OR abs:\"acoustic localization\" OR abs:\"direction of arrival\")",
+      "name": "arXiv, by submission date",
+      "url": "https://arxiv.org/"
+     },
+     "lag": null,
+     "freq": "weekly"
+    },
+    "latest": {
+     "date": "2026-11-16",
+     "value": 3
+    },
+    "history": [
+     {
+      "d": "2026-03-16",
+      "v": 4
+     },
+     {
+      "d": "2026-03-23",
+      "v": 2
+     },
+     {
+      "d": "2026-03-30",
+      "v": 4
+     },
+     {
+      "d": "2026-04-06",
+      "v": 1
+     },
+     {
+      "d": "2026-04-13",
+      "v": 2
+     },
+     {
+      "d": "2026-04-20",
+      "v": 3
+     },
+     {
+      "d": "2026-04-27",
+      "v": 7
+     },
+     {
+      "d": "2026-05-04",
+      "v": 2
+     },
+     {
+      "d": "2026-05-11",
+      "v": 4
+     },
+     {
+      "d": "2026-05-18",
+      "v": 6
+     },
+     {
+      "d": "2026-05-25",
+      "v": 5
+     },
+     {
+      "d": "2026-06-01",
+      "v": 2
+     },
+     {
+      "d": "2026-06-08",
+      "v": 2
+     },
+     {
+      "d": "2026-06-15",
+      "v": 5
+     },
+     {
+      "d": "2026-06-22",
+      "v": 3
+     },
+     {
+      "d": "2026-06-29",
+      "v": 4
+     },
+     {
+      "d": "2026-07-06",
+      "v": 3
+     },
+     {
+      "d": "2026-07-13",
+      "v": 3
+     },
+     {
+      "d": "2026-07-20",
+      "v": 3
+     },
+     {
+      "d": "2026-07-27",
+      "v": 4
+     },
+     {
+      "d": "2026-08-03",
+      "v": 0
+     },
+     {
+      "d": "2026-08-10",
+      "v": 6
+     },
+     {
+      "d": "2026-08-17",
+      "v": 2
+     },
+     {
+      "d": "2026-08-24",
+      "v": 0
+     },
+     {
+      "d": "2026-08-31",
+      "v": 0
+     },
+     {
+      "d": "2026-09-07",
+      "v": 4
+     },
+     {
+      "d": "2026-09-14",
+      "v": 5
+     },
+     {
+      "d": "2026-09-21",
+      "v": 6
+     },
+     {
+      "d": "2026-09-28",
+      "v": 5
+     },
+     {
+      "d": "2026-10-05",
+      "v": 7
+     },
+     {
+      "d": "2026-10-12",
+      "v": 3
+     },
+     {
+      "d": "2026-10-19",
+      "v": 5
+     },
+     {
+      "d": "2026-10-26",
+      "v": 3
+     },
+     {
+      "d": "2026-11-02",
+      "v": 7
+     },
+     {
+      "d": "2026-11-09",
+      "v": 0
+     },
+     {
+      "d": "2026-11-16",
+      "v": 3
+     }
+    ],
+    "trend": {
+     "change": -3,
+     "over": "8 weeks",
+     "high_52": 7,
+     "low_52": 0
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "above_avg",
+     "k": 4,
+     "win": 8,
+     "h": 2,
+     "window_n": 65,
+     "window_hits": null,
+     "model_p": 0.36,
+     "expected": 3.1,
+     "sd": 2.6,
+     "threshold": 4,
+     "backtest": {
+      "n": 52,
+      "ok": true,
+      "base": 0.444,
+      "brier_model": 0.245,
+      "brier_base": 0.247,
+      "skill": 0.005,
+      "hit_rate": 0.615
+     },
+     "weight": 0.03,
+     "base_rate": 0.444,
+     "final_p": 0.44
+    },
+    "resolution": "Counts papers submitted to arXiv from 2026-11-30 to 2026-12-06 (UTC) whose abstract matches the search. Yes if the count is above the average of the last 8 weeks. Papers cross-listed or withdrawn later are not recounted."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -17673,18 +18333,18 @@
     "mean_brier": 0.204
    },
    "indicator-v1": {
-    "resolved": 39,
+    "resolved": 42,
     "open": 18,
-    "mean_brier": 0.264
+    "mean_brier": 0.262
    }
   },
   "open": 32,
-  "resolved": 73,
+  "resolved": 76,
   "voided": 0,
-  "mean_brier": 0.26,
+  "mean_brier": 0.259,
   "benchmark_brier": 0.25,
   "skill": -0.04,
-  "mean_log_score": 0.715,
+  "mean_log_score": 0.714,
   "calibration": [
    {
     "range": "0-34%",
@@ -17694,9 +18354,9 @@
    },
    {
     "range": "34-67%",
-    "n": 60,
-    "mean_p": 0.5,
-    "observed": 0.3
+    "n": 63,
+    "mean_p": 0.49,
+    "observed": 0.32
    },
    {
     "range": "67-100%",
