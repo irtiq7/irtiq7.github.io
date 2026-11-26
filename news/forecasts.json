@@ -16254,10 +16254,11 @@
     "resolution": "Uses the last value on or before 25 November 2026 (not older than four days) from S&P Dow Jones Indices, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 7201.09,
+   "brier": 0.372,
+   "log_score": 0.942,
+   "result_note": "The value was 7,201.09, against 7,323.63 at the start (-122.54)."
   },
   {
    "id": "f-2026-11-19-us-oil",
@@ -16473,10 +16474,11 @@
     "resolution": "Uses the last value on or before 24 November 2026 (not older than four days) from US Energy Information Administration, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 82.24,
+   "brier": 0.281,
+   "log_score": 0.755,
+   "result_note": "The value was 82.24, against 89.53 at the start (-7.29)."
   },
   {
    "id": "f-2026-11-20-us-10y-yield",
@@ -16692,10 +16694,11 @@
     "resolution": "Uses the last value on or before 25 November 2026 (not older than four days) from Board of Governors of the Federal Reserve, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 4.91,
+   "brier": 0.24,
+   "log_score": 0.673,
+   "result_note": "The value was 4.91, against 5.07 at the start (-0.16)."
   },
   {
    "id": "f-2026-11-20-us-mortgage",
@@ -18631,6 +18634,663 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-11-26-us-10y-yield",
+   "made": "2026-11-26",
+   "resolves": "2026-12-07",
+   "kind": "indicator",
+   "indicator": "us-10y-yield",
+   "domain": "economy",
+   "label": "US 10-year Treasury yield",
+   "term": "us-10y-yield",
+   "h_steps": 1,
+   "target_date": "2026-12-01",
+   "threshold": 4.91,
+   "direction": "higher",
+   "p": 0.48,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the US 10-year Treasury yield close higher on 1 December 2026 than on 24 November 2026 (4.91%)?",
+   "context": {
+    "measure": {
+     "why": "The yield on 10-year US government bonds, a benchmark for mortgage and company borrowing rates. Short-term moves are close to a coin flip, so these questions mostly teach how little can be predicted.",
+     "unit": "%",
+     "source": {
+      "kind": "fred",
+      "series": "DGS10",
+      "name": "Board of Governors of the Federal Reserve, via FRED",
+      "url": "https://fred.stlouisfed.org/series/DGS10"
+     },
+     "lag": "daily close",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-11-24",
+     "value": 4.91
+    },
+    "history": [
+     {
+      "d": "2026-03-24",
+      "v": 4.39
+     },
+     {
+      "d": "2026-03-31",
+      "v": 4.3
+     },
+     {
+      "d": "2026-04-07",
+      "v": 4.33
+     },
+     {
+      "d": "2026-04-14",
+      "v": 4.26
+     },
+     {
+      "d": "2026-04-21",
+      "v": 4.3
+     },
+     {
+      "d": "2026-04-28",
+      "v": 4.36
+     },
+     {
+      "d": "2026-05-05",
+      "v": 4.43
+     },
+     {
+      "d": "2026-05-12",
+      "v": 4.46
+     },
+     {
+      "d": "2026-05-19",
+      "v": 4.67
+     },
+     {
+      "d": "2026-05-26",
+      "v": 4.5
+     },
+     {
+      "d": "2026-06-02",
+      "v": 4.46
+     },
+     {
+      "d": "2026-06-09",
+      "v": 4.53
+     },
+     {
+      "d": "2026-06-16",
+      "v": 4.43
+     },
+     {
+      "d": "2026-06-23",
+      "v": 4.5
+     },
+     {
+      "d": "2026-06-30",
+      "v": 4.44
+     },
+     {
+      "d": "2026-07-07",
+      "v": 4.55
+     },
+     {
+      "d": "2026-07-14",
+      "v": 4.58
+     },
+     {
+      "d": "2026-07-21",
+      "v": 4.63
+     },
+     {
+      "d": "2026-07-28",
+      "v": 4.61
+     },
+     {
+      "d": "2026-08-04",
+      "v": 4.63
+     },
+     {
+      "d": "2026-08-11",
+      "v": 4.7
+     },
+     {
+      "d": "2026-08-18",
+      "v": 4.71
+     },
+     {
+      "d": "2026-08-25",
+      "v": 4.64
+     },
+     {
+      "d": "2026-09-01",
+      "v": 4.79
+     },
+     {
+      "d": "2026-09-08",
+      "v": 4.8
+     },
+     {
+      "d": "2026-09-15",
+      "v": 5
+     },
+     {
+      "d": "2026-09-22",
+      "v": 4.96
+     },
+     {
+      "d": "2026-09-29",
+      "v": 5.26
+     },
+     {
+      "d": "2026-10-06",
+      "v": 5.27
+     },
+     {
+      "d": "2026-10-13",
+      "v": 5.21
+     },
+     {
+      "d": "2026-10-20",
+      "v": 5.12
+     },
+     {
+      "d": "2026-10-27",
+      "v": 4.99
+     },
+     {
+      "d": "2026-11-03",
+      "v": 4.95
+     },
+     {
+      "d": "2026-11-10",
+      "v": 4.98
+     },
+     {
+      "d": "2026-11-17",
+      "v": 5.1
+     },
+     {
+      "d": "2026-11-24",
+      "v": 4.91
+     }
+    ],
+    "trend": {
+     "change": -0.35,
+     "over": "8 weeks",
+     "high_52": 5.27,
+     "low_52": 4.04
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 3379,
+     "window_hits": null,
+     "model_p": 0.38,
+     "expected": 4.885,
+     "sd": 0.098,
+     "threshold": 4.91,
+     "backtest": {
+      "n": 3359,
+      "ok": true,
+      "base": 0.483,
+      "brier_model": 0.257,
+      "brier_base": 0.25,
+      "skill": -0.03,
+      "hit_rate": 0.525
+     },
+     "weight": 0,
+     "base_rate": 0.483,
+     "final_p": 0.48
+    },
+    "resolution": "Uses the last value on or before 1 December 2026 (not older than four days) from Board of Governors of the Federal Reserve, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-11-26-us-stocks",
+   "made": "2026-11-26",
+   "resolves": "2026-12-07",
+   "kind": "indicator",
+   "indicator": "us-stocks",
+   "domain": "economy",
+   "label": "S&P 500 stock index",
+   "term": "us-stocks",
+   "h_steps": 1,
+   "target_date": "2026-12-01",
+   "threshold": 7201.09,
+   "direction": "higher",
+   "p": 0.61,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the S&P 500 stock index close higher on 1 December 2026 than on 24 November 2026 (7,201.09)?",
+   "context": {
+    "measure": {
+     "why": "An index of 500 large US companies, the usual shorthand for the stock market. These questions teach base rates: the index rises in more weeks than it falls, yet any single week is close to a coin flip.",
+     "unit": "points",
+     "source": {
+      "kind": "fred",
+      "series": "SP500",
+      "name": "S&P Dow Jones Indices, via FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+     },
+     "lag": "daily close",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-11-24",
+     "value": 7201.09
+    },
+    "history": [
+     {
+      "d": "2026-03-24",
+      "v": 6556.37
+     },
+     {
+      "d": "2026-03-31",
+      "v": 6528.52
+     },
+     {
+      "d": "2026-04-07",
+      "v": 6616.85
+     },
+     {
+      "d": "2026-04-14",
+      "v": 6967.38
+     },
+     {
+      "d": "2026-04-21",
+      "v": 7064.01
+     },
+     {
+      "d": "2026-04-28",
+      "v": 7138.8
+     },
+     {
+      "d": "2026-05-05",
+      "v": 7259.22
+     },
+     {
+      "d": "2026-05-12",
+      "v": 7400.96
+     },
+     {
+      "d": "2026-05-19",
+      "v": 7353.61
+     },
+     {
+      "d": "2026-05-26",
+      "v": 7519.12
+     },
+     {
+      "d": "2026-06-02",
+      "v": 7609.78
+     },
+     {
+      "d": "2026-06-09",
+      "v": 7386.65
+     },
+     {
+      "d": "2026-06-16",
+      "v": 7511.35
+     },
+     {
+      "d": "2026-06-23",
+      "v": 7365.46
+     },
+     {
+      "d": "2026-06-30",
+      "v": 7499.36
+     },
+     {
+      "d": "2026-07-07",
+      "v": 7503.85
+     },
+     {
+      "d": "2026-07-14",
+      "v": 7543.59
+     },
+     {
+      "d": "2026-07-21",
+      "v": 7509.2
+     },
+     {
+      "d": "2026-07-28",
+      "v": 7428.78
+     },
+     {
+      "d": "2026-08-04",
+      "v": 7736.52
+     },
+     {
+      "d": "2026-08-11",
+      "v": 7728.2
+     },
+     {
+      "d": "2026-08-18",
+      "v": 7691.76
+     },
+     {
+      "d": "2026-08-25",
+      "v": 7677.28
+     },
+     {
+      "d": "2026-09-01",
+      "v": 7631.47
+     },
+     {
+      "d": "2026-09-08",
+      "v": 7673.52
+     },
+     {
+      "d": "2026-09-15",
+      "v": 7585.73
+     },
+     {
+      "d": "2026-09-22",
+      "v": 7764.64
+     },
+     {
+      "d": "2026-09-29",
+      "v": 7670.84
+     },
+     {
+      "d": "2026-10-06",
+      "v": 7818.93
+     },
+     {
+      "d": "2026-10-13",
+      "v": 7805.45
+     },
+     {
+      "d": "2026-10-20",
+      "v": 7712.57
+     },
+     {
+      "d": "2026-10-27",
+      "v": 7722.6
+     },
+     {
+      "d": "2026-11-03",
+      "v": 7568.92
+     },
+     {
+      "d": "2026-11-10",
+      "v": 7520.93
+     },
+     {
+      "d": "2026-11-17",
+      "v": 7340.53
+     },
+     {
+      "d": "2026-11-24",
+      "v": 7201.09
+     }
+    ],
+    "trend": {
+     "change": -469.75,
+     "over": "8 weeks",
+     "high_52": 7818.93,
+     "low_52": 6528.52
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 514,
+     "window_hits": null,
+     "model_p": 0.32,
+     "expected": 7150.727,
+     "sd": 110.483,
+     "threshold": 7201.09,
+     "backtest": {
+      "n": 494,
+      "ok": true,
+      "base": 0.607,
+      "brier_model": 0.257,
+      "brier_base": 0.238,
+      "skill": -0.079,
+      "hit_rate": 0.555
+     },
+     "weight": 0,
+     "base_rate": 0.607,
+     "final_p": 0.61
+    },
+    "resolution": "Uses the last value on or before 1 December 2026 (not older than four days) from S&P Dow Jones Indices, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-11-26-us-oil",
+   "made": "2026-11-26",
+   "resolves": "2026-12-07",
+   "kind": "indicator",
+   "indicator": "us-oil",
+   "domain": "economy",
+   "label": "WTI crude oil price",
+   "term": "us-oil",
+   "h_steps": 1,
+   "target_date": "2026-12-01",
+   "threshold": 82.24,
+   "direction": "higher",
+   "p": 0.53,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the WTI crude oil price close higher on 1 December 2026 than on 24 November 2026 (82.24)?",
+   "context": {
+    "measure": {
+     "why": "The spot price of West Texas Intermediate crude oil, a benchmark for energy costs that feed into inflation and transport prices. Day-to-day moves are close to a coin flip.",
+     "unit": "USD per barrel",
+     "source": {
+      "kind": "fred",
+      "series": "DCOILWTICO",
+      "name": "US Energy Information Administration, via FRED",
+      "url": "https://fred.stlouisfed.org/series/DCOILWTICO"
+     },
+     "lag": "daily, with a short delay",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-11-24",
+     "value": 82.24
+    },
+    "history": [
+     {
+      "d": "2026-03-24",
+      "v": 93.18
+     },
+     {
+      "d": "2026-03-31",
+      "v": 102.86
+     },
+     {
+      "d": "2026-04-07",
+      "v": 114.58
+     },
+     {
+      "d": "2026-04-14",
+      "v": 93.07
+     },
+     {
+      "d": "2026-04-21",
+      "v": 93.64
+     },
+     {
+      "d": "2026-04-28",
+      "v": 103.45
+     },
+     {
+      "d": "2026-05-05",
+      "v": 105.66
+     },
+     {
+      "d": "2026-05-12",
+      "v": 105.78
+     },
+     {
+      "d": "2026-05-19",
+      "v": 112.09
+     },
+     {
+      "d": "2026-05-26",
+      "v": 97.63
+     },
+     {
+      "d": "2026-06-02",
+      "v": 97.47
+     },
+     {
+      "d": "2026-06-09",
+      "v": 91.9
+     },
+     {
+      "d": "2026-06-16",
+      "v": 79.8
+     },
+     {
+      "d": "2026-06-23",
+      "v": 74.62
+     },
+     {
+      "d": "2026-06-30",
+      "v": 70.56
+     },
+     {
+      "d": "2026-07-07",
+      "v": 71.53
+     },
+     {
+      "d": "2026-07-14",
+      "v": 80.44
+     },
+     {
+      "d": "2026-07-21",
+      "v": 86.04
+     },
+     {
+      "d": "2026-07-28",
+      "v": 80.91
+     },
+     {
+      "d": "2026-08-04",
+      "v": 77.33
+     },
+     {
+      "d": "2026-08-11",
+      "v": 84.77
+     },
+     {
+      "d": "2026-08-18",
+      "v": 86.48
+     },
+     {
+      "d": "2026-08-25",
+      "v": 83.9
+     },
+     {
+      "d": "2026-09-01",
+      "v": 91.48
+     },
+     {
+      "d": "2026-09-08",
+      "v": 94.21
+     },
+     {
+      "d": "2026-09-15",
+      "v": 107.02
+     },
+     {
+      "d": "2026-09-22",
+      "v": 96.41
+     },
+     {
+      "d": "2026-09-29",
+      "v": 96.16
+     },
+     {
+      "d": "2026-10-06",
+      "v": 96.24
+     },
+     {
+      "d": "2026-10-13",
+      "v": 95.39
+     },
+     {
+      "d": "2026-10-20",
+      "v": 107.89
+     },
+     {
+      "d": "2026-10-27",
+      "v": 103.37
+     },
+     {
+      "d": "2026-11-03",
+      "v": 99.64
+     },
+     {
+      "d": "2026-11-10",
+      "v": 89.62
+     },
+     {
+      "d": "2026-11-17",
+      "v": 89.53
+     },
+     {
+      "d": "2026-11-24",
+      "v": 82.24
+     }
+    ],
+    "trend": {
+     "change": -13.92,
+     "over": "8 weeks",
+     "high_52": 114.58,
+     "low_52": 55.44
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 2116,
+     "window_hits": null,
+     "model_p": 0.39,
+     "expected": 81.144,
+     "sd": 3.839,
+     "threshold": 82.24,
+     "backtest": {
+      "n": 2096,
+      "ok": true,
+      "base": 0.531,
+      "brier_model": 0.26,
+      "brier_base": 0.249,
+      "skill": -0.046,
+      "hit_rate": 0.501
+     },
+     "weight": 0,
+     "base_rate": 0.531,
+     "final_p": 0.53
+    },
+    "resolution": "Uses the last value on or before 1 December 2026 (not older than four days) from US Energy Information Administration, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -18647,18 +19307,18 @@
     "mean_brier": 0.211
    },
    "indicator-v1": {
-    "resolved": 43,
+    "resolved": 46,
     "open": 18,
-    "mean_brier": 0.261
+    "mean_brier": 0.263
    }
   },
   "open": 24,
-  "resolved": 85,
+  "resolved": 88,
   "voided": 0,
-  "mean_brier": 0.256,
+  "mean_brier": 0.257,
   "benchmark_brier": 0.25,
-  "skill": -0.02,
-  "mean_log_score": 0.706,
+  "skill": -0.03,
+  "mean_log_score": 0.709,
   "calibration": [
    {
     "range": "0-34%",
@@ -18668,9 +19328,9 @@
    },
    {
     "range": "34-67%",
-    "n": 70,
+    "n": 73,
     "mean_p": 0.49,
-    "observed": 0.3
+    "observed": 0.29
    },
    {
     "range": "67-100%",
