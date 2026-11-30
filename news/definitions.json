@@ -85,7 +85,7 @@
   "def": null
  },
  "ecb": {
-  "checked": "2026-11-02",
+  "checked": "2026-11-30",
   "def": null
  },
  "elizabeth holmes": {
@@ -163,6 +163,10 @@
  },
  "imf": {
   "checked": "2026-10-19",
+  "def": null
+ },
+ "interest rates": {
+  "checked": "2026-11-30",
   "def": null
  },
  "iphone": {

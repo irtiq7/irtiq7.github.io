@@ -8940,10 +8940,11 @@
     "resolution": "Uses the value for October 2026 as first shown by Statistics Denmark, table AUS08 (seasonally adjusted). Yes if it is higher than the starting figure after rounding to the reported precision. A tie is a no. Figures can be revised afterwards, and the first value shown is the one used."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 3.1,
+   "brier": 0.032,
+   "log_score": 0.198,
+   "result_note": "The value was 3.1, against 3.1 at the start (0)."
   },
   {
    "id": "f-2026-11-04-us-10y-yield",
@@ -19291,6 +19292,501 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-11-30-ecb",
+   "made": "2026-11-30",
+   "resolves": "2026-12-07",
+   "kind": "term-persistence",
+   "term": "ecb",
+   "label": "ECB",
+   "threshold": 5,
+   "p": 0.34,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"ECB\" be in at least 5 stories between 2026-12-01 and 2026-12-07?",
+   "context": {
+    "definition": null,
+    "mentions": {
+     "recent": 6,
+     "base_per_week": 1.2,
+     "ratio": 3.8,
+     "outlets": 4,
+     "by_category": {
+      "research": 0,
+      "tech": 0,
+      "business": 6
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      2,
+      0,
+      0,
+      0
+     ],
+     "days": [
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30"
+     ],
+     "peak": {
+      "day": "2026-11-26",
+      "count": 4,
+      "share": 0.67
+     },
+     "first_seen": {
+      "business": "2026-10-05"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "712782df86",
+      "title": "Hawkish ECB Minutes Reinforce Expectations Of A December Rate Hike",
+      "url": "https://seekingalpha.com/article/4972552-hawkish-ecb-minutes-reinforce-expectations-of-december-rate-hike?source=feed_all_articles",
+      "source": "seeking-alpha",
+      "category": "business",
+      "published": "2026-11-27T14:15:00.000Z",
+      "summary": ""
+     },
+     {
+      "id": "effe755380",
+      "title": "ECB Leadership Change Has No Material Impact on Euro",
+      "url": "https://www.wsj.com/finance/currencies/australia-dollars-weakness-to-extend-into-2027-0354864b?mod=rss_markets_main",
+      "source": "wsj",
+      "category": "business",
+      "published": "2026-11-27T10:49:00.000Z",
+      "summary": ""
+     },
+     {
+      "id": "33d0de8e25",
+      "title": "ECB turns to crisis veteran De Cos as new strains loom",
+      "url": "https://www.investing.com/news/economy-news/ecb-turns-to-crisis-veteran-de-cos-as-new-strains-loom-5052567",
+      "source": "investing",
+      "category": "business",
+      "published": "2026-11-26T15:00:41.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 5.3,
+     "expected": 5,
+     "threshold": 5,
+     "model_p": 0.61,
+     "backtest": {
+      "cases": 10588,
+      "hits": 5246,
+      "origins": 45,
+      "horizon_days": 7,
+      "rate": 0.5,
+      "mean_model": 0.74,
+      "shift": -1.08
+     },
+     "final_p": 0.34
+    },
+    "resolution": "Counts distinct stories published 2026-12-01 to 2026-12-07 (UTC) whose headline contains \"ecb\", across the 32 sources this site reads. 5 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 6,
+    "base_per_week": 1.2,
+    "lambda": 5.3
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-11-30-interest-rates",
+   "made": "2026-11-30",
+   "resolves": "2026-12-07",
+   "kind": "term-persistence",
+   "term": "interest rates",
+   "label": "interest rates",
+   "threshold": 4,
+   "p": 0.37,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"interest rates\" be in at least 4 stories between 2026-12-01 and 2026-12-07?",
+   "context": {
+    "definition": null,
+    "mentions": {
+     "recent": 5,
+     "base_per_week": 0.9,
+     "ratio": 3.9,
+     "outlets": 4,
+     "by_category": {
+      "research": 0,
+      "tech": 0,
+      "business": 5
+     },
+     "daily": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "days": [
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30"
+     ],
+     "peak": {
+      "day": "2026-11-25",
+      "count": 2,
+      "share": 0.4
+     },
+     "first_seen": {
+      "business": "2026-10-05"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "dbc42480b2",
+      "title": "Six Smart Financial Moves To Make As Interest Rates Shoot Up",
+      "url": "https://www.forbes.com/sites/baldwin/2026/11/27/six-smart-financial-moves-to-make-as--interest-rates-shoot-up/",
+      "source": "forbes",
+      "category": "business",
+      "published": "2026-11-27T21:48:59.000Z",
+      "summary": ""
+     },
+     {
+      "id": "34c711d61e",
+      "title": "A 10% cap on credit-card interest rates? Holiday shoppers shouldn’t bank on it.",
+      "url": "https://www.marketwatch.com/story/trump-is-open-to-capping-credit-card-interest-rates-but-holiday-shoppers-shouldnt-bank-on-it-yet-34260705?mod=mw_rss_topstories",
+      "source": "marketwatch",
+      "category": "business",
+      "published": "2026-11-27T12:29:00.000Z",
+      "summary": ""
+     },
+     {
+      "id": "2d6d98a95f",
+      "title": "How AI And Interest Rates Are Changing Corporate Credit Markets",
+      "url": "https://seekingalpha.com/article/4971925-how-ai-interest-rates-changing-corporate-credit-markets?source=feed_all_articles",
+      "source": "seeking-alpha",
+      "category": "business",
+      "published": "2026-11-25T15:20:00.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 4.4,
+     "expected": 4,
+     "threshold": 4,
+     "model_p": 0.64,
+     "backtest": {
+      "cases": 10588,
+      "hits": 5246,
+      "origins": 45,
+      "horizon_days": 7,
+      "rate": 0.5,
+      "mean_model": 0.74,
+      "shift": -1.08
+     },
+     "final_p": 0.37
+    },
+    "resolution": "Counts distinct stories published 2026-12-01 to 2026-12-07 (UTC) whose headline contains \"interest rates\", across the 32 sources this site reads. 4 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 5,
+    "base_per_week": 0.9,
+    "lambda": 4.4
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-11-30-dk-registered",
+   "made": "2026-11-30",
+   "resolves": "2026-12-11",
+   "kind": "indicator",
+   "indicator": "dk-registered",
+   "domain": "jobs",
+   "label": "Denmark unemployment rate (registered)",
+   "term": "dk-registered",
+   "h_steps": 1,
+   "target_date": "2026-11-01",
+   "threshold": 3.1,
+   "direction": "higher",
+   "p": 0.19,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the Denmark unemployment rate (registered) for November 2026 be higher than 3.1%?",
+   "context": {
+    "measure": {
+     "why": "Registered unemployed people as a share of the Danish labour force (gross unemployment), the figure Danish media and the government quote. It was about 3% in 2026. It is lower than the survey-based rate below because it counts only people registered as unemployed.",
+     "unit": "%",
+     "source": {
+      "kind": "statbank",
+      "table": "AUS08",
+      "name": "Statistics Denmark, table AUS08 (seasonally adjusted)",
+      "url": "https://www.statbank.dk/AUS08"
+     },
+     "lag": "published about a month after the month ends",
+     "freq": "monthly"
+    },
+    "latest": {
+     "date": "2026-10-01",
+     "value": 3.1
+    },
+    "history": [
+     {
+      "d": "2023-11-01",
+      "v": 2.8
+     },
+     {
+      "d": "2023-12-01",
+      "v": 2.9
+     },
+     {
+      "d": "2024-01-01",
+      "v": 2.9
+     },
+     {
+      "d": "2024-02-01",
+      "v": 2.8
+     },
+     {
+      "d": "2024-03-01",
+      "v": 2.8
+     },
+     {
+      "d": "2024-04-01",
+      "v": 2.9
+     },
+     {
+      "d": "2024-05-01",
+      "v": 2.9
+     },
+     {
+      "d": "2024-06-01",
+      "v": 2.9
+     },
+     {
+      "d": "2024-07-01",
+      "v": 2.9
+     },
+     {
+      "d": "2024-08-01",
+      "v": 2.9
+     },
+     {
+      "d": "2024-09-01",
+      "v": 2.9
+     },
+     {
+      "d": "2024-10-01",
+      "v": 2.9
+     },
+     {
+      "d": "2024-11-01",
+      "v": 2.9
+     },
+     {
+      "d": "2024-12-01",
+      "v": 2.9
+     },
+     {
+      "d": "2025-01-01",
+      "v": 2.8
+     },
+     {
+      "d": "2025-02-01",
+      "v": 2.8
+     },
+     {
+      "d": "2025-03-01",
+      "v": 2.9
+     },
+     {
+      "d": "2025-04-01",
+      "v": 2.8
+     },
+     {
+      "d": "2025-05-01",
+      "v": 2.8
+     },
+     {
+      "d": "2025-06-01",
+      "v": 2.9
+     },
+     {
+      "d": "2025-07-01",
+      "v": 2.9
+     },
+     {
+      "d": "2025-08-01",
+      "v": 2.9
+     },
+     {
+      "d": "2025-09-01",
+      "v": 2.9
+     },
+     {
+      "d": "2025-10-01",
+      "v": 2.9
+     },
+     {
+      "d": "2025-11-01",
+      "v": 2.9
+     },
+     {
+      "d": "2025-12-01",
+      "v": 2.9
+     },
+     {
+      "d": "2026-01-01",
+      "v": 2.9
+     },
+     {
+      "d": "2026-02-01",
+      "v": 3.1
+     },
+     {
+      "d": "2026-03-01",
+      "v": 3
+     },
+     {
+      "d": "2026-04-01",
+      "v": 3
+     },
+     {
+      "d": "2026-05-01",
+      "v": 3
+     },
+     {
+      "d": "2026-06-01",
+      "v": 3.1
+     },
+     {
+      "d": "2026-07-01",
+      "v": 3.1
+     },
+     {
+      "d": "2026-08-01",
+      "v": 3.1
+     },
+     {
+      "d": "2026-09-01",
+      "v": 3.1
+     },
+     {
+      "d": "2026-10-01",
+      "v": 3.1
+     }
+    ],
+    "trend": {
+     "change": 0.1,
+     "over": "6 months",
+     "high_52": 3.1,
+     "low_52": 2.5
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 230,
+     "window_hits": null,
+     "model_p": 0.05,
+     "expected": 3.11,
+     "sd": 0.03,
+     "threshold": 3.1,
+     "backtest": {
+      "n": 210,
+      "ok": true,
+      "base": 0.193,
+      "brier_model": 0.154,
+      "brier_base": 0.154,
+      "skill": 0,
+      "hit_rate": 0.829
+     },
+     "weight": 0,
+     "base_rate": 0.193,
+     "final_p": 0.19
+    },
+    "resolution": "Uses the value for November 2026 as first shown by Statistics Denmark, table AUS08 (seasonally adjusted). Yes if it is higher than the starting figure after rounding to the reported precision. A tie is a no. Figures can be revised afterwards, and the first value shown is the one used."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -19303,27 +19799,27 @@
    },
    "burst-persistence-v2": {
     "resolved": 27,
-    "open": 6,
+    "open": 8,
     "mean_brier": 0.211
    },
    "indicator-v1": {
-    "resolved": 46,
+    "resolved": 47,
     "open": 18,
-    "mean_brier": 0.263
+    "mean_brier": 0.258
    }
   },
-  "open": 24,
-  "resolved": 88,
+  "open": 26,
+  "resolved": 89,
   "voided": 0,
-  "mean_brier": 0.257,
+  "mean_brier": 0.255,
   "benchmark_brier": 0.25,
-  "skill": -0.03,
-  "mean_log_score": 0.709,
+  "skill": -0.02,
+  "mean_log_score": 0.703,
   "calibration": [
    {
     "range": "0-34%",
-    "n": 2,
-    "mean_p": 0.32,
+    "n": 3,
+    "mean_p": 0.27,
     "observed": 0
    },
    {
