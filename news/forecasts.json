@@ -6061,15 +6061,16 @@
     "resolution": "Uses the value for October 2026 as first shown by Eurostat (seasonally adjusted). Yes if it is higher than the starting figure after rounding to the reported precision. A tie is a no. Figures can be revised afterwards, and the first value shown is the one used."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null,
+   "outcome": 0,
+   "observed": 6.6,
+   "brier": 0.168,
+   "log_score": 0.528,
    "correction": {
     "date": "2026-11-03",
     "was": "Will the Denmark unemployment rate for October 2026 be higher than 6.8%?",
     "note": "The wording did not say which measure it refers to. It is the survey-based rate from Eurostat (6.8% in September 2026), not the registered rate that Danish media quote (3.1%). The probability, threshold, data source and resolution are unchanged."
-   }
+   },
+   "result_note": "The value was 6.6, against 6.8 at the start (-0.2)."
   },
   {
    "id": "f-2026-10-30-us-mortgage",
@@ -19346,10 +19347,11 @@
     "resolution": "Uses the last value on or before 1 December 2026 (not older than four days) from US Energy Information Administration, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 1,
+   "observed": 86.72,
+   "brier": 0.221,
+   "log_score": 0.635,
+   "result_note": "The value was 86.72, against 82.24 at the start (+4.48)."
   },
   {
    "id": "f-2026-11-30-ecb",
@@ -21597,6 +21599,444 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-12-03-dk-unemployment",
+   "made": "2026-12-03",
+   "resolves": "2026-12-11",
+   "kind": "indicator",
+   "indicator": "dk-unemployment",
+   "domain": "jobs",
+   "label": "Denmark unemployment rate (labour-force survey)",
+   "term": "dk-unemployment",
+   "h_steps": 1,
+   "target_date": "2026-11-01",
+   "threshold": 6.6,
+   "direction": "higher",
+   "p": 0.41,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the Denmark unemployment rate (labour-force survey) for November 2026 be higher than 6.6%?",
+   "context": {
+    "measure": {
+     "why": "The international (ILO) definition: people without work who are looking for it and available to start, measured from a survey and harmonised across countries by Eurostat. It is roughly twice the registered rate because it counts people who are not registered, such as many students, and it jumps around from month to month because it comes from a sample.",
+     "unit": "%",
+     "source": {
+      "kind": "eurostat",
+      "geo": "DK",
+      "name": "Eurostat (seasonally adjusted)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table?lang=en"
+     },
+     "lag": "published about six weeks after the month ends",
+     "freq": "monthly"
+    },
+    "latest": {
+     "date": "2026-10-01",
+     "value": 6.6
+    },
+    "history": [
+     {
+      "d": "2023-11-01",
+      "v": 5.9
+     },
+     {
+      "d": "2023-12-01",
+      "v": 6
+     },
+     {
+      "d": "2024-01-01",
+      "v": 5.9
+     },
+     {
+      "d": "2024-02-01",
+      "v": 5.7
+     },
+     {
+      "d": "2024-03-01",
+      "v": 5.8
+     },
+     {
+      "d": "2024-04-01",
+      "v": 5.8
+     },
+     {
+      "d": "2024-05-01",
+      "v": 6.1
+     },
+     {
+      "d": "2024-06-01",
+      "v": 6.2
+     },
+     {
+      "d": "2024-07-01",
+      "v": 6
+     },
+     {
+      "d": "2024-08-01",
+      "v": 6.3
+     },
+     {
+      "d": "2024-09-01",
+      "v": 6.7
+     },
+     {
+      "d": "2024-10-01",
+      "v": 5.8
+     },
+     {
+      "d": "2024-11-01",
+      "v": 6.8
+     },
+     {
+      "d": "2024-12-01",
+      "v": 7.2
+     },
+     {
+      "d": "2025-01-01",
+      "v": 6.6
+     },
+     {
+      "d": "2025-02-01",
+      "v": 5.4
+     },
+     {
+      "d": "2025-03-01",
+      "v": 7.1
+     },
+     {
+      "d": "2025-04-01",
+      "v": 6.8
+     },
+     {
+      "d": "2025-05-01",
+      "v": 5.3
+     },
+     {
+      "d": "2025-06-01",
+      "v": 6.7
+     },
+     {
+      "d": "2025-07-01",
+      "v": 6.5
+     },
+     {
+      "d": "2025-08-01",
+      "v": 6.5
+     },
+     {
+      "d": "2025-09-01",
+      "v": 6.3
+     },
+     {
+      "d": "2025-10-01",
+      "v": 6.8
+     },
+     {
+      "d": "2025-11-01",
+      "v": 6.6
+     },
+     {
+      "d": "2025-12-01",
+      "v": 6
+     },
+     {
+      "d": "2026-01-01",
+      "v": 7.1
+     },
+     {
+      "d": "2026-02-01",
+      "v": 7.2
+     },
+     {
+      "d": "2026-03-01",
+      "v": 6.7
+     },
+     {
+      "d": "2026-04-01",
+      "v": 7
+     },
+     {
+      "d": "2026-05-01",
+      "v": 6.9
+     },
+     {
+      "d": "2026-06-01",
+      "v": 6.6
+     },
+     {
+      "d": "2026-07-01",
+      "v": 6.6
+     },
+     {
+      "d": "2026-08-01",
+      "v": 5.7
+     },
+     {
+      "d": "2026-09-01",
+      "v": 6.7
+     },
+     {
+      "d": "2026-10-01",
+      "v": 6.6
+     }
+    ],
+    "trend": {
+     "change": -0.4,
+     "over": "6 months",
+     "high_52": 7.2,
+     "low_52": 4.3
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 338,
+     "window_hits": null,
+     "model_p": 0.42,
+     "expected": 6.57,
+     "sd": 0.42,
+     "threshold": 6.6,
+     "backtest": {
+      "n": 318,
+      "ok": true,
+      "base": 0.406,
+      "brier_model": 0.261,
+      "brier_base": 0.241,
+      "skill": -0.084,
+      "hit_rate": 0.516
+     },
+     "weight": 0,
+     "base_rate": 0.406,
+     "final_p": 0.41
+    },
+    "resolution": "Uses the value for November 2026 as first shown by Eurostat (seasonally adjusted). Yes if it is higher than the starting figure after rounding to the reported precision. A tie is a no. Figures can be revised afterwards, and the first value shown is the one used."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-03-us-oil",
+   "made": "2026-12-03",
+   "resolves": "2026-12-14",
+   "kind": "indicator",
+   "indicator": "us-oil",
+   "domain": "economy",
+   "label": "WTI crude oil price",
+   "term": "us-oil",
+   "h_steps": 1,
+   "target_date": "2026-12-08",
+   "threshold": 86.72,
+   "direction": "higher",
+   "p": 0.53,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the WTI crude oil price close higher on 8 December 2026 than on 1 December 2026 (86.72)?",
+   "context": {
+    "measure": {
+     "why": "The spot price of West Texas Intermediate crude oil, a benchmark for energy costs that feed into inflation and transport prices. Day-to-day moves are close to a coin flip.",
+     "unit": "USD per barrel",
+     "source": {
+      "kind": "fred",
+      "series": "DCOILWTICO",
+      "name": "US Energy Information Administration, via FRED",
+      "url": "https://fred.stlouisfed.org/series/DCOILWTICO"
+     },
+     "lag": "daily, with a short delay",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-12-01",
+     "value": 86.72
+    },
+    "history": [
+     {
+      "d": "2026-03-31",
+      "v": 102.86
+     },
+     {
+      "d": "2026-04-07",
+      "v": 114.58
+     },
+     {
+      "d": "2026-04-14",
+      "v": 93.07
+     },
+     {
+      "d": "2026-04-21",
+      "v": 93.64
+     },
+     {
+      "d": "2026-04-28",
+      "v": 103.45
+     },
+     {
+      "d": "2026-05-05",
+      "v": 105.66
+     },
+     {
+      "d": "2026-05-12",
+      "v": 105.78
+     },
+     {
+      "d": "2026-05-19",
+      "v": 112.09
+     },
+     {
+      "d": "2026-05-26",
+      "v": 97.63
+     },
+     {
+      "d": "2026-06-02",
+      "v": 97.47
+     },
+     {
+      "d": "2026-06-09",
+      "v": 91.9
+     },
+     {
+      "d": "2026-06-16",
+      "v": 79.8
+     },
+     {
+      "d": "2026-06-23",
+      "v": 74.62
+     },
+     {
+      "d": "2026-06-30",
+      "v": 70.56
+     },
+     {
+      "d": "2026-07-07",
+      "v": 71.53
+     },
+     {
+      "d": "2026-07-14",
+      "v": 80.44
+     },
+     {
+      "d": "2026-07-21",
+      "v": 86.04
+     },
+     {
+      "d": "2026-07-28",
+      "v": 80.91
+     },
+     {
+      "d": "2026-08-04",
+      "v": 77.33
+     },
+     {
+      "d": "2026-08-11",
+      "v": 84.77
+     },
+     {
+      "d": "2026-08-18",
+      "v": 86.48
+     },
+     {
+      "d": "2026-08-25",
+      "v": 83.9
+     },
+     {
+      "d": "2026-09-01",
+      "v": 91.48
+     },
+     {
+      "d": "2026-09-08",
+      "v": 94.21
+     },
+     {
+      "d": "2026-09-15",
+      "v": 107.02
+     },
+     {
+      "d": "2026-09-22",
+      "v": 96.41
+     },
+     {
+      "d": "2026-09-29",
+      "v": 96.16
+     },
+     {
+      "d": "2026-10-06",
+      "v": 96.24
+     },
+     {
+      "d": "2026-10-13",
+      "v": 95.39
+     },
+     {
+      "d": "2026-10-20",
+      "v": 107.89
+     },
+     {
+      "d": "2026-10-27",
+      "v": 103.37
+     },
+     {
+      "d": "2026-11-03",
+      "v": 99.64
+     },
+     {
+      "d": "2026-11-10",
+      "v": 89.62
+     },
+     {
+      "d": "2026-11-17",
+      "v": 89.53
+     },
+     {
+      "d": "2026-11-24",
+      "v": 82.24
+     },
+     {
+      "d": "2026-12-01",
+      "v": 86.72
+     }
+    ],
+    "trend": {
+     "change": -9.52,
+     "over": "8 weeks",
+     "high_52": 114.58,
+     "low_52": 55.44
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 2117,
+     "window_hits": null,
+     "model_p": 0.32,
+     "expected": 84.956,
+     "sd": 3.839,
+     "threshold": 86.72,
+     "backtest": {
+      "n": 2097,
+      "ok": true,
+      "base": 0.532,
+      "brier_model": 0.26,
+      "brier_base": 0.249,
+      "skill": -0.046,
+      "hit_rate": 0.501
+     },
+     "weight": 0,
+     "base_rate": 0.532,
+     "final_p": 0.53
+    },
+    "resolution": "Uses the last value on or before 8 December 2026 (not older than four days) from US Energy Information Administration, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -21613,18 +22053,18 @@
     "mean_brier": 0.216
    },
    "indicator-v1": {
-    "resolved": 55,
+    "resolved": 57,
     "open": 18,
-    "mean_brier": 0.25
+    "mean_brier": 0.248
    }
   },
   "open": 21,
-  "resolved": 102,
+  "resolved": 104,
   "voided": 0,
-  "mean_brier": 0.25,
+  "mean_brier": 0.249,
   "benchmark_brier": 0.25,
   "skill": 0,
-  "mean_log_score": 0.693,
+  "mean_log_score": 0.691,
   "calibration": [
    {
     "range": "0-34%",
@@ -21634,9 +22074,9 @@
    },
    {
     "range": "34-67%",
-    "n": 85,
+    "n": 87,
     "mean_p": 0.49,
-    "observed": 0.29
+    "observed": 0.3
    },
    {
     "range": "67-100%",
