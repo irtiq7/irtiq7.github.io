@@ -22477,6 +22477,855 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-12-07-warren-buffett",
+   "made": "2026-12-07",
+   "resolves": "2026-12-14",
+   "kind": "term-persistence",
+   "term": "warren buffett",
+   "label": "Warren Buffett",
+   "threshold": 23,
+   "p": 0.52,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"Warren Buffett\" be in at least 23 stories between 2026-12-08 and 2026-12-14?",
+   "context": {
+    "definition": {
+     "text": "Warren Edward Buffett was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. Buffett was dubbed one of the greatest investors of all time.",
+     "title": "Warren Buffett",
+     "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+     "source": "Wikipedia"
+    },
+    "mentions": {
+     "recent": 31,
+     "base_per_week": 0.3,
+     "ratio": 40.1,
+     "outlets": 7,
+     "by_category": {
+      "research": 0,
+      "tech": 0,
+      "business": 31
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      12,
+      9,
+      5,
+      0,
+      4,
+      1,
+      0
+     ],
+     "days": [
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07"
+     ],
+     "peak": {
+      "day": "2026-12-01",
+      "count": 12,
+      "share": 0.39
+     },
+     "first_seen": {
+      "business": "2026-10-19"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "5ee112f56b",
+      "title": "Did Warren Buffett Say It? Take Our Quiz",
+      "url": "https://www.wsj.com/finance/investing/warren-buffett-berkshire-hathaway-quotes-quiz-06468644?mod=rss_markets_main",
+      "source": "wsj",
+      "category": "business",
+      "published": "2026-12-06T00:00:00.000Z",
+      "summary": ""
+     },
+     {
+      "id": "31b2c934cd",
+      "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+      "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+      "source": "marketwatch",
+      "category": "business",
+      "published": "2026-12-05T13:24:00.000Z",
+      "summary": ""
+     },
+     {
+      "id": "b7a0cbb58b",
+      "title": "Warren Buffett and the triumph of the casino",
+      "url": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
+      "source": "ft",
+      "category": "business",
+      "published": "2026-12-05T05:00:56.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 26.4,
+     "expected": 26,
+     "threshold": 23,
+     "model_p": 0.77,
+     "backtest": {
+      "cases": 10792,
+      "hits": 5191,
+      "origins": 47,
+      "horizon_days": 7,
+      "rate": 0.48,
+      "mean_model": 0.74,
+      "shift": -1.14
+     },
+     "final_p": 0.52
+    },
+    "resolution": "Counts distinct stories published 2026-12-08 to 2026-12-14 (UTC) whose headline contains \"warren buffett\", across the 32 sources this site reads. 23 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 31,
+    "base_per_week": 0.3,
+    "lambda": 26.4
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-07-nsa",
+   "made": "2026-12-07",
+   "resolves": "2026-12-14",
+   "kind": "term-persistence",
+   "term": "nsa",
+   "label": "NSA",
+   "threshold": 4,
+   "p": 0.34,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"NSA\" be in at least 4 stories between 2026-12-08 and 2026-12-14?",
+   "context": {
+    "definition": null,
+    "mentions": {
+     "recent": 5,
+     "base_per_week": 0,
+     "ratio": 11,
+     "outlets": 4,
+     "by_category": {
+      "research": 0,
+      "tech": 4,
+      "business": 1
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      4,
+      0,
+      0,
+      0,
+      0
+     ],
+     "days": [
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07"
+     ],
+     "peak": {
+      "day": "2026-12-03",
+      "count": 4,
+      "share": 0.8
+     },
+     "first_seen": {
+      "tech": "2026-12-02",
+      "business": "2026-12-03"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "1574aa8c14",
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "source": "ars-technica",
+      "category": "tech",
+      "published": "2026-12-03T22:46:16.000Z",
+      "summary": ""
+     },
+     {
+      "id": "969efdda5b",
+      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+      "url": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+      "source": "wired",
+      "category": "tech",
+      "published": "2026-12-03T19:07:46.000Z",
+      "summary": ""
+     },
+     {
+      "id": "96551b876b",
+      "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
+      "url": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
+      "source": "ft",
+      "category": "business",
+      "published": "2026-12-03T17:08:20.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 4.3,
+     "expected": 4,
+     "threshold": 4,
+     "model_p": 0.61,
+     "backtest": {
+      "cases": 10792,
+      "hits": 5191,
+      "origins": 47,
+      "horizon_days": 7,
+      "rate": 0.48,
+      "mean_model": 0.74,
+      "shift": -1.14
+     },
+     "final_p": 0.34
+    },
+    "resolution": "Counts distinct stories published 2026-12-08 to 2026-12-14 (UTC) whose headline contains \"nsa\", across the 32 sources this site reads. 4 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 5,
+    "base_per_week": 0,
+    "lambda": 4.3
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-07-openai",
+   "made": "2026-12-07",
+   "resolves": "2026-12-14",
+   "kind": "term-persistence",
+   "term": "openai",
+   "label": "OpenAI",
+   "threshold": 18,
+   "p": 0.6,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"OpenAI\" be in at least 18 stories between 2026-12-08 and 2026-12-14?",
+   "context": {
+    "definition": {
+     "text": "OpenAI Group PBC is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California. It develops generative AI models, particularly its generative pre-trained transformer (GPT) series of large language models.",
+     "title": "OpenAI",
+     "url": "https://en.wikipedia.org/wiki/OpenAI",
+     "source": "Wikipedia"
+    },
+    "mentions": {
+     "recent": 24,
+     "base_per_week": 9.7,
+     "ratio": 2.4,
+     "outlets": 10,
+     "by_category": {
+      "research": 5,
+      "tech": 13,
+      "business": 6
+     },
+     "daily": [
+      3,
+      2,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      3,
+      0,
+      0,
+      1,
+      0,
+      1,
+      5,
+      3,
+      4,
+      4,
+      4,
+      0,
+      4
+     ],
+     "days": [
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07"
+     ],
+     "peak": {
+      "day": "2026-12-01",
+      "count": 5,
+      "share": 0.21
+     },
+     "first_seen": {
+      "business": "2026-10-09",
+      "tech": "2026-10-08",
+      "research": "2026-10-08"
+     },
+     "lag_days": 0
+    },
+    "examples": [
+     {
+      "id": "b76eb0a8aa",
+      "title": "I've Been Buying Oracle Despite Fears Over Its $300 Billion OpenAI Deal",
+      "url": "https://seekingalpha.com/article/4975472-ive-been-buying-oracle-despite-fears-over-its-openai-deal?source=feed_all_articles",
+      "source": "seeking-alpha",
+      "category": "business",
+      "published": "2026-12-07T16:42:24.000Z",
+      "summary": "Analyst’s Disclosure: I/we have a beneficial long position in the shares of ORCL either through stock ownership, options, or other derivatives. I am not receiving compensation for it (other than from Seeking Alpha). Seeking Alpha is not a l"
+     },
+     {
+      "id": "01fef3f406",
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "techcrunch",
+      "category": "tech",
+      "published": "2026-12-07T15:47:33.000Z",
+      "summary": "OpenAI asked federal courts on Monday to dismiss lawsuits stemming from the Tumbler Ridge school shooting, arguing that it had no legal duty to alert law enforcement to shooter Jesse Van Rootselaar’s interactions with ChatGPT or her crimina"
+     },
+     {
+      "id": "c9bec82651",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "source": "mit-tech-review",
+      "category": "tech",
+      "published": "2026-12-07T13:10:00.000Z",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak "
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 21.9,
+     "expected": 22,
+     "threshold": 18,
+     "model_p": 0.82,
+     "backtest": {
+      "cases": 10792,
+      "hits": 5191,
+      "origins": 47,
+      "horizon_days": 7,
+      "rate": 0.48,
+      "mean_model": 0.74,
+      "shift": -1.14
+     },
+     "final_p": 0.6
+    },
+    "resolution": "Counts distinct stories published 2026-12-08 to 2026-12-14 (UTC) whose headline contains \"openai\", across the 32 sources this site reads. 18 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 24,
+    "base_per_week": 9.7,
+    "lambda": 21.9
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-07-sec",
+   "made": "2026-12-07",
+   "resolves": "2026-12-14",
+   "kind": "term-persistence",
+   "term": "sec",
+   "label": "SEC",
+   "threshold": 5,
+   "p": 0.47,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"SEC\" be in at least 5 stories between 2026-12-08 and 2026-12-14?",
+   "context": {
+    "definition": null,
+    "mentions": {
+     "recent": 7,
+     "base_per_week": 1.4,
+     "ratio": 3.9,
+     "outlets": 5,
+     "by_category": {
+      "research": 0,
+      "tech": 1,
+      "business": 6
+     },
+     "daily": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      4,
+      2,
+      0,
+      0
+     ],
+     "days": [
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07"
+     ],
+     "peak": {
+      "day": "2026-12-04",
+      "count": 4,
+      "share": 0.57
+     },
+     "first_seen": {
+      "business": "2026-10-16",
+      "tech": "2026-10-27"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "465fb4d6e7",
+      "title": "Freedom Holding Corp. Rejects SEC Allegations and Will Defend Its Position in Court",
+      "url": "https://www.investing.com/news/company-news/freedom-holding-corp-rejects-sec-allegations-and-will-defend-its-position-in-court-5068953",
+      "source": "investing",
+      "category": "business",
+      "published": "2026-12-05T13:21:09.000Z",
+      "summary": ""
+     },
+     {
+      "id": "b60826091a",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "techcrunch",
+      "category": "tech",
+      "published": "2026-12-05T01:29:08.000Z",
+      "summary": ""
+     },
+     {
+      "id": "9f82a6c7da",
+      "title": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls",
+      "url": "https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58?mod=rss_markets_main",
+      "source": "wsj",
+      "category": "business",
+      "published": "2026-12-04T22:27:00.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 6.2,
+     "expected": 6,
+     "threshold": 5,
+     "model_p": 0.74,
+     "backtest": {
+      "cases": 10792,
+      "hits": 5191,
+      "origins": 47,
+      "horizon_days": 7,
+      "rate": 0.48,
+      "mean_model": 0.74,
+      "shift": -1.14
+     },
+     "final_p": 0.47
+    },
+    "resolution": "Counts distinct stories published 2026-12-08 to 2026-12-14 (UTC) whose headline contains \"sec\", across the 32 sources this site reads. 5 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 7,
+    "base_per_week": 1.4,
+    "lambda": 6.2
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-07-deep-learning",
+   "made": "2026-12-07",
+   "resolves": "2026-12-14",
+   "kind": "term-persistence",
+   "term": "deep learning",
+   "label": "deep learning",
+   "threshold": 4,
+   "p": 0.34,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"deep learning\" be in at least 4 stories between 2026-12-08 and 2026-12-14?",
+   "context": {
+    "definition": {
+     "text": "In machine learning, deep learning (DL) focuses on utilizing multilayered neural networks to perform tasks such as classification, regression, and representation learning. The field takes inspiration from biological neuroscience and revolves around stacking artificial neurons into layers and \"training\" them to process data.",
+     "title": "Deep learning",
+     "url": "https://en.wikipedia.org/wiki/Deep_learning",
+     "source": "Wikipedia"
+    },
+    "mentions": {
+     "recent": 5,
+     "base_per_week": 0.3,
+     "ratio": 7,
+     "outlets": 3,
+     "by_category": {
+      "research": 4,
+      "tech": 1,
+      "business": 0
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "days": [
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07"
+     ],
+     "peak": {
+      "day": "2026-12-01",
+      "count": 3,
+      "share": 0.6
+     },
+     "first_seen": {
+      "research": "2026-10-28",
+      "tech": "2026-12-05"
+     },
+     "lag_days": 38
+    },
+    "examples": [
+     {
+      "id": "eb2233a6d8",
+      "title": "Embedding Highly Localized Weather Conditions into Electricity Demand Forecasting through Deep Learning",
+      "url": "https://arxiv.org/abs/2612.06335",
+      "source": "arxiv-cs-lg",
+      "category": "research",
+      "published": "2026-12-07T05:00:00.000Z",
+      "summary": "Electricity demand is driven, in part, by heterogeneous local weather conditions, which are shifting under climate change. Here, we present a data-centric framework based in a novel deep learning fusion model to predict electricity demand a"
+     },
+     {
+      "id": "7be27e7fec",
+      "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+      "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+      "source": "marktechpost",
+      "category": "tech",
+      "published": "2026-12-05T15:18:20.000Z",
+      "summary": "Sakana AI has released HilbNets, a NeurIPS 2026 Spotlight paper. HilbNets is a geometric deep learning framework in which every point in space can carry an entire function. Benchmarks point x point y f(x): a time series f(y) after transport"
+     },
+     {
+      "id": "a58e99e498",
+      "title": "Deep Learning Transfer and Multimodal Evidence for Sonar UXO Classification",
+      "url": "https://arxiv.org/abs/2612.02203v1",
+      "source": "arxiv-underwater",
+      "category": "research",
+      "published": "2026-12-01T16:51:52.000Z",
+      "summary": "Sonar classification of unexploded ordnance (UXO) requires discrimination between hazardous targets and visually similar clutter under variable viewing conditions. Pretrained deep-learning representations were evaluated for transfer to sona"
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 4.3,
+     "expected": 4,
+     "threshold": 4,
+     "model_p": 0.62,
+     "backtest": {
+      "cases": 10792,
+      "hits": 5191,
+      "origins": 47,
+      "horizon_days": 7,
+      "rate": 0.48,
+      "mean_model": 0.74,
+      "shift": -1.14
+     },
+     "final_p": 0.34
+    },
+    "resolution": "Counts distinct stories published 2026-12-08 to 2026-12-14 (UTC) whose headline contains \"deep learning\", across the 32 sources this site reads. 4 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 5,
+    "base_per_week": 0.3,
+    "lambda": 4.3
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-07-open-weight",
+   "made": "2026-12-07",
+   "resolves": "2026-12-14",
+   "kind": "term-persistence",
+   "term": "open-weight",
+   "label": "open-weight",
+   "threshold": 4,
+   "p": 0.38,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"open-weight\" be in at least 4 stories between 2026-12-08 and 2026-12-14?",
+   "context": {
+    "definition": null,
+    "mentions": {
+     "recent": 5,
+     "base_per_week": 1.7,
+     "ratio": 2.5,
+     "outlets": 3,
+     "by_category": {
+      "research": 0,
+      "tech": 5,
+      "business": 0
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "days": [
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07"
+     ],
+     "peak": {
+      "day": "2026-12-01",
+      "count": 2,
+      "share": 0.4
+     },
+     "first_seen": {
+      "tech": "2026-10-14",
+      "research": "2026-10-15"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "29c0bcb090",
+      "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+      "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+      "source": "marktechpost",
+      "category": "tech",
+      "published": "2026-12-04T10:50:28.000Z",
+      "summary": "Alibaba’s Qwen team has released Qwen4-35B-A3B, the first open-weight model in the Qwen4 family. Qwen4-35B-A3B explainer | Marktechpost Alibaba Qwen · Open weights · Apache 2.0 How Qwen4-35B-A3B works 35B main parameters, 3B active per toke"
+     },
+     {
+      "id": "34c5bbb61c",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source": "techcrunch",
+      "category": "tech",
+      "published": "2026-12-01T17:45:00.000Z",
+      "summary": ""
+     },
+     {
+      "id": "a9c23dd0a0",
+      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "source": "wired",
+      "category": "tech",
+      "published": "2026-12-01T17:35:16.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 4.5,
+     "expected": 5,
+     "threshold": 4,
+     "model_p": 0.66,
+     "backtest": {
+      "cases": 10792,
+      "hits": 5191,
+      "origins": 47,
+      "horizon_days": 7,
+      "rate": 0.48,
+      "mean_model": 0.74,
+      "shift": -1.14
+     },
+     "final_p": 0.38
+    },
+    "resolution": "Counts distinct stories published 2026-12-08 to 2026-12-14 (UTC) whose headline contains \"open-weight\", across the 32 sources this site reads. 4 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 5,
+    "base_per_week": 1.7,
+    "lambda": 4.5
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -22489,7 +23338,7 @@
    },
    "burst-persistence-v2": {
     "resolved": 32,
-    "open": 3,
+    "open": 9,
     "mean_brier": 0.216
    },
    "indicator-v1": {
@@ -22498,7 +23347,7 @@
     "mean_brier": 0.246
    }
   },
-  "open": 21,
+  "open": 27,
   "resolved": 106,
   "voided": 0,
   "mean_brier": 0.247,

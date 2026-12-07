@@ -76,6 +76,15 @@
   "checked": "2026-11-09",
   "def": null
  },
+ "deep learning": {
+  "checked": "2026-12-07",
+  "def": {
+   "text": "In machine learning, deep learning (DL) focuses on utilizing multilayered neural networks to perform tasks such as classification, regression, and representation learning. The field takes inspiration from biological neuroscience and revolves around stacking artificial neurons into layers and \"training\" them to process data.",
+   "title": "Deep learning",
+   "url": "https://en.wikipedia.org/wiki/Deep_learning",
+   "source": "Wikipedia"
+  }
+ },
  "democratic sweep": {
   "checked": "2026-11-09",
   "def": null
@@ -247,6 +256,10 @@
   "checked": "2026-11-16",
   "def": null
  },
+ "nsa": {
+  "checked": "2026-12-07",
+  "def": null
+ },
  "nvidia earnings": {
   "checked": "2026-11-23",
   "def": null
@@ -269,6 +282,19 @@
    "source": "Wikipedia"
   }
  },
+ "open-weight": {
+  "checked": "2026-12-07",
+  "def": null
+ },
+ "openai": {
+  "checked": "2026-12-07",
+  "def": {
+   "text": "OpenAI Group PBC is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California. It develops generative AI models, particularly its generative pre-trained transformer (GPT) series of large language models.",
+   "title": "OpenAI",
+   "url": "https://en.wikipedia.org/wiki/OpenAI",
+   "source": "Wikipedia"
+  }
+ },
  "php": {
   "checked": "2026-10-26",
   "def": {
@@ -278,8 +304,21 @@
    "source": "Wikipedia"
   }
  },
+ "sec": {
+  "checked": "2026-12-07",
+  "def": null
+ },
  "touchscreen macbook": {
   "checked": "2026-11-02",
   "def": null
+ },
+ "warren buffett": {
+  "checked": "2026-12-07",
+  "def": {
+   "text": "Warren Edward Buffett was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. Buffett was dubbed one of the greatest investors of all time.",
+   "title": "Warren Buffett",
+   "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+   "source": "Wikipedia"
+  }
  }
 }
