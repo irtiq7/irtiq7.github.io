@@ -18471,10 +18471,11 @@
     "resolution": "Counts papers submitted to arXiv from 2026-11-30 to 2026-12-06 (UTC) whose abstract matches the search. Yes if the count is above the average of the last 8 weeks. Papers cross-listed or withdrawn later are not recounted."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 1,
+   "brier": 0.194,
+   "log_score": 0.58,
+   "result_note": "The value was 1 against a bar of 4 (-3)."
   },
   {
    "id": "f-2026-11-25-us-jobless-claims",
@@ -20283,10 +20284,11 @@
     "resolution": "Uses the last value on or before 7 December 2026 (not older than four days) from Board of Governors of the Federal Reserve, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 1,
+   "observed": 5.01,
+   "brier": 0.27,
+   "log_score": 0.734,
+   "result_note": "The value was 5.01, against 4.93 at the start (+0.08)."
   },
   {
    "id": "f-2026-12-02-us-stocks",
@@ -20502,10 +20504,11 @@
     "resolution": "Uses the last value on or before 7 December 2026 (not older than four days) from S&P Dow Jones Indices, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 7222.54,
+   "brier": 0.36,
+   "log_score": 0.916,
+   "result_note": "The value was 7,222.54, against 7,344.73 at the start (-122.19)."
   },
   {
    "id": "f-2026-12-02-usd-dkk",
@@ -20940,10 +20943,11 @@
     "resolution": "Uses the last value on or before 7 December 2026 (not older than four days) from Chicago Board Options Exchange, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 1,
+   "observed": 23.26,
+   "brier": 0.27,
+   "log_score": 0.734,
+   "result_note": "The value was 23.26, against 21.96 at the start (+1.3)."
   },
   {
    "id": "f-2026-12-02-arxiv-underwater",
@@ -23326,6 +23330,882 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-12-08-us-10y-yield",
+   "made": "2026-12-08",
+   "resolves": "2026-12-17",
+   "kind": "indicator",
+   "indicator": "us-10y-yield",
+   "domain": "economy",
+   "label": "US 10-year Treasury yield",
+   "term": "us-10y-yield",
+   "h_steps": 1,
+   "target_date": "2026-12-11",
+   "threshold": 5.01,
+   "direction": "higher",
+   "p": 0.48,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the US 10-year Treasury yield close higher on 11 December 2026 than on 4 December 2026 (5.01%)?",
+   "context": {
+    "measure": {
+     "why": "The yield on 10-year US government bonds, a benchmark for mortgage and company borrowing rates. Short-term moves are close to a coin flip, so these questions mostly teach how little can be predicted.",
+     "unit": "%",
+     "source": {
+      "kind": "fred",
+      "series": "DGS10",
+      "name": "Board of Governors of the Federal Reserve, via FRED",
+      "url": "https://fred.stlouisfed.org/series/DGS10"
+     },
+     "lag": "daily close",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-12-04",
+     "value": 5.01
+    },
+    "history": [
+     {
+      "d": "2026-04-03",
+      "v": 4.35
+     },
+     {
+      "d": "2026-04-10",
+      "v": 4.31
+     },
+     {
+      "d": "2026-04-17",
+      "v": 4.26
+     },
+     {
+      "d": "2026-04-24",
+      "v": 4.31
+     },
+     {
+      "d": "2026-05-01",
+      "v": 4.39
+     },
+     {
+      "d": "2026-05-08",
+      "v": 4.38
+     },
+     {
+      "d": "2026-05-15",
+      "v": 4.59
+     },
+     {
+      "d": "2026-05-22",
+      "v": 4.56
+     },
+     {
+      "d": "2026-05-29",
+      "v": 4.45
+     },
+     {
+      "d": "2026-06-05",
+      "v": 4.55
+     },
+     {
+      "d": "2026-06-12",
+      "v": 4.48
+     },
+     {
+      "d": "2026-06-19",
+      "v": 4.46
+     },
+     {
+      "d": "2026-06-26",
+      "v": 4.38
+     },
+     {
+      "d": "2026-07-03",
+      "v": 4.49
+     },
+     {
+      "d": "2026-07-10",
+      "v": 4.56
+     },
+     {
+      "d": "2026-07-17",
+      "v": 4.55
+     },
+     {
+      "d": "2026-07-24",
+      "v": 4.69
+     },
+     {
+      "d": "2026-07-31",
+      "v": 4.75
+     },
+     {
+      "d": "2026-08-07",
+      "v": 4.65
+     },
+     {
+      "d": "2026-08-14",
+      "v": 4.68
+     },
+     {
+      "d": "2026-08-21",
+      "v": 4.74
+     },
+     {
+      "d": "2026-08-28",
+      "v": 4.73
+     },
+     {
+      "d": "2026-09-04",
+      "v": 4.78
+     },
+     {
+      "d": "2026-09-11",
+      "v": 4.96
+     },
+     {
+      "d": "2026-09-18",
+      "v": 5.01
+     },
+     {
+      "d": "2026-09-25",
+      "v": 5.17
+     },
+     {
+      "d": "2026-10-02",
+      "v": 5.28
+     },
+     {
+      "d": "2026-10-09",
+      "v": 5.24
+     },
+     {
+      "d": "2026-10-16",
+      "v": 5.09
+     },
+     {
+      "d": "2026-10-23",
+      "v": 5
+     },
+     {
+      "d": "2026-10-30",
+      "v": 4.94
+     },
+     {
+      "d": "2026-11-06",
+      "v": 4.86
+     },
+     {
+      "d": "2026-11-13",
+      "v": 5.15
+     },
+     {
+      "d": "2026-11-20",
+      "v": 4.92
+     },
+     {
+      "d": "2026-11-27",
+      "v": 4.94
+     },
+     {
+      "d": "2026-12-04",
+      "v": 5.01
+     }
+    ],
+    "trend": {
+     "change": -0.23,
+     "over": "8 weeks",
+     "high_52": 5.28,
+     "low_52": 3.97
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 3380,
+     "window_hits": null,
+     "model_p": 0.48,
+     "expected": 5.011,
+     "sd": 0.106,
+     "threshold": 5.01,
+     "backtest": {
+      "n": 3360,
+      "ok": true,
+      "base": 0.477,
+      "brier_model": 0.256,
+      "brier_base": 0.249,
+      "skill": -0.028,
+      "hit_rate": 0.53
+     },
+     "weight": 0,
+     "base_rate": 0.477,
+     "final_p": 0.48
+    },
+    "resolution": "Uses the last value on or before 11 December 2026 (not older than four days) from Board of Governors of the Federal Reserve, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-08-us-stocks",
+   "made": "2026-12-08",
+   "resolves": "2026-12-20",
+   "kind": "indicator",
+   "indicator": "us-stocks",
+   "domain": "economy",
+   "label": "S&P 500 stock index",
+   "term": "us-stocks",
+   "h_steps": 1,
+   "target_date": "2026-12-14",
+   "threshold": 7222.54,
+   "direction": "higher",
+   "p": 0.6,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the S&P 500 stock index close higher on 14 December 2026 than on 7 December 2026 (7,222.54)?",
+   "context": {
+    "measure": {
+     "why": "An index of 500 large US companies, the usual shorthand for the stock market. These questions teach base rates: the index rises in more weeks than it falls, yet any single week is close to a coin flip.",
+     "unit": "points",
+     "source": {
+      "kind": "fred",
+      "series": "SP500",
+      "name": "S&P Dow Jones Indices, via FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+     },
+     "lag": "daily close",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-12-07",
+     "value": 7222.54
+    },
+    "history": [
+     {
+      "d": "2026-04-06",
+      "v": 6611.83
+     },
+     {
+      "d": "2026-04-13",
+      "v": 6886.24
+     },
+     {
+      "d": "2026-04-20",
+      "v": 7109.14
+     },
+     {
+      "d": "2026-04-27",
+      "v": 7173.91
+     },
+     {
+      "d": "2026-05-04",
+      "v": 7200.75
+     },
+     {
+      "d": "2026-05-11",
+      "v": 7412.84
+     },
+     {
+      "d": "2026-05-18",
+      "v": 7403.05
+     },
+     {
+      "d": "2026-05-25",
+      "v": 7473.47
+     },
+     {
+      "d": "2026-06-01",
+      "v": 7599.96
+     },
+     {
+      "d": "2026-06-08",
+      "v": 7405.73
+     },
+     {
+      "d": "2026-06-15",
+      "v": 7554.29
+     },
+     {
+      "d": "2026-06-22",
+      "v": 7472.79
+     },
+     {
+      "d": "2026-06-29",
+      "v": 7440.43
+     },
+     {
+      "d": "2026-07-06",
+      "v": 7537.43
+     },
+     {
+      "d": "2026-07-13",
+      "v": 7515.34
+     },
+     {
+      "d": "2026-07-20",
+      "v": 7443.28
+     },
+     {
+      "d": "2026-07-27",
+      "v": 7413.18
+     },
+     {
+      "d": "2026-08-03",
+      "v": 7600.5
+     },
+     {
+      "d": "2026-08-10",
+      "v": 7753.11
+     },
+     {
+      "d": "2026-08-17",
+      "v": 7745.06
+     },
+     {
+      "d": "2026-08-24",
+      "v": 7652.86
+     },
+     {
+      "d": "2026-08-31",
+      "v": 7686.14
+     },
+     {
+      "d": "2026-09-07",
+      "v": 7718.6
+     },
+     {
+      "d": "2026-09-14",
+      "v": 7619.98
+     },
+     {
+      "d": "2026-09-21",
+      "v": 7764.7
+     },
+     {
+      "d": "2026-09-28",
+      "v": 7683.69
+     },
+     {
+      "d": "2026-10-05",
+      "v": 7773.95
+     },
+     {
+      "d": "2026-10-12",
+      "v": 7807.24
+     },
+     {
+      "d": "2026-10-19",
+      "v": 7690.73
+     },
+     {
+      "d": "2026-10-26",
+      "v": 7676.77
+     },
+     {
+      "d": "2026-11-02",
+      "v": 7541.4
+     },
+     {
+      "d": "2026-11-09",
+      "v": 7549.94
+     },
+     {
+      "d": "2026-11-16",
+      "v": 7416.59
+     },
+     {
+      "d": "2026-11-23",
+      "v": 7237.17
+     },
+     {
+      "d": "2026-11-30",
+      "v": 7344.73
+     },
+     {
+      "d": "2026-12-07",
+      "v": 7222.54
+     }
+    ],
+    "trend": {
+     "change": -584.7,
+     "over": "8 weeks",
+     "high_52": 7807.24,
+     "low_52": 6343.72
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 514,
+     "window_hits": null,
+     "model_p": 0.36,
+     "expected": 7184.688,
+     "sd": 106.794,
+     "threshold": 7222.54,
+     "backtest": {
+      "n": 494,
+      "ok": true,
+      "base": 0.597,
+      "brier_model": 0.26,
+      "brier_base": 0.241,
+      "skill": -0.081,
+      "hit_rate": 0.54
+     },
+     "weight": 0,
+     "base_rate": 0.597,
+     "final_p": 0.6
+    },
+    "resolution": "Uses the last value on or before 14 December 2026 (not older than four days) from S&P Dow Jones Indices, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-08-us-vix",
+   "made": "2026-12-08",
+   "resolves": "2026-12-20",
+   "kind": "indicator",
+   "indicator": "us-vix",
+   "domain": "economy",
+   "label": "VIX volatility index",
+   "term": "us-vix",
+   "h_steps": 1,
+   "target_date": "2026-12-14",
+   "threshold": 23.26,
+   "direction": "higher",
+   "p": 0.48,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the VIX volatility index close higher on 14 December 2026 than on 7 December 2026 (23.26)?",
+   "context": {
+    "measure": {
+     "why": "The market's expected swing in US stocks over the next 30 days, drawn from option prices and often called the fear gauge. Low readings mean calm, spikes mean investors are paying for protection.",
+     "unit": "points",
+     "source": {
+      "kind": "fred",
+      "series": "VIXCLS",
+      "name": "Chicago Board Options Exchange, via FRED",
+      "url": "https://fred.stlouisfed.org/series/VIXCLS"
+     },
+     "lag": "daily close",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-12-07",
+     "value": 23.26
+    },
+    "history": [
+     {
+      "d": "2026-04-06",
+      "v": 24.17
+     },
+     {
+      "d": "2026-04-13",
+      "v": 19.12
+     },
+     {
+      "d": "2026-04-20",
+      "v": 18.87
+     },
+     {
+      "d": "2026-04-27",
+      "v": 18.02
+     },
+     {
+      "d": "2026-05-04",
+      "v": 18.29
+     },
+     {
+      "d": "2026-05-11",
+      "v": 18.38
+     },
+     {
+      "d": "2026-05-18",
+      "v": 17.82
+     },
+     {
+      "d": "2026-05-25",
+      "v": 16.59
+     },
+     {
+      "d": "2026-06-01",
+      "v": 16.05
+     },
+     {
+      "d": "2026-06-08",
+      "v": 18.92
+     },
+     {
+      "d": "2026-06-15",
+      "v": 16.2
+     },
+     {
+      "d": "2026-06-22",
+      "v": 17.28
+     },
+     {
+      "d": "2026-06-29",
+      "v": 17.65
+     },
+     {
+      "d": "2026-07-06",
+      "v": 15.57
+     },
+     {
+      "d": "2026-07-13",
+      "v": 17.16
+     },
+     {
+      "d": "2026-07-20",
+      "v": 18.65
+     },
+     {
+      "d": "2026-07-27",
+      "v": 18.67
+     },
+     {
+      "d": "2026-08-03",
+      "v": 15.86
+     },
+     {
+      "d": "2026-08-10",
+      "v": 15.46
+     },
+     {
+      "d": "2026-08-17",
+      "v": 15.19
+     },
+     {
+      "d": "2026-08-24",
+      "v": 15.85
+     },
+     {
+      "d": "2026-08-31",
+      "v": 14.92
+     },
+     {
+      "d": "2026-09-07",
+      "v": 15.3
+     },
+     {
+      "d": "2026-09-14",
+      "v": 17.1
+     },
+     {
+      "d": "2026-09-21",
+      "v": 14.87
+     },
+     {
+      "d": "2026-09-28",
+      "v": 16.07
+     },
+     {
+      "d": "2026-10-05",
+      "v": 15.52
+     },
+     {
+      "d": "2026-10-12",
+      "v": 15.21
+     },
+     {
+      "d": "2026-10-19",
+      "v": 18.44
+     },
+     {
+      "d": "2026-10-26",
+      "v": 18.39
+     },
+     {
+      "d": "2026-11-02",
+      "v": 21.15
+     },
+     {
+      "d": "2026-11-09",
+      "v": 19.92
+     },
+     {
+      "d": "2026-11-16",
+      "v": 22.91
+     },
+     {
+      "d": "2026-11-23",
+      "v": 26.62
+     },
+     {
+      "d": "2026-11-30",
+      "v": 21.85
+     },
+     {
+      "d": "2026-12-07",
+      "v": 23.26
+     }
+    ],
+    "trend": {
+     "change": 8.05,
+     "over": "8 weeks",
+     "high_52": 30.61,
+     "low_52": 14.08
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 1919,
+     "window_hits": null,
+     "model_p": 0.58,
+     "expected": 23.666,
+     "sd": 2.039,
+     "threshold": 23.26,
+     "backtest": {
+      "n": 1899,
+      "ok": true,
+      "base": 0.479,
+      "brier_model": 0.269,
+      "brier_base": 0.25,
+      "skill": -0.079,
+      "hit_rate": 0.425
+     },
+     "weight": 0,
+     "base_rate": 0.479,
+     "final_p": 0.48
+    },
+    "resolution": "Uses the last value on or before 14 December 2026 (not older than four days) from Chicago Board Options Exchange, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-08-arxiv-sound-localization",
+   "made": "2026-12-08",
+   "resolves": "2026-12-22",
+   "kind": "indicator",
+   "indicator": "arxiv-sound-localization",
+   "domain": "research",
+   "label": "arXiv papers on sound source localization",
+   "term": "arxiv-sound-localization",
+   "h_steps": 2,
+   "target_date": "2026-12-14",
+   "threshold": 3,
+   "direction": "above_avg",
+   "p": 0.43,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will arXiv receive more than 3 papers on sound source localization in the week starting 14 December 2026, the average of the last 8 weeks?",
+   "context": {
+    "measure": {
+     "why": "Papers submitted to arXiv in a week about locating sound sources or estimating direction of arrival, the field behind robot hearing and passive sonar.",
+     "unit": "papers",
+     "source": {
+      "kind": "arxiv",
+      "query": "(abs:\"sound source localization\" OR abs:\"acoustic localization\" OR abs:\"direction of arrival\")",
+      "name": "arXiv, by submission date",
+      "url": "https://arxiv.org/"
+     },
+     "lag": null,
+     "freq": "weekly"
+    },
+    "latest": {
+     "date": "2026-11-30",
+     "value": 1
+    },
+    "history": [
+     {
+      "d": "2026-03-30",
+      "v": 4
+     },
+     {
+      "d": "2026-04-06",
+      "v": 1
+     },
+     {
+      "d": "2026-04-13",
+      "v": 2
+     },
+     {
+      "d": "2026-04-20",
+      "v": 3
+     },
+     {
+      "d": "2026-04-27",
+      "v": 7
+     },
+     {
+      "d": "2026-05-04",
+      "v": 2
+     },
+     {
+      "d": "2026-05-11",
+      "v": 4
+     },
+     {
+      "d": "2026-05-18",
+      "v": 6
+     },
+     {
+      "d": "2026-05-25",
+      "v": 5
+     },
+     {
+      "d": "2026-06-01",
+      "v": 2
+     },
+     {
+      "d": "2026-06-08",
+      "v": 2
+     },
+     {
+      "d": "2026-06-15",
+      "v": 5
+     },
+     {
+      "d": "2026-06-22",
+      "v": 3
+     },
+     {
+      "d": "2026-06-29",
+      "v": 4
+     },
+     {
+      "d": "2026-07-06",
+      "v": 3
+     },
+     {
+      "d": "2026-07-13",
+      "v": 3
+     },
+     {
+      "d": "2026-07-20",
+      "v": 3
+     },
+     {
+      "d": "2026-07-27",
+      "v": 4
+     },
+     {
+      "d": "2026-08-03",
+      "v": 0
+     },
+     {
+      "d": "2026-08-10",
+      "v": 6
+     },
+     {
+      "d": "2026-08-17",
+      "v": 2
+     },
+     {
+      "d": "2026-08-24",
+      "v": 0
+     },
+     {
+      "d": "2026-08-31",
+      "v": 0
+     },
+     {
+      "d": "2026-09-07",
+      "v": 4
+     },
+     {
+      "d": "2026-09-14",
+      "v": 5
+     },
+     {
+      "d": "2026-09-21",
+      "v": 6
+     },
+     {
+      "d": "2026-09-28",
+      "v": 5
+     },
+     {
+      "d": "2026-10-05",
+      "v": 7
+     },
+     {
+      "d": "2026-10-12",
+      "v": 3
+     },
+     {
+      "d": "2026-10-19",
+      "v": 5
+     },
+     {
+      "d": "2026-10-26",
+      "v": 3
+     },
+     {
+      "d": "2026-11-02",
+      "v": 7
+     },
+     {
+      "d": "2026-11-09",
+      "v": 0
+     },
+     {
+      "d": "2026-11-16",
+      "v": 3
+     },
+     {
+      "d": "2026-11-23",
+      "v": 4
+     },
+     {
+      "d": "2026-11-30",
+      "v": 1
+     }
+    ],
+    "trend": {
+     "change": -6,
+     "over": "8 weeks",
+     "high_52": 7,
+     "low_52": 0
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "above_avg",
+     "k": 4,
+     "win": 8,
+     "h": 2,
+     "window_n": 67,
+     "window_hits": null,
+     "model_p": 0.42,
+     "expected": 2.5,
+     "sd": 2.5,
+     "threshold": 3,
+     "backtest": {
+      "n": 54,
+      "ok": true,
+      "base": 0.429,
+      "brier_model": 0.24,
+      "brier_base": 0.245,
+      "skill": 0.02,
+      "hit_rate": 0.63
+     },
+     "weight": 0.13,
+     "base_rate": 0.429,
+     "final_p": 0.43
+    },
+    "resolution": "Counts papers submitted to arXiv from 2026-12-14 to 2026-12-20 (UTC) whose abstract matches the search. Yes if the count is above the average of the last 8 weeks. Papers cross-listed or withdrawn later are not recounted."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -23342,18 +24222,18 @@
     "mean_brier": 0.216
    },
    "indicator-v1": {
-    "resolved": 59,
+    "resolved": 63,
     "open": 18,
-    "mean_brier": 0.246
+    "mean_brier": 0.248
    }
   },
   "open": 27,
-  "resolved": 106,
+  "resolved": 110,
   "voided": 0,
-  "mean_brier": 0.247,
+  "mean_brier": 0.248,
   "benchmark_brier": 0.25,
   "skill": 0.01,
-  "mean_log_score": 0.689,
+  "mean_log_score": 0.691,
   "calibration": [
    {
     "range": "0-34%",
@@ -23363,7 +24243,7 @@
    },
    {
     "range": "34-67%",
-    "n": 88,
+    "n": 92,
     "mean_p": 0.49,
     "observed": 0.3
    },
