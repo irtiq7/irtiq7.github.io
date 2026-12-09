@@ -17059,10 +17059,27 @@
     "recent_7d": 5,
     "base_per_week": 1
    },
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 0,
+   "brier": 0.084,
+   "log_score": 0.342,
+   "daily_after": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "result_note": "0 stories over 14 days, at most 0 on any one day; no mentions at all."
   },
   {
    "id": "f-2026-11-23-ipo",
@@ -19489,10 +19506,20 @@
     "base_per_week": 1.2,
     "lambda": 5.3
    },
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 1,
+   "brier": 0.116,
+   "log_score": 0.416,
+   "daily_after": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "result_note": "1 story over 7 days, at most 1 on any one day; mentions stayed fairly even."
   },
   {
    "id": "f-2026-11-30-interest-rates",
@@ -19627,10 +19654,20 @@
     "base_per_week": 0.9,
     "lambda": 4.4
    },
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 2,
+   "brier": 0.137,
+   "log_score": 0.462,
+   "daily_after": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "result_note": "2 stories over 7 days, at most 2 on any one day; mentions kept building."
   },
   {
    "id": "f-2026-11-30-dk-registered",
@@ -20724,10 +20761,11 @@
     "resolution": "Uses the last value on or before 7 December 2026 (not older than four days) from Board of Governors of the Federal Reserve, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 1,
+   "observed": 6.8929,
+   "brier": 0.26,
+   "log_score": 0.713,
+   "result_note": "The value was 6.893, against 6.864 at the start (+0.029)."
   },
   {
    "id": "f-2026-12-02-us-vix",
@@ -22039,10 +22077,11 @@
     "resolution": "Uses the last value on or before 8 December 2026 (not older than four days) from US Energy Information Administration, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 84.21,
+   "brier": 0.281,
+   "log_score": 0.755,
+   "result_note": "The value was 84.21, against 86.72 at the start (-2.51)."
   },
   {
    "id": "f-2026-12-05-us-unemployment",
@@ -24206,6 +24245,444 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-12-09-usd-dkk",
+   "made": "2026-12-09",
+   "resolves": "2026-12-17",
+   "kind": "indicator",
+   "indicator": "usd-dkk",
+   "domain": "economy",
+   "label": "US dollar in Danish kroner",
+   "term": "usd-dkk",
+   "h_steps": 1,
+   "target_date": "2026-12-11",
+   "threshold": 6.8929,
+   "direction": "higher",
+   "p": 0.49,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the US dollar in Danish kroner close higher on 11 December 2026 than on 4 December 2026 (6.893)?",
+   "context": {
+    "measure": {
+     "why": "How many Danish kroner one US dollar buys. The krone is tied to the euro, so this moves with the euro–dollar rate. It matters for anyone paid in dollars and living in Denmark, or the other way round.",
+     "unit": "DKK per USD",
+     "source": {
+      "kind": "fred",
+      "series": "DEXDNUS",
+      "name": "Board of Governors of the Federal Reserve, via FRED",
+      "url": "https://fred.stlouisfed.org/series/DEXDNUS"
+     },
+     "lag": "daily, noon buying rate in New York",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-12-04",
+     "value": 6.8929
+    },
+    "history": [
+     {
+      "d": "2026-04-03",
+      "v": 6.4853
+     },
+     {
+      "d": "2026-04-10",
+      "v": 6.3741
+     },
+     {
+      "d": "2026-04-17",
+      "v": 6.332
+     },
+     {
+      "d": "2026-04-24",
+      "v": 6.3769
+     },
+     {
+      "d": "2026-05-01",
+      "v": 6.3568
+     },
+     {
+      "d": "2026-05-08",
+      "v": 6.3467
+     },
+     {
+      "d": "2026-05-15",
+      "v": 6.4279
+     },
+     {
+      "d": "2026-05-22",
+      "v": 6.4394
+     },
+     {
+      "d": "2026-05-29",
+      "v": 6.3992
+     },
+     {
+      "d": "2026-06-05",
+      "v": 6.4803
+     },
+     {
+      "d": "2026-06-12",
+      "v": 6.458
+     },
+     {
+      "d": "2026-06-19",
+      "v": 6.5163
+     },
+     {
+      "d": "2026-06-26",
+      "v": 6.554
+     },
+     {
+      "d": "2026-07-03",
+      "v": 6.5288
+     },
+     {
+      "d": "2026-07-10",
+      "v": 6.5348
+     },
+     {
+      "d": "2026-07-17",
+      "v": 6.534
+     },
+     {
+      "d": "2026-07-24",
+      "v": 6.5665
+     },
+     {
+      "d": "2026-07-31",
+      "v": 6.4886
+     },
+     {
+      "d": "2026-08-07",
+      "v": 6.4675
+     },
+     {
+      "d": "2026-08-14",
+      "v": 6.4549
+     },
+     {
+      "d": "2026-08-21",
+      "v": 6.3981
+     },
+     {
+      "d": "2026-08-28",
+      "v": 6.4445
+     },
+     {
+      "d": "2026-09-04",
+      "v": 6.4327
+     },
+     {
+      "d": "2026-09-11",
+      "v": 6.4417
+     },
+     {
+      "d": "2026-09-18",
+      "v": 6.5197
+     },
+     {
+      "d": "2026-09-25",
+      "v": 6.5575
+     },
+     {
+      "d": "2026-10-02",
+      "v": 6.6574
+     },
+     {
+      "d": "2026-10-09",
+      "v": 6.678
+     },
+     {
+      "d": "2026-10-16",
+      "v": 6.6554
+     },
+     {
+      "d": "2026-10-23",
+      "v": 6.6729
+     },
+     {
+      "d": "2026-10-30",
+      "v": 6.6946
+     },
+     {
+      "d": "2026-11-06",
+      "v": 6.7016
+     },
+     {
+      "d": "2026-11-13",
+      "v": 6.7751
+     },
+     {
+      "d": "2026-11-20",
+      "v": 6.8066
+     },
+     {
+      "d": "2026-11-27",
+      "v": 6.8322
+     },
+     {
+      "d": "2026-12-04",
+      "v": 6.8929
+     }
+    ],
+    "trend": {
+     "change": 0.2149,
+     "over": "8 weeks",
+     "high_52": 6.8929,
+     "low_52": 6.2832
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 2909,
+     "window_hits": null,
+     "model_p": 0.62,
+     "expected": 6.9112,
+     "sd": 0.057,
+     "threshold": 6.8929,
+     "backtest": {
+      "n": 2889,
+      "ok": true,
+      "base": 0.49,
+      "brier_model": 0.256,
+      "brier_base": 0.25,
+      "skill": -0.026,
+      "hit_rate": 0.526
+     },
+     "weight": 0,
+     "base_rate": 0.49,
+     "final_p": 0.49
+    },
+    "resolution": "Uses the last value on or before 11 December 2026 (not older than four days) from Board of Governors of the Federal Reserve, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-09-us-oil",
+   "made": "2026-12-09",
+   "resolves": "2026-12-21",
+   "kind": "indicator",
+   "indicator": "us-oil",
+   "domain": "economy",
+   "label": "WTI crude oil price",
+   "term": "us-oil",
+   "h_steps": 1,
+   "target_date": "2026-12-15",
+   "threshold": 84.21,
+   "direction": "higher",
+   "p": 0.53,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the WTI crude oil price close higher on 15 December 2026 than on 8 December 2026 (84.21)?",
+   "context": {
+    "measure": {
+     "why": "The spot price of West Texas Intermediate crude oil, a benchmark for energy costs that feed into inflation and transport prices. Day-to-day moves are close to a coin flip.",
+     "unit": "USD per barrel",
+     "source": {
+      "kind": "fred",
+      "series": "DCOILWTICO",
+      "name": "US Energy Information Administration, via FRED",
+      "url": "https://fred.stlouisfed.org/series/DCOILWTICO"
+     },
+     "lag": "daily, with a short delay",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-12-08",
+     "value": 84.21
+    },
+    "history": [
+     {
+      "d": "2026-04-07",
+      "v": 114.58
+     },
+     {
+      "d": "2026-04-14",
+      "v": 93.07
+     },
+     {
+      "d": "2026-04-21",
+      "v": 93.64
+     },
+     {
+      "d": "2026-04-28",
+      "v": 103.45
+     },
+     {
+      "d": "2026-05-05",
+      "v": 105.66
+     },
+     {
+      "d": "2026-05-12",
+      "v": 105.78
+     },
+     {
+      "d": "2026-05-19",
+      "v": 112.09
+     },
+     {
+      "d": "2026-05-26",
+      "v": 97.63
+     },
+     {
+      "d": "2026-06-02",
+      "v": 97.47
+     },
+     {
+      "d": "2026-06-09",
+      "v": 91.9
+     },
+     {
+      "d": "2026-06-16",
+      "v": 79.8
+     },
+     {
+      "d": "2026-06-23",
+      "v": 74.62
+     },
+     {
+      "d": "2026-06-30",
+      "v": 70.56
+     },
+     {
+      "d": "2026-07-07",
+      "v": 71.53
+     },
+     {
+      "d": "2026-07-14",
+      "v": 80.44
+     },
+     {
+      "d": "2026-07-21",
+      "v": 86.04
+     },
+     {
+      "d": "2026-07-28",
+      "v": 80.91
+     },
+     {
+      "d": "2026-08-04",
+      "v": 77.33
+     },
+     {
+      "d": "2026-08-11",
+      "v": 84.77
+     },
+     {
+      "d": "2026-08-18",
+      "v": 86.48
+     },
+     {
+      "d": "2026-08-25",
+      "v": 83.9
+     },
+     {
+      "d": "2026-09-01",
+      "v": 91.48
+     },
+     {
+      "d": "2026-09-08",
+      "v": 94.21
+     },
+     {
+      "d": "2026-09-15",
+      "v": 107.02
+     },
+     {
+      "d": "2026-09-22",
+      "v": 96.41
+     },
+     {
+      "d": "2026-09-29",
+      "v": 96.16
+     },
+     {
+      "d": "2026-10-06",
+      "v": 96.24
+     },
+     {
+      "d": "2026-10-13",
+      "v": 95.39
+     },
+     {
+      "d": "2026-10-20",
+      "v": 107.89
+     },
+     {
+      "d": "2026-10-27",
+      "v": 103.37
+     },
+     {
+      "d": "2026-11-03",
+      "v": 99.64
+     },
+     {
+      "d": "2026-11-10",
+      "v": 89.62
+     },
+     {
+      "d": "2026-11-17",
+      "v": 89.53
+     },
+     {
+      "d": "2026-11-24",
+      "v": 82.24
+     },
+     {
+      "d": "2026-12-01",
+      "v": 86.72
+     },
+     {
+      "d": "2026-12-08",
+      "v": 84.21
+     }
+    ],
+    "trend": {
+     "change": -11.18,
+     "over": "8 weeks",
+     "high_52": 114.58,
+     "low_52": 55.44
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 2118,
+     "window_hits": null,
+     "model_p": 0.34,
+     "expected": 82.613,
+     "sd": 3.805,
+     "threshold": 84.21,
+     "backtest": {
+      "n": 2098,
+      "ok": true,
+      "base": 0.531,
+      "brier_model": 0.26,
+      "brier_base": 0.249,
+      "skill": -0.046,
+      "hit_rate": 0.501
+     },
+     "weight": 0,
+     "base_rate": 0.531,
+     "final_p": 0.53
+    },
+    "resolution": "Uses the last value on or before 15 December 2026 (not older than four days) from US Energy Information Administration, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -24217,33 +24694,33 @@
     "mean_brier": 0.32
    },
    "burst-persistence-v2": {
-    "resolved": 32,
-    "open": 9,
-    "mean_brier": 0.216
+    "resolved": 35,
+    "open": 6,
+    "mean_brier": 0.207
    },
    "indicator-v1": {
-    "resolved": 63,
+    "resolved": 65,
     "open": 18,
     "mean_brier": 0.248
    }
   },
-  "open": 27,
-  "resolved": 110,
+  "open": 24,
+  "resolved": 115,
   "voided": 0,
-  "mean_brier": 0.248,
+  "mean_brier": 0.245,
   "benchmark_brier": 0.25,
-  "skill": 0.01,
-  "mean_log_score": 0.691,
+  "skill": 0.02,
+  "mean_log_score": 0.684,
   "calibration": [
    {
     "range": "0-34%",
-    "n": 4,
+    "n": 5,
     "mean_p": 0.29,
     "observed": 0
    },
    {
     "range": "34-67%",
-    "n": 92,
+    "n": 96,
     "mean_p": 0.49,
     "observed": 0.3
    },
