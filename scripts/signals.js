@@ -414,4 +414,4 @@ function scoreboard(forecasts) {
     mean_brier: bs, benchmark_brier: 0.25, skill: bs == null ? null : Math.round((1 - bs / 0.25) * 100) / 100, mean_log_score: mean("log_score"), calibration: bins };
 }
 
-module.exports = { nameLike, tokenNameLike, rawForm, STOP, GENERIC, MOOD, extractTerms, titleTerms, dailyCounts, categorySplit, labelFor, backtest, backtestSpread, makeForecastsV2, describeOutcome, MODEL2, pickTerms, moodScore, computeEmerging, mostDiscussed, baselineStats, computeMomentum, computeMood, dataCoverage, clusterStories, makeForecasts, resolveForecasts, scoreboard, poissonTailGE, MODEL, dayStr };
+module.exports = { tokens, nameLike, tokenNameLike, rawForm, STOP, GENERIC, MOOD, extractTerms, titleTerms, dailyCounts, categorySplit, labelFor, backtest, backtestSpread, makeForecastsV2, describeOutcome, MODEL2, pickTerms, moodScore, computeEmerging, mostDiscussed, baselineStats, computeMomentum, computeMood, dataCoverage, clusterStories, makeForecasts, resolveForecasts, scoreboard, poissonTailGE, MODEL, dayStr };

@@ -69,6 +69,36 @@
 .m-note { grid-area: note; }
 .ol-mom .trend { max-width: 640px; }
 
+/* market news */
+.mk-name { padding: 0 0.4rem; border: 1px solid var(--pine); color: var(--pine); font-size: 0.72rem; white-space: nowrap; }
+.mk-mv { flex: none; font-size: 0.78rem; color: var(--ink-soft); }
+.mk-top { list-style: none; margin: 0.6rem 0 1.4rem; padding: 0; display: grid; gap: 0.75rem; }
+.mk-top > li { padding: 0.8rem 1rem; background: var(--surface); border: 1px solid var(--line); min-width: 0; }
+.mk-top h4 { margin: 0 0 0.4rem; font-size: 0.95rem; color: var(--ink); overflow-wrap: anywhere; }
+.mk-co .idea-head .mk-name { align-self: center; }
+.mk-co .mk-bars { max-width: none; height: 36px; margin: 0.5rem 0; }
+.mk-ud { margin: 0.4rem 0 0; }
+.mk-reasons { margin: 0.6rem 0 1.4rem; }
+.mk-bar { width: 100%; font: inherit; color: inherit; text-align: left; background: none; border: 0; padding: 0.15rem 0; cursor: pointer; }
+.mk-bar:hover .m-topic, .mk-bar[aria-pressed="true"] .m-topic { color: var(--pine); }
+.mk-bar[aria-pressed="true"] .m-track { border-color: var(--pine); }
+.mk-bar:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.mk-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.5rem; margin: 0.4rem 0; }
+.mk-search { flex: 1 1 14rem; max-width: 22rem; min-width: 0; font: inherit; font-size: 0.8rem; color: var(--ink); background: var(--paper); border: 1px solid var(--line); padding: 0.25rem 0.55rem; }
+.mk-search:focus-visible { outline: 3px solid var(--gold); outline-offset: 1px; }
+.mk-list { list-style: none; margin: 0.4rem 0; padding: 0; }
+.mk-item { padding: 0.7rem 0; border-bottom: 1px solid var(--line); min-width: 0; }
+.mk-line { display: flex; gap: 0.5rem; align-items: baseline; font-size: 0.92rem; }
+.mk-line a { color: var(--ink); overflow-wrap: anywhere; }
+.mk-line a:hover { color: var(--pine); }
+.mk-item .nc-meta { margin-top: 0.3rem; }
+.mk-snip, .mk-why { margin: 0.3rem 0 0; overflow-wrap: anywhere; }
+.mk-more { margin: 0.8rem 0 1.4rem; }
+.mk-idx td:nth-child(2), .mk-idx td:nth-child(3) { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.mk-idx td:last-child a { overflow-wrap: anywhere; }
+.agent-box .mk-rule { margin: 1rem 0 0.2rem; font-size: 0.8rem; color: var(--pine); }
+.agent-box p.small { margin: 0.2rem 0 0.4rem; overflow-wrap: anywhere; }
+
 @media (max-width: 720px) {
   .ol-cards { grid-template-columns: 1fr; }
   .mbar { grid-template-columns: 1fr 3.6rem; grid-template-areas: "topic val" "track track" "note note"; }

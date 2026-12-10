@@ -1,4 +1,4 @@
-// Signals page: an outlook board built from news/outlook.json, news/signals.json and news/forecasts.json (all built by scripts/build-news.js).
+// Signals page: an outlook board built from news/outlook.json, news/signals.json, news/forecasts.json and news/market.json (all built by scripts/build-news.js).
 // All text is inserted with textContent, never as HTML.
 (function () {
   "use strict";
@@ -6,7 +6,7 @@
   var STAGE = { early: ["Research only", "Appears in research sources, not yet in industry press"], spreading: ["Research + industry press", "Appears in research sources and in tech or business coverage"], mainstream: ["Industry press only", "Appears in tech or business coverage, with no research mentions this fortnight"] };
   var LEAN_CLASS = { "Left": "l2", "Lean Left": "l1", "Center": "c0", "Lean Right": "r1", "Right": "r2", "Not rated": "nr" };
   var LEAN_ORDER = ["Left", "Lean Left", "Center", "Lean Right", "Right", "Not rated"];
-  var sig = null, fc = null, ol = null, stageFilter = "all", qDomain = "all";
+  var sig = null, fc = null, ol = null, mk = null, stageFilter = "all", qDomain = "all";
 
   function h(tag, props, kids) {
     var n = document.createElement(tag);
@@ -205,7 +205,8 @@
     { id: "technology", title: "Technology", blurb: "How much software hiring there is, and which ideas the tech press is suddenly writing about." },
     { id: "research", title: "Research", blurb: "How much researchers are publishing in the fields I follow, and which research topics are rising in the news." }
   ];
-  var TABS = [{ id: "overview", title: "Overview" }].concat(SECTIONS).concat([{ id: "record", title: "Forecast record" }, { id: "about", title: "How it works" }]);
+  // Market news sits next to Investment, the section it explains
+  var TABS = [{ id: "overview", title: "Overview" }].concat(SECTIONS.slice(0, 3), [{ id: "markets", title: "Market news" }], SECTIONS.slice(3), [{ id: "record", title: "Forecast record" }, { id: "about", title: "How it works" }]);
   var panels = {}, tabBtns = {};
 
   function unitText(v, it) {
@@ -268,6 +269,21 @@
       h("thead", {}, [h("tr", {}, ["Due about", "Indicator", "Our estimate"].map(function (x) { return h("th", { text: x }); }))]),
       h("tbody", {}, up.map(function (i) { return h("tr", {}, [h("td", { text: fmtDay(i.next.resolves) }), h("td", { text: i.title }), h("td", { text: nextPhrase(i.next, i) })]); }))
     ])]));
+    // market news, in brief
+    if (mk && mk.totals.relevant) {
+      box.appendChild(h("h2", { class: "section-title", text: "News that could move markets" }));
+      box.appendChild(h("p", { class: "muted", text: mk.totals.relevant.toLocaleString("en-US") + " of " + mk.totals.stories.toLocaleString("en-US") + " business and tech stories this week give a reason that can move stock prices or indexes." }));
+      var toMarkets = function (e) { e.preventDefault(); go("markets"); window.scrollTo({ top: $("sig-tabs").offsetTop - 8 }); };
+      var mcols = [];
+      if (mk.companies.length) mcols.push(h("div", { class: "ol-news" }, [h("h4", { text: "Companies most in the news" }), h("ul", { class: "plain" }, mk.companies.slice(0, 4).map(function (c) {
+        return h("li", {}, [h("strong", { text: c.name }), h("span", { class: "muted small", text: " " + c.with_reason + (c.with_reason === 1 ? " story" : " stories") + (c.ratio != null && c.ratio >= 1.5 ? ", " + c.ratio + "× usual" : "") })]);
+      }))]));
+      var why = mk.catalysts.filter(function (c) { return c.id !== "moves"; }).slice(0, 4);
+      if (why.length) mcols.push(h("div", { class: "ol-news" }, [h("h4", { text: "Most common reasons" }), h("ul", { class: "plain" }, why.map(function (c) { return h("li", {}, [h("strong", { text: c.label }), h("span", { class: "muted small", text: " " + c.stories + (c.change != null && Math.abs(c.change) >= 25 ? ", " + (c.change > 0 ? "+" : "") + c.change + "% vs usual" : "") })]); }))]));
+      if (mk.top[0]) mcols.push(h("div", { class: "ol-news" }, [h("h4", { text: "Most covered market story" }), h("p", { text: mk.top[0].title }), h("p", { class: "muted small", text: "Told by " + mk.top[0].outlets + " outlets" })]));
+      box.appendChild(h("div", { class: "ol-newsgrid" }, mcols));
+      box.appendChild(h("p", { class: "small" }, [h("a", { href: "#markets", onclick: toMarkets, text: "See all market news →" })]));
+    }
     // news
     box.appendChild(h("h2", { class: "section-title", text: "In the news this week" }));
     var cols = [];
@@ -345,11 +361,184 @@
     var its = itemsOf(sec.id);
     if (its.length) box.appendChild(h("div", { class: "ol-cards" }, its.map(indicatorBlock)));
     if (sec.id === "economy") box.appendChild(momentumBlock("business", "Business"));
+    if (sec.id === "investment" && mk) box.appendChild(h("p", { class: "small" }, ["The stories that could move these, by company, index and reason, are under ", h("a", { href: "#markets", onclick: function (e) { e.preventDefault(); go("markets"); window.scrollTo({ top: $("sig-tabs").offsetTop - 8 }); }, text: "Market news" }), "."]));
     if (sec.id === "investment") { var mb = h("div", { class: "ol-mom" }, [h("h3", { text: "Tone of business headlines" }), h("p", { class: "muted small", text: "A word count, not a market forecast: the balance of upbeat and worried words in business headlines." })]); box.appendChild(mb); renderMood(mb); }
     if (sec.id === "technology") { box.appendChild(momentumBlock("tech", "Technology")); var ib = h("div", {}); box.appendChild(ib); renderIdeas(ib); }
     if (sec.id === "research") box.appendChild(momentumBlock("research", "Research"));
     var qs = fc.forecasts.filter(function (f) { return f.kind === "indicator" && f.outcome !== null && !f.void && itemsOf(sec.id).some(function (i) { return i.id === f.indicator; }); }).reverse();
     if (qs.length) { box.appendChild(h("h3", { text: "Past questions on these indicators" })); box.appendChild(h("div", { class: "q-list" }, qs.map(indicatorCard))); }
+  }
+
+  // ----- market news: stories that could move stocks, indexes or companies (news/market.json)
+  var MARKET_NAMES = { US: "US", DK: "Denmark", EU: "Europe", Asia: "Asia" };
+  var mkReason = "all", mkScope = "all", mkQuery = "", mkShown = 40, mkMarket = "all", mkAllCos = false;
+  function mkLabel(id) { if (id === "moves") return "Price move"; var c = mk.rules.catalysts.filter(function (x) { return x.id === id; })[0]; return c ? c.label : id; }
+  function mkIsCompany(key) { return mk.rules.companies.some(function (c) { return c.key === key; }); }
+  function mkName(key) { var n = mk.names[key] || key; return mkIsCompany(key) && n !== key ? n + " (" + key + ")" : n; }
+  function mkSrc(id) { return mk.sources[id] || (sig.sources[id] && sig.sources[id].name) || id; }
+  function mkWhen(p) { return fmtDay(p.slice(0, 10)) + ", " + p.slice(11, 16) + " UTC"; }
+  function mkMove(mv) {
+    if (!mv) return null;
+    var t = mv === "up" ? "▲" : mv === "down" ? "▼" : "▲▼", say = mv === "mixed" ? "The headline has both up and down words" : "The headline reports a move " + mv + " (its words, not price data)";
+    return h("span", { class: "mk-mv" + (mv === "up" ? " dir-up" : mv === "down" ? " dir-down" : ""), role: "img", "aria-label": say, title: say, text: t });
+  }
+  function mkStory(id) {
+    var r = mk.refs[id]; if (!r) return null;
+    return h("li", {}, [mkMove(r.mv), r.mv ? " " : null, h("a", { href: r.u, rel: "noopener", target: "_blank", text: r.t }), h("span", { class: "muted small", text: " — " + mkSrc(r.s) + ", " + fmtDay(r.p.slice(0, 10)) })]);
+  }
+  function mkRow(id) {
+    var r = mk.refs[id]; if (!r) return null;
+    var tags = r.k.filter(function (k) { return k !== "moves"; }).map(function (k) { return h("span", { class: "tag", text: mkLabel(k) }); });
+    var names = r.e.map(function (k) { return h("span", { class: "mk-name", text: mkName(k) }); }).concat((r.x || []).map(function (x) { return h("span", { class: "mk-name", text: x }); }));
+    return h("li", { class: "mk-item" }, [
+      h("div", { class: "mk-line" }, [mkMove(r.mv), h("a", { href: r.u, rel: "noopener", target: "_blank", text: r.t })]),
+      h("div", { class: "nc-meta" }, [h("span", { class: "src", text: mkSrc(r.s) }), h("span", { class: "muted", text: mkWhen(r.p) }), r.o > 1 ? h("span", { class: "muted", text: "· told by " + r.o + " outlets" }) : null].concat(tags, names)),
+      r.sm ? h("p", { class: "mk-snip muted small", text: snip(r.sm, 200) }) : null,
+      h("p", { class: "mk-why muted small", text: "Picked for: " + (r.why && r.why.length ? r.why.join(", ") : "a reported price move") })
+    ]);
+  }
+  // stories a day over two weeks, counted on outlets read for the whole period; the last 7 days are highlighted
+  function mkBars(counts, label) {
+    var n = counts.length, W = 280, H = 36, bw = W / n, max = Math.max.apply(null, counts.concat([1]));
+    var s = svg("svg", { viewBox: "0 0 " + W + " " + H, class: "spark mk-bars", role: "img", "aria-label": label + ": " + counts.join(", ") });
+    counts.forEach(function (v, i) { var hh = v ? Math.max(2, v / max * H) : 1, r = svg("rect", { x: i * bw + 1, y: H - hh, width: Math.max(1, bw - 2), height: hh, class: i >= n - 7 ? "sp-week" : "sp-old" }); r.appendChild(svg("title", {}, [document.createTextNode(fmtDay(mk.days[i]) + ": " + v + (v === 1 ? " story" : " stories"))])); s.appendChild(r); });
+    return s;
+  }
+  function mkAttention(x) {
+    if (x.ratio == null) return null;
+    var usual = x.base_per_week ? " (usually about " + x.base_per_week + " a week)" : " (barely mentioned in the three weeks before)";
+    return x.ratio >= 1.5 ? "About " + x.ratio + "× its usual share of coverage" + usual + "." : x.ratio <= 0.67 ? "Less coverage than usual" + usual + "." : "About its usual amount of coverage" + usual + ".";
+  }
+  function mkCompanyCard(c) {
+    var reasons = Object.keys(c.catalysts).slice(0, 4).map(function (k) { return h("span", { class: "tag", text: mkLabel(k) + " ×" + c.catalysts[k] }); });
+    var att = mkAttention(c);
+    return h("article", { class: "idea mk-co" }, [
+      h("div", { class: "idea-head" }, [h("h3", { text: c.name }), h("span", { class: "mk-name", text: c.key + (c.market ? " · " + (MARKET_NAMES[c.market] || c.market) : "") })]),
+      h("p", { class: "idea-why", text: c.with_reason + (c.with_reason === 1 ? " story gives" : " stories give") + " a reason that can move the price, out of " + c.stories + " naming it, from " + c.outlets + (c.outlets === 1 ? " outlet." : " outlets.") }),
+      att ? h("p", { class: "muted small", text: att }) : null,
+      mkBars(c.daily, "Stories a day naming " + c.name + " over 14 days"),
+      reasons.length ? h("div", { class: "nc-meta" }, reasons) : null,
+      c.up || c.down ? h("p", { class: "small mk-ud" }, [h("span", { class: "dir-up", text: "▲ " + c.up + " up" }), " ", h("span", { class: "dir-down", text: "▼ " + c.down + " down" }), h("span", { class: "muted", text: " in headline words" })]) : null,
+      h("ul", { class: "idea-stories" }, c.top.map(mkStory).filter(Boolean))
+    ]);
+  }
+  function mkFilterTo(reason, list) { mkReason = reason; mkScope = "all"; mkQuery = ""; mkShown = 40; list.redraw(); list.anchor.scrollIntoView({ behavior: "smooth", block: "start" }); }
+  function renderMarkets(box) {
+    box.appendChild(h("h2", { class: "section-title", text: "Market news" }));
+    if (!mk) { box.appendChild(h("p", { class: "muted", text: "Market news is not available right now. It is rebuilt daily." })); return; }
+    var T = mk.totals;
+    box.appendChild(h("p", { class: "muted", text: "Stories from the last " + mk.window_days + " days that could move stock prices, index levels or individual companies, sorted by what they are about and why they might matter: earnings, interest rates, deals, lawsuits, leadership changes and so on. Only headlines are read, with published word lists. It shows what outlets wrote about; it is not a price forecast and not investment advice." }));
+    function tile(label, value, sub) { return h("div", { class: "stat-tile" }, [h("p", { class: "stat-label", text: label }), h("p", { class: "stat-value", text: value }), sub ? h("p", { class: "stat-sub", text: sub }) : null]); }
+    box.appendChild(h("div", { class: "stat-tiles" }, [
+      tile("Could matter for prices", T.relevant.toLocaleString("en-US"), "of " + T.stories.toLocaleString("en-US") + " business and tech stories this week"),
+      tile("About a company", T.company.toLocaleString("en-US"), "earnings, deals, lawsuits, leadership and other company news"),
+      tile("Market-wide", T.market.toLocaleString("en-US"), "rates, economic data, policy, oil, currencies, conflict"),
+      tile("Outlets", String(T.outlets), "read this week")
+    ]));
+    var list = { anchor: h("h3", { id: "mk-headlines", text: "All headlines" }) };
+    // most covered
+    if (mk.top.length) {
+      box.appendChild(h("h3", { text: "Most covered this week" }));
+      box.appendChild(h("p", { class: "muted small", text: "The same story told by several outlets: headlines within three days that share most of their key words." }));
+      box.appendChild(h("ul", { class: "mk-top" }, mk.top.slice(0, 6).map(function (t) {
+        var tags = t.k.filter(function (k) { return k !== "moves"; }).slice(0, 4).map(function (k) { return h("span", { class: "tag", text: mkLabel(k) }); }), names = t.e.slice(0, 4).map(function (k) { return h("span", { class: "mk-name", text: mkName(k) }); });
+        return h("li", {}, [h("h4", { text: t.title }), h("div", { class: "nc-meta" }, [h("span", { class: "muted", text: "Told by " + t.outlets + " outlets" })].concat(tags, names)), h("ul", { class: "idea-stories" }, t.ids.map(mkStory).filter(Boolean))]);
+      })));
+    }
+    // companies
+    box.appendChild(h("h3", { text: "Companies in the news" }));
+    box.appendChild(h("p", { class: "muted small", text: "Tracked companies named in at least two headlines this week, at least one of them giving a reason that can move the price. Ranked by those stories. The bars are stories a day over two weeks; the brighter ones are this week." }));
+    var coChips = h("div", { class: "chips", role: "group", "aria-label": "Filter companies by market" }), coGrid = h("div", { class: "idea-grid" }), coMore = h("p", {});
+    function drawCos() {
+      clear(coChips); clear(coGrid); clear(coMore);
+      var markets = ["all"].concat(["US", "DK", "EU", "Asia"].filter(function (m) { return mk.companies.some(function (c) { return c.market === m; }); }));
+      markets.forEach(function (m) { coChips.appendChild(h("button", { type: "button", class: "chip" + (mkMarket === m ? " on" : ""), "aria-pressed": mkMarket === m ? "true" : "false", onclick: function () { mkMarket = m; drawCos(); }, text: m === "all" ? "All" : MARKET_NAMES[m] })); });
+      var shown = mk.companies.filter(function (c) { return mkMarket === "all" || c.market === mkMarket; });
+      if (!shown.length) coGrid.appendChild(h("p", { class: "muted", text: "No tracked company from this market is in the news with a reason this week." }));
+      (mkAllCos ? shown : shown.slice(0, 9)).forEach(function (c) { coGrid.appendChild(mkCompanyCard(c)); });
+      if (shown.length > 9) coMore.appendChild(h("button", { type: "button", class: "chip", onclick: function () { mkAllCos = !mkAllCos; drawCos(); }, text: mkAllCos ? "Show fewer" : "Show all " + shown.length + " companies" }));
+    }
+    drawCos(); box.appendChild(coChips); box.appendChild(coGrid); box.appendChild(coMore);
+    // indexes
+    if (mk.indexes.length) {
+      box.appendChild(h("h3", { text: "Indexes and markets" }));
+      box.appendChild(h("p", { class: "muted small", text: "Headlines that name a stock index or a regional market. Where the page tracks the index itself, its latest close is shown." }));
+      var tb = h("tbody");
+      mk.indexes.forEach(function (x) {
+        var o = x.outlook && ol.items.filter(function (i) { return i.id === x.outlook; })[0];
+        tb.appendChild(h("tr", {}, [
+          h("td", {}, [h("strong", { text: x.name }), o ? h("div", { class: "small" }, [h("span", { class: "muted", text: "Latest close " + unitText(o.latest.value, o) + " · " }), chip(o)]) : null]),
+          h("td", { text: String(x.stories) }),
+          h("td", {}, x.up || x.down ? [h("span", { class: "dir-up", text: "▲" + x.up }), " ", h("span", { class: "dir-down", text: "▼" + x.down })] : [h("span", { class: "muted", text: "—" })]),
+          h("td", {}, [x.top[0] && mk.refs[x.top[0]] ? h("a", { href: mk.refs[x.top[0]].u, rel: "noopener", target: "_blank", text: mk.refs[x.top[0]].t }) : null])
+        ]));
+      });
+      box.appendChild(h("div", { class: "table-wrap" }, [h("table", { class: "data-table mk-idx" }, [h("thead", {}, [h("tr", {}, ["Index or market", "Stories", "Headline words", "Most covered headline"].map(function (t) { return h("th", { text: t }); }))]), tb])]));
+    }
+    // reasons
+    box.appendChild(h("h3", { text: "Why these stories might matter" }));
+    box.appendChild(h("p", { class: "muted small", text: "Stories per reason this week (a story can give several). The change compares this week's share of coverage with the three weeks before. Select a reason to list its headlines." }));
+    var max = Math.max.apply(null, mk.catalysts.map(function (c) { return c.stories; }).concat([1])), bars = h("div", { class: "ol-mom mk-reasons" });
+    function drawBars() {
+      clear(bars);
+      mk.catalysts.forEach(function (c) {
+        var note = (c.change == null ? "" : (c.change > 0 ? "+" : "") + c.change + "% vs usual share") + (c.names.length ? (c.change == null ? "" : " · ") + "mostly " + c.names.map(function (k) { return mk.names[k] || k; }).join(", ") : "");
+        bars.appendChild(h("button", { type: "button", class: "mbar up mk-bar", "aria-pressed": mkReason === c.id ? "true" : "false", onclick: function () { mkFilterTo(mkReason === c.id ? "all" : c.id, list); } }, [
+          h("span", { class: "m-topic", text: c.label }),
+          h("span", { class: "m-track", "aria-hidden": "true" }, [h("span", { class: "m-fill", style: "width:" + Math.max(3, Math.round(c.stories / max * 100)) + "%" })]),
+          h("span", { class: "m-val", text: String(c.stories) }),
+          h("span", { class: "muted small m-note", text: note })
+        ]));
+      });
+    }
+    drawBars(); box.appendChild(bars);
+    // all headlines
+    box.appendChild(list.anchor);
+    var tools = h("div", { class: "mk-tools" }), rchips = h("div", { class: "chips", role: "group", "aria-label": "Filter headlines by reason" }), count = h("p", { class: "muted small", role: "status" }), ul = h("ul", { class: "mk-list" }), more = h("p", { class: "mk-more" });
+    var search = h("input", { type: "search", class: "mk-search", placeholder: "Filter by word or company", "aria-label": "Filter headlines by word or company" });
+    search.addEventListener("input", function () { mkQuery = search.value.trim().toLowerCase(); mkShown = 40; list.redraw(); });
+    function match(id) {
+      var r = mk.refs[id]; if (!r) return false;
+      if (mkReason !== "all" && r.k.indexOf(mkReason) < 0) return false;
+      if (mkScope !== "all" && r.sc !== mkScope) return false;
+      if (mkQuery) { var hay = (r.t + " " + r.e.map(function (k) { return mk.names[k] + " " + k; }).join(" ") + " " + (r.x || []).join(" ")).toLowerCase(); if (hay.indexOf(mkQuery) < 0) return false; }
+      return true;
+    }
+    list.redraw = function () {
+      clear(rchips); clear(tools); clear(ul); clear(more);
+      [["all", "All"], ["company", "About a company"], ["market", "Market-wide"]].forEach(function (s) { tools.appendChild(h("button", { type: "button", class: "chip" + (mkScope === s[0] ? " on" : ""), "aria-pressed": mkScope === s[0] ? "true" : "false", onclick: function () { mkScope = s[0]; mkShown = 40; list.redraw(); }, text: s[1] })); });
+      tools.appendChild(search); if (search.value.trim().toLowerCase() !== mkQuery) search.value = mkQuery;
+      [{ id: "all", label: "All reasons" }].concat(mk.catalysts).forEach(function (c) { rchips.appendChild(h("button", { type: "button", class: "chip small" + (mkReason === c.id ? " on" : ""), "aria-pressed": mkReason === c.id ? "true" : "false", onclick: function () { mkReason = c.id; mkShown = 40; list.redraw(); }, text: c.label })); });
+      var ids = mk.items.filter(match);
+      count.textContent = ids.length ? "Showing " + Math.min(mkShown, ids.length) + " of " + ids.length + " headlines, newest first." : "";
+      if (!ids.length) ul.appendChild(h("li", { class: "muted", text: "No headline matches these filters." }));
+      ids.slice(0, mkShown).forEach(function (id) { var li = mkRow(id); if (li) ul.appendChild(li); });
+      if (ids.length > mkShown) more.appendChild(h("button", { type: "button", class: "chip", onclick: function () { mkShown += 40; list.redraw(); }, text: "Show " + Math.min(40, ids.length - mkShown) + " more" }));
+      drawBars();
+    };
+    box.appendChild(tools); box.appendChild(rchips); box.appendChild(count); box.appendChild(ul); box.appendChild(more);
+    list.redraw();
+    // rules
+    var rules = h("details", { class: "agent-box" }, [h("summary", { text: "Which words count?" })]);
+    Object.keys(mk.method).forEach(function (k) { rules.appendChild(h("p", { class: "small", text: mk.method[k] })); });
+    rules.appendChild(h("p", { class: "small muted", text: "Each reason has up to three lists. Words in the first count by themselves (written in capitals where shown). Words in the second count only next to a company sign: a named company or index, or a word such as \"shares\", \"bank\" or \"$2 billion\". Words in the third only add a label to a headline that is already kept." }));
+    mk.rules.catalysts.forEach(function (c) {
+      rules.appendChild(h("h4", { class: "mk-rule", text: c.label + (c.scope === "market" ? " (market-wide)" : " (company)") }));
+      rules.appendChild(h("p", { class: "small" }, [h("strong", { text: "Count alone: " }), c.terms.join(", ")]));
+      if (c.cue.length) rules.appendChild(h("p", { class: "small" }, [h("strong", { text: "With a company sign: " }), c.cue.join(", ")]));
+      if (c.weak.length) rules.appendChild(h("p", { class: "small" }, [h("strong", { text: "Label only: " }), c.weak.join(", ")]));
+    });
+    rules.appendChild(h("h4", { class: "mk-rule", text: "Price moves" }));
+    rules.appendChild(h("p", { class: "small" }, [h("strong", { text: "Up: " }), mk.rules.moves.up.join(", ")]));
+    rules.appendChild(h("p", { class: "small" }, [h("strong", { text: "Down: " }), mk.rules.moves.down.join(", ")]));
+    rules.appendChild(h("p", { class: "small" }, [h("strong", { text: "Only next to a named company or index, a percentage, or: " }), mk.rules.price_words.join(", ")]));
+    rules.appendChild(h("h4", { class: "mk-rule", text: "Left out" }));
+    rules.appendChild(h("p", { class: "small", text: "Research feeds; earnings-call transcripts, slide decks and fund letters; routine insider share trades (\"director buys $50,000 in stock\"); buying advice and personal-finance columns (\"Should you buy…\", \"3 stocks to…\"); and phrases that only look like a reason: " + mk.rules.not_reasons.join(", ") + "." }));
+    rules.appendChild(h("h4", { class: "mk-rule", text: "Tracked companies and indexes" }));
+    ["US", "DK", "EU", "Asia"].forEach(function (m) { var cs = mk.rules.companies.filter(function (c) { return c.market === m; }); if (cs.length) rules.appendChild(h("p", { class: "small" }, [h("strong", { text: (MARKET_NAMES[m] || m) + ": " }), cs.map(function (c) { return c.name; }).join(", ")])); });
+    rules.appendChild(h("p", { class: "small" }, [h("strong", { text: "Indexes and markets: " }), mk.rules.indexes.map(function (x) { return x.name; }).join(", ")]));
+    rules.appendChild(h("p", { class: "small muted" }, ["The list lives in ", h("a", { href: "news/sources.json", text: "sources.json" }), "; the rules in scripts/market.js. Raw data: ", h("a", { href: "news/market.json", text: "market.json" }), "."]));
+    box.appendChild(rules);
   }
 
   // ----- record
@@ -398,17 +587,18 @@
   // ----- about
   function renderAbout(box) {
     box.appendChild(h("h2", { class: "section-title", text: "How it works" }));
-    box.appendChild(h("p", { text: "I built this to keep myself informed about the things that shape my work and life: the job market, the economy, investing, technology and research. It pulls public numbers (US labour and price data, interest rates, markets and Danish unemployment from FRED and Eurostat; paper counts from arXiv) and about 450 news stories a day, shows where each stands, and writes down a probability for the next figure. Then it checks itself." }));
+    box.appendChild(h("p", { text: "I built this to keep myself informed about the things that shape my work and life: the job market, the economy, investing, technology and research. It pulls public numbers (US labour and price data, interest rates, markets and Danish unemployment from FRED and Eurostat; paper counts from arXiv) and about 600 news stories a day, shows where each stands, sorts out the news that could move markets, and writes down a probability for the next figure. Then it checks itself." }));
     [["Descriptive, not advice.", "It shows what has happened and how likely simple models think the next number is. It does not tell anyone what to do, and it is not investment, career or other advice."],
      ["Predictions are written before the answer.", "Each probability is recorded with its reasoning, never edited, and scored afterwards. The history of forecasts.json is the audit trail."],
      ["Honest about what cannot be predicted.", "Each method is first tested on the full history of its series. Where it does no better than the long-run rate (as with daily stock and bond moves), the page falls back to that rate and says so."],
+     ["Market news is sorted, not predicted.", "The Market news tab keeps business and tech headlines that give a reason prices could move (earnings, rates, deals, lawsuits, leadership changes, oil, conflict and so on), names the tracked companies and indexes they mention, and says why each was picked. It does not say which way a price will go."],
      ["Attention is not truth.", "A phrase being everywhere shows what outlets chose to write about, not that it is important or correct. Outlet ratings describe the outlet, not the story."],
-     ["Small data.", "The news side has only a few weeks of history and about 450 stories a day, so early readings are noisy."]]
+     ["Small data.", "The news side has only a few weeks of history and a few hundred stories a day, so early readings are noisy."]]
       .forEach(function (x) { box.appendChild(h("p", {}, [h("strong", { text: x[0] + " " }), x[1]])); });
     box.appendChild(h("h3", { text: "How the score works" }));
     box.appendChild(h("p", { text: "Each probability is scored with the Brier score, (probability − outcome)², where the outcome is 1 for yes and 0 for no. Always saying 50% scores 0.25, so lower than that beats guessing. This is the idea of strictly proper scoring rules from my paper " }, [])); 
     var last = box.lastChild; last.appendChild(h("a", { href: "papers/you-should-be-properly-scoring-your-odometry.html", text: "You Should Be Properly Scoring Your Odometry" })); last.appendChild(document.createTextNode(", applied to forecasts."));
-    box.appendChild(h("p", { class: "muted small" }, ["Raw data: ", h("a", { href: "news/outlook.json", text: "outlook.json" }), ", ", h("a", { href: "news/signals.json", text: "signals.json" }), ", ", h("a", { href: "news/forecasts.json", text: "forecasts.json" }), ". Rebuilt daily."]));
+    box.appendChild(h("p", { class: "muted small" }, ["Raw data: ", h("a", { href: "news/outlook.json", text: "outlook.json" }), ", ", h("a", { href: "news/signals.json", text: "signals.json" }), ", ", h("a", { href: "news/forecasts.json", text: "forecasts.json" }), ", ", h("a", { href: "news/market.json", text: "market.json" }), ". Rebuilt daily."]));
   }
 
   function init() {
@@ -427,13 +617,14 @@
     });
     renderOverview(panels.overview);
     SECTIONS.forEach(function (s) { renderSection(s, panels[s.id]); });
-    renderRecord(panels.record); renderAbout(panels.about);
+    renderMarkets(panels.markets); renderRecord(panels.record); renderAbout(panels.about);
     var start = (location.hash || "").slice(1);
     go(TABS.some(function (t) { return t.id === start; }) ? start : "overview");
     window.addEventListener("hashchange", function () { var x = location.hash.slice(1); if (panels[x]) go(x); });
     $("sig-loading").hidden = true; $("sig-body").hidden = false;
   }
   function getJson(u) { return fetch(u + "?v=" + Date.now(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
-  Promise.all([getJson("news/signals.json"), getJson("news/forecasts.json"), getJson("news/outlook.json")]).then(function (r) { sig = r[0]; fc = r[1]; ol = r[2]; init(); })
+  // market.json is optional: without it the rest of the page still works
+  Promise.all([getJson("news/signals.json"), getJson("news/forecasts.json"), getJson("news/outlook.json"), getJson("news/market.json").catch(function () { return null; })]).then(function (r) { sig = r[0]; fc = r[1]; ol = r[2]; mk = r[3]; init(); })
     .catch(function () { $("sig-loading").textContent = "The outlook is not available right now. It is rebuilt daily; please try again later."; });
 })();

@@ -2,7 +2,12 @@
 //   news/latest.json          current items (summary, key terms, topics, reading time, outlet lean)
 //   news/archive/YYYY-MM-DD.json   slim daily copy, used for trends (kept for 60 days)
 //   news/trends.json          topic counts per published day, last 30 days
-// Source list, topic keywords and outlet lean ratings live in news/sources.json.
+//   news/signals.json, news/forecasts.json, news/outlook.json   the Signals page (scripts/signals.js, scripts/indicators.js)
+//   news/market.json          stories that could move stocks, indexes or companies (scripts/market.js)
+// Source list, topic keywords, outlet lean ratings and the tracked companies and indexes live in news/sources.json.
+// Source options: filter / exclude (regular expressions), limit, paywalled, articles: false (never fetch article pages),
+// market: true (added for market news; left out of the idea, topic, tone and forecast signals so those keep a steady base),
+// since (the day a market feed was added), outlet (sources from the same outlet count once when counting outlets).
 // Run by a scheduled workflow, or locally: cd scripts && npm ci && node build-news.js
 // Only a short extract is stored per article, never the full text; every item links to its source.
 const fs = require("fs");
@@ -17,6 +22,7 @@ const NEWS = process.env.NEWS_DIR || path.join(ROOT, "news");
 const NOW = process.env.NEWS_NOW ? Date.parse(process.env.NEWS_NOW) : Date.now(); // overridable for tests
 const signals = require("./signals");
 const indicators = require("./indicators");
+const market = require("./market");
 const UA = "Mozilla/5.0 (compatible; irtiq7-news-builder; +https://irtiq7.github.io/ai_news.html)";
 const DEFAULT_LIMIT = 20;          // items kept per source
 const ARTICLE_FETCHES_PER_SOURCE = 20;
@@ -302,6 +308,7 @@ async function main() {
       let entries = parseFeed(xml);
       if (src.filter) { const re = new RegExp(src.filter, "i"); entries = entries.filter((e) => re.test(e.title + " " + stripHtml(e.html))); }
       else if (!entries.length) throw new Error("no items");
+      if (src.exclude) { const re = new RegExp(src.exclude, "i"); entries = entries.filter((e) => !re.test(e.title + " " + e.url)); }
       const now = Date.now();
       const items = entries.map((e) => ({ ...e, ts: Date.parse(e.date) })).map((e) => ({ ...e, ts: Number.isFinite(e.ts) && e.ts < now + 864e5 ? e.ts : now }))
         .sort((a, b) => b.ts - a.ts).slice(0, src.limit || DEFAULT_LIMIT);
@@ -329,7 +336,7 @@ async function main() {
       const old = prevById.get(id);
       if (old && old.sourceId === src.id) { built.push(old); continue; }       // already summarised
       let body = cleanBlurb(stripHtml(e.html)), image = e.image, fullText = body.split(/\s+/).length >= 250;
-      if (!src.paywalled && body.length < 600 && fetched < ARTICLE_FETCHES_PER_SOURCE && !src.id.startsWith("arxiv")) {
+      if (!src.paywalled && src.articles !== false && body.length < 600 && fetched < ARTICLE_FETCHES_PER_SOURCE && !src.id.startsWith("arxiv")) {
         fetched++;
         try {
           const a = await fetchArticle(e.url);
@@ -404,13 +411,18 @@ async function main() {
   for (const f of fs.readdirSync(archDir).sort()) for (const i of JSON.parse(fs.readFileSync(path.join(archDir, f), "utf8"))) all.set(i.id, i);
   const arch = [...all.values()];
   arch.forEach((i) => { i.tw = signals.titleTerms(i.n || ""); }); // terms from headlines only, so steady words look steady
+  // Feeds added for market news are left out of trends, ideas, topics, tone and forecasts, so adding them does not look like a surge
+  // and the forecast record keeps the base its questions were written on. They are used by news/market.json.
+  const marketOnly = new Set(sourcesFile.sources.filter((s) => s.market).map((s) => s.id));
+  const core = arch.filter((i) => !marketOnly.has(i.s)), coreItems = itemsOut.filter((i) => !marketOnly.has(i.sourceId));
+  const coreSourceCount = sourcesFile.sources.length - marketOnly.size;
 
   // ---- Topic trends (last 30 days, by published day)
   const days = Array.from({ length: TREND_DAYS }, (_, k) => day(NOW - (TREND_DAYS - 1 - k) * 864e5));
   const trends = { days, categories: {} };
   for (const cat of Object.keys(sourcesFile.topics)) {
     const counts = {};
-    for (const i of arch) {
+    for (const i of core) {
       if (i.c !== cat) continue;
       const di = days.indexOf(day(i.p)); if (di < 0) continue;
       for (const t of i.t || []) (counts[t] = counts[t] || new Array(TREND_DAYS).fill(0))[di]++;
@@ -420,15 +432,15 @@ async function main() {
   written(path.join(NEWS, "trends.json"), JSON.stringify(trends) + "\n", "news/trends.json");
 
   // ---- Signals: emerging ideas, topic momentum, market mood, cross-outlet stories
-  const baseline = signals.baselineStats(arch, NOW);
-  const emerging = baseline.ready ? signals.computeEmerging(arch, NOW, { field: "tw", minRecent: 5, minRatio: 2.2, specific: true }) : [];
-  const discussed = baseline.ready ? [] : signals.mostDiscussed(arch, NOW, { field: "tw" });
-  const mood = signals.computeMood(arch, NOW);
-  const scored = itemsOut.filter((i) => i.category === "business" && NOW - Date.parse(i.published) < 7 * 864e5)
+  const baseline = signals.baselineStats(core, NOW);
+  const emerging = baseline.ready ? signals.computeEmerging(core, NOW, { field: "tw", minRecent: 5, minRatio: 2.2, specific: true }) : [];
+  const discussed = baseline.ready ? [] : signals.mostDiscussed(core, NOW, { field: "tw" });
+  const mood = signals.computeMood(core, NOW);
+  const scored = coreItems.filter((i) => i.category === "business" && NOW - Date.parse(i.published) < 7 * 864e5)
     .map((i) => ({ id: i.id, m: signals.moodScore(i.title + " " + i.summary) })).filter((x) => x.m != null);
   mood.up = scored.filter((x) => x.m > 0).sort((a, b) => b.m - a.m).slice(0, 3).map((x) => x.id);
   mood.down = scored.filter((x) => x.m < 0).sort((a, b) => a.m - b.m).slice(0, 3).map((x) => x.id);
-  const agreement = signals.clusterStories(itemsOut).map((g) => ({
+  const agreement = signals.clusterStories(coreItems).map((g) => ({
     title: g[0].title, outlets: new Set(g.map((x) => x.sourceId)).size, items: g.map((x) => ({ id: x.id, source: x.sourceId, lean: (sourcesFile.sources.find((s) => s.id === x.sourceId) || { lean: { label: "Not rated" } }).lean.label })),
   }));
   // every story id the page may need to show, with its title, link, outlet and date
@@ -443,26 +455,31 @@ async function main() {
       mood: "Share of upbeat vs worried words in business headlines (word lists are published). A reading of the words, not of the market.",
       agreement: "Headlines from different outlets that share most of their key words.",
     },
-    sources: Object.fromEntries(sourcesFile.sources.map((x) => [x.id, { name: x.name, lean: x.lean.label }])), emerging, most_discussed: discussed, momentum: signals.computeMomentum(arch, NOW), mood, agreement, refs,
+    sources: Object.fromEntries(sourcesFile.sources.map((x) => [x.id, { name: x.name, lean: x.lean.label }])), emerging, most_discussed: discussed, momentum: signals.computeMomentum(core, NOW), mood, agreement, refs,
   };
   written(path.join(NEWS, "signals.json"), JSON.stringify(signalsOut) + "\n", "news/signals.json");
+
+  // ---- Market news: stories that could move stocks, indexes or companies, and why (all feeds, research excluded)
+  const snippets = new Map(itemsOut.map((i) => [i.id, tidySnippet(i.summary).slice(0, 200)]).filter(([, s]) => s));
+  const marketOut = market.buildMarket({ items: arch, snippets, sources: sourcesFile.sources, cfg: sourcesFile.market || {}, now: NOW });
+  written(path.join(NEWS, "market.json"), JSON.stringify(marketOut) + "\n", "news/market.json");
 
   // ---- Forecast ledger: questions are written once and never edited; only outcomes are filled in later
   const fFile = path.join(NEWS, "forecasts.json");
   const ledger = fs.existsSync(fFile) ? JSON.parse(fs.readFileSync(fFile, "utf8")) : { model: signals.MODEL, forecasts: [] };
-  signals.resolveForecasts(ledger.forecasts, arch, NOW);
+  signals.resolveForecasts(ledger.forecasts, core, NOW);
   // Research-only phrases are a small pool, so they qualify at 4 stories instead of 6
-  const earlyPool = baseline.ready ? signals.computeEmerging(arch, NOW, { field: "tw", minRecent: 4, minRatio: 2.2, specific: true }).filter((e) => e.stage === "early") : [];
+  const earlyPool = baseline.ready ? signals.computeEmerging(core, NOW, { field: "tw", minRecent: 4, minRatio: 2.2, specific: true }).filter((e) => e.stage === "early") : [];
   const candidates = baseline.ready ? emerging.concat(earlyPool.filter((e) => !emerging.some((x) => x.term === e.term))) : discussed;
   const wantQuestions = !ledger.forecasts.some((f) => f.model === signals.MODEL2 && NOW - Date.parse(f.made) < 7 * 864e5);
   let defs = new Map();
   if (wantQuestions) {
     // look up names only for the few candidates that can become questions
-    const titlesOf = (term) => arch.filter((i) => (i.tw || []).includes(term)).map((i) => i.n);
+    const titlesOf = (term) => core.filter((i) => (i.tw || []).includes(term)).map((i) => i.n);
     const labels = candidates.slice(0, 14).map((e) => signals.labelFor(e.term, titlesOf(e.term)));
     defs = await loadDefinitions(labels, path.join(NEWS, "definitions.json"));
   }
-  const ctx = { items: arch, sourceCount: sourcesFile.sources.length, story: (id) => { const r = refs[id] || byId.get(id); return r ? { title: r.title, url: r.url, source: r.source, category: r.category, published: r.published, summary: r.summary || "" } : null; }, define: (label) => defs.get(label.toLowerCase()) || null };
+  const ctx = { items: core, sourceCount: coreSourceCount, story: (id) => { const r = refs[id] || byId.get(id); return r ? { title: r.title, url: r.url, source: r.source, category: r.category, published: r.published, summary: r.summary || "" } : null; }, define: (label) => defs.get(label.toLowerCase()) || null };
   // story() needs every story that may be quoted, not only those already in refs
   ledger.forecasts.push(...signals.makeForecastsV2(candidates, ledger.forecasts, NOW, ctx, baseline.ready ? "emerging" : "most-discussed"));
   const indRaw = await loadIndicatorData(path.join(NEWS, "indicators.json")), getRaw = (spec) => indRaw.get(spec.id) || null;

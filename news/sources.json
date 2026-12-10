@@ -548,13 +548,18 @@
     },
     {
       "id": "yahoo-finance",
-      "name": "Yahoo Finance",
+      "name": "Yahoo Finance: US large caps",
       "category": "business",
-      "url": "https://finance.yahoo.com/news/rssindex",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=NVDA,AAPL,MSFT,AMZN,GOOGL,META,AVGO,TSLA,BRK-B,JPM,LLY,WMT,ORCL,XOM,NFLX,AMD,COST,UNH,BAC,MA&region=US&lang=en-US",
       "lean": {
         "label": "Not rated",
         "basis": "No verified public rating"
-      }
+      },
+      "market": true,
+      "since": "2026-11-15",
+      "articles": false,
+      "limit": 30,
+      "exclude": "fool\\.com|zacks\\.com|simplywall\\.st|247wallst|insidermonkey|investorplace|gurufocus|marketbeat|^(?:Should You|Is It Time|Prediction:|\\d+ )|Better Buy|to Buy (?:Now|Before|and Hold)|Millionaire|Retire"
     },
     {
       "id": "ft",
@@ -633,6 +638,974 @@
         "label": "Not rated",
         "basis": "No verified public rating"
       }
+    },
+    {
+      "id": "yahoo-denmark",
+      "name": "Yahoo Finance: Danish large caps",
+      "outlet": "yahoo-finance",
+      "category": "business",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=NOVO-B.CO,MAERSK-B.CO,DSV.CO,ORSTED.CO,VWS.CO,CARL-B.CO,GMAB.CO,DANSKE.CO,COLO-B.CO,NSIS-B.CO,ZEAL.CO&region=US&lang=en-US",
+      "market": true,
+      "since": "2026-11-15",
+      "articles": false,
+      "limit": 30,
+      "exclude": "fool\\.com|zacks\\.com|simplywall\\.st|247wallst|insidermonkey|investorplace|gurufocus|marketbeat|^(?:Should You|Is It Time|Prediction:|\\d+ )|Better Buy|to Buy (?:Now|Before|and Hold)|Millionaire|Retire",
+      "lean": {
+        "label": "Not rated",
+        "basis": "No verified public rating"
+      }
+    },
+    {
+      "id": "ft-companies",
+      "name": "Financial Times: Companies",
+      "outlet": "ft",
+      "category": "business",
+      "url": "https://www.ft.com/companies?format=rss",
+      "paywalled": true,
+      "market": true,
+      "since": "2026-11-15",
+      "articles": false,
+      "limit": 25,
+      "lean": {
+        "label": "Center",
+        "basis": "MBFC: Least Biased (0.4), high factual reporting",
+        "url": "https://mediabiasfactcheck.com/financial-times/"
+      }
+    },
+    {
+      "id": "bloomberg-business",
+      "name": "Bloomberg Business",
+      "outlet": "bloomberg",
+      "category": "business",
+      "url": "https://feeds.bloomberg.com/business/news.rss",
+      "paywalled": true,
+      "market": true,
+      "since": "2026-11-15",
+      "articles": false,
+      "limit": 20,
+      "lean": {
+        "label": "Lean Left",
+        "basis": "MBFC: Left-Center (-2.4), mostly factual",
+        "url": "https://mediabiasfactcheck.com/bloomberg/"
+      }
+    },
+    {
+      "id": "wsj-business",
+      "name": "WSJ Business",
+      "outlet": "wsj",
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "paywalled": true,
+      "market": true,
+      "since": "2026-11-15",
+      "articles": false,
+      "limit": 40,
+      "lean": {
+        "label": "Lean Right",
+        "basis": "MBFC: Right-Center (4.2), mostly factual",
+        "url": "https://mediabiasfactcheck.com/wall-street-journal/"
+      }
+    },
+    {
+      "id": "cnbc-earnings",
+      "name": "CNBC Earnings",
+      "outlet": "cnbc",
+      "category": "business",
+      "url": "https://www.cnbc.com/id/15839135/device/rss/rss.html",
+      "market": true,
+      "since": "2026-11-15",
+      "articles": false,
+      "limit": 30,
+      "lean": {
+        "label": "Lean Left",
+        "basis": "MBFC: Left-Center (-3.3), mostly factual",
+        "url": "https://mediabiasfactcheck.com/cnbc/"
+      }
+    },
+    {
+      "id": "cnbc-economy",
+      "name": "CNBC Economy",
+      "outlet": "cnbc",
+      "category": "business",
+      "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
+      "market": true,
+      "since": "2026-11-15",
+      "articles": false,
+      "limit": 30,
+      "lean": {
+        "label": "Lean Left",
+        "basis": "MBFC: Left-Center (-3.3), mostly factual",
+        "url": "https://mediabiasfactcheck.com/cnbc/"
+      }
+    },
+    {
+      "id": "fed-press",
+      "name": "Federal Reserve",
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "market": true,
+      "since": "2026-11-15",
+      "articles": false,
+      "limit": 10,
+      "filter": "FOMC|Federal Open Market Committee|monetary policy|discount rate|stress test|Beige Book|minutes|balance sheet|interest rate|Powell",
+      "lean": {
+        "label": "Not rated",
+        "basis": "Primary source: press releases of the US central bank"
+      }
     }
-  ]
+  ],
+  "market": {
+    "note": "Companies and indexes the Signals page tracks by name in headlines. Single words match with exact capitals; phrases of several words in any case. Edit freely: a company here gets a card on the board when it is in the news. 'also' lists other tickers (for example an ADR) that mean the same company. 'match' replaces the name and aliases when the plain name is too common a word (Strategy). 'exclude' lists phrases that contain the name but mean something else. 'outlook' links an index to the indicator of the same name on the page.",
+    "companies": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "aliases": [
+          "NVIDIA",
+          "Jensen Huang"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple",
+        "aliases": [
+          "iPhone",
+          "Tim Cook"
+        ],
+        "market": "US",
+        "exclude": [
+          "Apple Hospitality",
+          "Apple TV+",
+          "Apple Daily"
+        ]
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "aliases": [
+          "Satya Nadella"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "aliases": [
+          "Google",
+          "Waymo",
+          "Sundar Pichai"
+        ],
+        "market": "US",
+        "also": [
+          "GOOG"
+        ]
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "aliases": [
+          "AWS",
+          "Andy Jassy"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "aliases": [
+          "Meta Platforms",
+          "Facebook",
+          "Instagram",
+          "WhatsApp",
+          "Zuckerberg"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "AMD",
+        "name": "AMD",
+        "aliases": [
+          "Advanced Micro Devices",
+          "Lisa Su"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "TSM",
+        "name": "TSMC",
+        "aliases": [
+          "Taiwan Semiconductor"
+        ],
+        "market": "Asia"
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "QCOM",
+        "name": "Qualcomm",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "ASML",
+        "name": "ASML",
+        "aliases": [],
+        "market": "EU"
+      },
+      {
+        "ticker": "ARM",
+        "name": "Arm Holdings",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "ORCL",
+        "name": "Oracle",
+        "aliases": [
+          "Larry Ellison"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "CRM",
+        "name": "Salesforce",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "ADBE",
+        "name": "Adobe",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "IBM",
+        "name": "IBM",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "CSCO",
+        "name": "Cisco",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "NFLX",
+        "name": "Netflix",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "PLTR",
+        "name": "Palantir",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "CRWV",
+        "name": "CoreWeave",
+        "aliases": [
+          "Coreweave"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "SMCI",
+        "name": "Super Micro",
+        "aliases": [
+          "Supermicro",
+          "Super Micro Computer"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "BRK-B",
+        "name": "Berkshire Hathaway",
+        "aliases": [
+          "Berkshire",
+          "Buffett"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "JPM",
+        "name": "JPMorgan",
+        "aliases": [
+          "JPMorgan Chase",
+          "JP Morgan",
+          "J.P. Morgan",
+          "Jamie Dimon"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "GS",
+        "name": "Goldman Sachs",
+        "aliases": [
+          "Goldman"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "MS",
+        "name": "Morgan Stanley",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "BAC",
+        "name": "Bank of America",
+        "aliases": [
+          "BofA"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "C",
+        "name": "Citigroup",
+        "aliases": [
+          "Citi"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "WFC",
+        "name": "Wells Fargo",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "BLK",
+        "name": "BlackRock",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "MA",
+        "name": "Mastercard",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "PYPL",
+        "name": "PayPal",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "COIN",
+        "name": "Coinbase",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "MSTR",
+        "name": "Strategy",
+        "aliases": [
+          "MicroStrategy",
+          "Michael Saylor"
+        ],
+        "market": "US",
+        "match": [
+          "MicroStrategy",
+          "Michael Saylor",
+          "Strategy Inc"
+        ]
+      },
+      {
+        "ticker": "HOOD",
+        "name": "Robinhood",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "LLY",
+        "name": "Eli Lilly",
+        "aliases": [
+          "Lilly"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "UNH",
+        "name": "UnitedHealth",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "JNJ",
+        "name": "Johnson & Johnson",
+        "aliases": [
+          "J&J"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "PFE",
+        "name": "Pfizer",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "MRK",
+        "name": "Merck",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "ABBV",
+        "name": "AbbVie",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "CVS",
+        "name": "CVS Health",
+        "aliases": [
+          "CVS"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "XOM",
+        "name": "Exxon Mobil",
+        "aliases": [
+          "Exxon",
+          "ExxonMobil"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "CVX",
+        "name": "Chevron",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "WMT",
+        "name": "Walmart",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "COST",
+        "name": "Costco",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "HD",
+        "name": "Home Depot",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "KO",
+        "name": "Coca-Cola",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "PEP",
+        "name": "PepsiCo",
+        "aliases": [
+          "Pepsi"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "MCD",
+        "name": "McDonald's",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "DIS",
+        "name": "Disney",
+        "aliases": [
+          "Walt Disney"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "BA",
+        "name": "Boeing",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "CAT",
+        "name": "Caterpillar",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "GM",
+        "name": "General Motors",
+        "aliases": [
+          "GM"
+        ],
+        "market": "US",
+        "exclude": [
+          "GM crops"
+        ]
+      },
+      {
+        "ticker": "NKE",
+        "name": "Nike",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "SBUX",
+        "name": "Starbucks",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "UBER",
+        "name": "Uber",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "KHC",
+        "name": "Kraft Heinz",
+        "aliases": [],
+        "market": "US"
+      },
+      {
+        "ticker": "WBD",
+        "name": "Warner Bros. Discovery",
+        "aliases": [
+          "Warner Bros"
+        ],
+        "market": "US"
+      },
+      {
+        "ticker": "NOVO-B",
+        "name": "Novo Nordisk",
+        "aliases": [
+          "Novo",
+          "Wegovy",
+          "Ozempic"
+        ],
+        "market": "DK",
+        "also": [
+          "NVO"
+        ]
+      },
+      {
+        "ticker": "MAERSK-B",
+        "name": "Maersk",
+        "aliases": [
+          "Mærsk",
+          "Moller-Maersk",
+          "Møller-Mærsk",
+          "A.P. Moller"
+        ],
+        "market": "DK"
+      },
+      {
+        "ticker": "DSV",
+        "name": "DSV",
+        "aliases": [],
+        "market": "DK"
+      },
+      {
+        "ticker": "ORSTED",
+        "name": "Ørsted",
+        "aliases": [
+          "Orsted"
+        ],
+        "market": "DK"
+      },
+      {
+        "ticker": "VWS",
+        "name": "Vestas",
+        "aliases": [],
+        "market": "DK"
+      },
+      {
+        "ticker": "CARL-B",
+        "name": "Carlsberg",
+        "aliases": [],
+        "market": "DK"
+      },
+      {
+        "ticker": "GMAB",
+        "name": "Genmab",
+        "aliases": [],
+        "market": "DK"
+      },
+      {
+        "ticker": "DANSKE",
+        "name": "Danske Bank",
+        "aliases": [],
+        "market": "DK"
+      },
+      {
+        "ticker": "COLO-B",
+        "name": "Coloplast",
+        "aliases": [],
+        "market": "DK"
+      },
+      {
+        "ticker": "NSIS-B",
+        "name": "Novonesis",
+        "aliases": [],
+        "market": "DK"
+      },
+      {
+        "ticker": "ZEAL",
+        "name": "Zealand Pharma",
+        "aliases": [],
+        "market": "DK"
+      },
+      {
+        "ticker": "SAP",
+        "name": "SAP",
+        "aliases": [],
+        "market": "EU"
+      },
+      {
+        "ticker": "SIE",
+        "name": "Siemens",
+        "aliases": [],
+        "market": "EU",
+        "also": [
+          "SIEGY"
+        ]
+      },
+      {
+        "ticker": "NESN",
+        "name": "Nestlé",
+        "aliases": [
+          "Nestle"
+        ],
+        "market": "EU"
+      },
+      {
+        "ticker": "MC",
+        "name": "LVMH",
+        "aliases": [],
+        "market": "EU"
+      },
+      {
+        "ticker": "SHEL",
+        "name": "Shell",
+        "aliases": [],
+        "market": "EU",
+        "exclude": [
+          "shell company",
+          "shell companies"
+        ]
+      },
+      {
+        "ticker": "BP",
+        "name": "BP",
+        "aliases": [],
+        "market": "EU"
+      },
+      {
+        "ticker": "AZN",
+        "name": "AstraZeneca",
+        "aliases": [],
+        "market": "EU"
+      },
+      {
+        "ticker": "NOVN",
+        "name": "Novartis",
+        "aliases": [],
+        "market": "EU"
+      },
+      {
+        "ticker": "ROG",
+        "name": "Roche",
+        "aliases": [],
+        "market": "EU"
+      },
+      {
+        "ticker": "HSBA",
+        "name": "HSBC",
+        "aliases": [],
+        "market": "EU"
+      },
+      {
+        "ticker": "UBSG",
+        "name": "UBS",
+        "aliases": [],
+        "market": "EU"
+      },
+      {
+        "ticker": "9988",
+        "name": "Alibaba",
+        "aliases": [],
+        "market": "Asia",
+        "also": [
+          "BABA"
+        ]
+      },
+      {
+        "ticker": "0700",
+        "name": "Tencent",
+        "aliases": [],
+        "market": "Asia"
+      },
+      {
+        "ticker": "005930",
+        "name": "Samsung",
+        "aliases": [
+          "Samsung Electronics"
+        ],
+        "market": "Asia"
+      },
+      {
+        "ticker": "7203",
+        "name": "Toyota",
+        "aliases": [],
+        "market": "Asia"
+      },
+      {
+        "ticker": "9984",
+        "name": "SoftBank",
+        "aliases": [],
+        "market": "Asia"
+      },
+      {
+        "ticker": "1211",
+        "name": "BYD",
+        "aliases": [],
+        "market": "Asia"
+      }
+    ],
+    "indexes": [
+      {
+        "id": "sp500",
+        "name": "S&P 500 (US market)",
+        "outlook": "us-stocks",
+        "aliases": [
+          "S&P 500",
+          "S&P",
+          "SPX",
+          "SPY",
+          "Wall Street",
+          "U.S. stocks",
+          "US stocks",
+          "U.S. stock",
+          "US stock",
+          "U.S. equities",
+          "US equities",
+          "stock futures",
+          "U.S. stock futures",
+          "American stocks"
+        ],
+        "exclude": [
+          "S&P Global"
+        ]
+      },
+      {
+        "id": "nasdaq",
+        "name": "Nasdaq",
+        "aliases": [
+          "Nasdaq",
+          "NASDAQ",
+          "Nasdaq 100",
+          "Nasdaq Composite",
+          "QQQ",
+          "tech stocks",
+          "tech shares",
+          "tech-heavy"
+        ]
+      },
+      {
+        "id": "dow",
+        "name": "Dow Jones",
+        "aliases": [
+          "Dow",
+          "Dow Jones",
+          "DJIA",
+          "blue chips",
+          "blue-chip stocks"
+        ]
+      },
+      {
+        "id": "russell",
+        "name": "Russell 2000 (small caps)",
+        "aliases": [
+          "Russell 2000",
+          "small caps",
+          "small-cap stocks",
+          "small-caps"
+        ]
+      },
+      {
+        "id": "vix",
+        "name": "VIX (volatility)",
+        "outlook": "us-vix",
+        "aliases": [
+          "VIX",
+          "volatility index",
+          "fear gauge"
+        ]
+      },
+      {
+        "id": "stoxx",
+        "name": "STOXX 600 (Europe)",
+        "aliases": [
+          "Stoxx",
+          "STOXX",
+          "Stoxx 600",
+          "Euro Stoxx",
+          "European shares",
+          "European stocks",
+          "European stock",
+          "European equities",
+          "European markets",
+          "European tech",
+          "Europe's stocks",
+          "Europe stocks"
+        ]
+      },
+      {
+        "id": "dax",
+        "name": "DAX (Germany)",
+        "aliases": [
+          "DAX",
+          "German stocks",
+          "German shares"
+        ]
+      },
+      {
+        "id": "ftse",
+        "name": "FTSE 100 (UK)",
+        "aliases": [
+          "FTSE",
+          "FTSE 100",
+          "London stocks",
+          "UK stocks",
+          "U.K. stocks",
+          "British stocks",
+          "UK shares",
+          "London shares"
+        ]
+      },
+      {
+        "id": "c25",
+        "name": "OMX Copenhagen 25 (Denmark)",
+        "aliases": [
+          "OMXC25",
+          "C25",
+          "OMX Copenhagen",
+          "Copenhagen stocks",
+          "Danish stocks",
+          "Danish shares",
+          "Copenhagen bourse"
+        ]
+      },
+      {
+        "id": "nikkei",
+        "name": "Nikkei 225 (Japan)",
+        "aliases": [
+          "Nikkei",
+          "Topix",
+          "TOPIX",
+          "Japanese stocks",
+          "Japanese shares",
+          "Tokyo stocks",
+          "Japan stocks"
+        ]
+      },
+      {
+        "id": "china",
+        "name": "China & Hong Kong",
+        "aliases": [
+          "Hang Seng",
+          "Shanghai Composite",
+          "CSI 300",
+          "Chinese stocks",
+          "China stocks",
+          "Chinese shares",
+          "Chinese tech",
+          "Chinese AI",
+          "Hong Kong stocks",
+          "Hong Kong shares"
+        ]
+      },
+      {
+        "id": "india",
+        "name": "Nifty & Sensex (India)",
+        "aliases": [
+          "Nifty",
+          "Sensex",
+          "Indian shares",
+          "Indian stocks",
+          "India stocks"
+        ]
+      },
+      {
+        "id": "asia",
+        "name": "Asian markets",
+        "aliases": [
+          "Asian markets",
+          "Asian stocks",
+          "Asian shares",
+          "Asian tech",
+          "Asia stocks",
+          "Asia's stock",
+          "Asia's stocks",
+          "Asia-Pacific stocks",
+          "Asia's market",
+          "Asian equities"
+        ]
+      },
+      {
+        "id": "em",
+        "name": "Emerging markets",
+        "aliases": [
+          "emerging markets",
+          "emerging-market stocks",
+          "EM stocks",
+          "emerging-markets"
+        ]
+      },
+      {
+        "id": "global",
+        "name": "Global stocks",
+        "aliases": [
+          "global stocks",
+          "world stocks",
+          "global equities",
+          "global equity",
+          "MSCI World",
+          "MSCI",
+          "Global equity funds"
+        ]
+      }
+    ]
+  }
 }
