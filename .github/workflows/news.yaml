@@ -1,11 +1,13 @@
 # Copy this file to .github/workflows/news.yml (GitHub's web editor works), then run it once from the Actions tab.
-# Rebuilds the AI news data once a day: news/latest.json, news/trends.json and the slim news/archive/ copy.
+# Rebuilds the AI news data every 6 hours: news/latest.json, news/trends.json and the slim news/archive/ copy.
 # See scripts/build-news.js and news/sources.json.
 name: Build news
 
 on:
+  # GitHub often starts scheduled runs many hours late (the 05:23 run was landing at 14:00-19:00 UTC),
+  # so run every 6 hours. Re-runs on the same day are safe: they overwrite that day's archive file.
   schedule:
-    - cron: "23 5 * * *"
+    - cron: "23 */6 * * *"
   workflow_dispatch:
 
 permissions:
