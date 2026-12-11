@@ -18708,10 +18708,11 @@
     "resolution": "Uses the value for the week ending 5 December 2026 as first shown by US Department of Labor, via FRED. Yes if it is above the 4-week average. Figures can be revised afterwards, and the first value shown is the one used."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 193000,
+   "brier": 0.203,
+   "log_score": 0.598,
+   "result_note": "The value was 193,000 against a bar of 196,000 (-3,000)."
   },
   {
    "id": "f-2026-11-26-us-10y-yield",
@@ -24683,6 +24684,225 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-12-11-us-jobless-claims",
+   "made": "2026-12-11",
+   "resolves": "2026-12-25",
+   "kind": "indicator",
+   "indicator": "us-jobless-claims",
+   "domain": "jobs",
+   "label": "US weekly jobless claims",
+   "term": "us-jobless-claims",
+   "h_steps": 2,
+   "target_date": "2026-12-19",
+   "threshold": 192000,
+   "direction": "above_avg",
+   "p": 0.45,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will US initial jobless claims for the week ending 19 December 2026 be above 192,000, the average of the last 4 weeks?",
+   "context": {
+    "measure": {
+     "why": "The number of people who filed a first claim for unemployment benefits in a week. It is published every Thursday and moves quickly, so it is an early sign of layoffs.",
+     "unit": "",
+     "source": {
+      "kind": "fred",
+      "series": "ICSA",
+      "name": "US Department of Labor, via FRED",
+      "url": "https://fred.stlouisfed.org/series/ICSA"
+     },
+     "lag": "published on the Thursday after the week ends",
+     "freq": "weekly"
+    },
+    "latest": {
+     "date": "2026-12-05",
+     "value": 193000
+    },
+    "history": [
+     {
+      "d": "2026-04-04",
+      "v": 218000
+     },
+     {
+      "d": "2026-04-11",
+      "v": 208000
+     },
+     {
+      "d": "2026-04-18",
+      "v": 215000
+     },
+     {
+      "d": "2026-04-25",
+      "v": 190000
+     },
+     {
+      "d": "2026-05-02",
+      "v": 199000
+     },
+     {
+      "d": "2026-05-09",
+      "v": 212000
+     },
+     {
+      "d": "2026-05-16",
+      "v": 210000
+     },
+     {
+      "d": "2026-05-23",
+      "v": 212000
+     },
+     {
+      "d": "2026-05-30",
+      "v": 225000
+     },
+     {
+      "d": "2026-06-06",
+      "v": 230000
+     },
+     {
+      "d": "2026-06-13",
+      "v": 227000
+     },
+     {
+      "d": "2026-06-20",
+      "v": 216000
+     },
+     {
+      "d": "2026-06-27",
+      "v": 217000
+     },
+     {
+      "d": "2026-07-04",
+      "v": 217000
+     },
+     {
+      "d": "2026-07-11",
+      "v": 209000
+     },
+     {
+      "d": "2026-07-18",
+      "v": 189000
+     },
+     {
+      "d": "2026-07-25",
+      "v": 198000
+     },
+     {
+      "d": "2026-08-01",
+      "v": 200000
+     },
+     {
+      "d": "2026-08-08",
+      "v": 212000
+     },
+     {
+      "d": "2026-08-15",
+      "v": 207000
+     },
+     {
+      "d": "2026-08-22",
+      "v": 204000
+     },
+     {
+      "d": "2026-08-29",
+      "v": 207000
+     },
+     {
+      "d": "2026-09-05",
+      "v": 207000
+     },
+     {
+      "d": "2026-09-12",
+      "v": 198000
+     },
+     {
+      "d": "2026-09-19",
+      "v": 198000
+     },
+     {
+      "d": "2026-09-26",
+      "v": 199000
+     },
+     {
+      "d": "2026-10-03",
+      "v": 198000
+     },
+     {
+      "d": "2026-10-10",
+      "v": 200000
+     },
+     {
+      "d": "2026-10-17",
+      "v": 195000
+     },
+     {
+      "d": "2026-10-24",
+      "v": 195000
+     },
+     {
+      "d": "2026-10-31",
+      "v": 191000
+     },
+     {
+      "d": "2026-11-07",
+      "v": 202000
+     },
+     {
+      "d": "2026-11-14",
+      "v": 202000
+     },
+     {
+      "d": "2026-11-21",
+      "v": 191000
+     },
+     {
+      "d": "2026-11-28",
+      "v": 181000
+     },
+     {
+      "d": "2026-12-05",
+      "v": 193000
+     }
+    ],
+    "trend": {
+     "change": -7000,
+     "over": "8 weeks",
+     "high_52": 230000,
+     "low_52": 181000
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "above_avg",
+     "k": 4,
+     "win": 4,
+     "h": 2,
+     "window_n": 3116,
+     "window_hits": null,
+     "model_p": 0.47,
+     "expected": 191191.2,
+     "sd": 9435,
+     "threshold": 192000,
+     "backtest": {
+      "n": 3095,
+      "ok": true,
+      "base": 0.446,
+      "brier_model": 0.248,
+      "brier_base": 0.247,
+      "skill": -0.004,
+      "hit_rate": 0.543
+     },
+     "weight": 0,
+     "base_rate": 0.446,
+     "final_p": 0.45
+    },
+    "resolution": "Uses the value for the week ending 19 December 2026 as first shown by US Department of Labor, via FRED. Yes if it is above the 4-week average. Figures can be revised afterwards, and the first value shown is the one used."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -24699,18 +24919,18 @@
     "mean_brier": 0.207
    },
    "indicator-v1": {
-    "resolved": 65,
+    "resolved": 66,
     "open": 18,
     "mean_brier": 0.248
    }
   },
   "open": 24,
-  "resolved": 115,
+  "resolved": 116,
   "voided": 0,
   "mean_brier": 0.245,
   "benchmark_brier": 0.25,
   "skill": 0.02,
-  "mean_log_score": 0.684,
+  "mean_log_score": 0.683,
   "calibration": [
    {
     "range": "0-34%",
@@ -24720,7 +24940,7 @@
    },
    {
     "range": "34-67%",
-    "n": 96,
+    "n": 97,
     "mean_p": 0.49,
     "observed": 0.3
    },
