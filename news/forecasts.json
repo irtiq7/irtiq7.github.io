@@ -25343,6 +25343,852 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-12-14-g20",
+   "made": "2026-12-14",
+   "resolves": "2026-12-21",
+   "kind": "term-persistence",
+   "term": "g20",
+   "label": "G20",
+   "threshold": 7,
+   "p": 0.36,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"G20\" be in at least 7 stories between 2026-12-15 and 2026-12-21?",
+   "context": {
+    "definition": {
+     "text": "The Group of 20 (G20) is an intergovernmental forum comprising 19 sovereign countries, the European Union (EU), and the African Union (AU).",
+     "title": "G20",
+     "url": "https://en.wikipedia.org/wiki/G20",
+     "source": "Wikipedia"
+    },
+    "mentions": {
+     "recent": 9,
+     "base_per_week": 0.3,
+     "ratio": 11.5,
+     "outlets": 4,
+     "by_category": {
+      "research": 0,
+      "tech": 0,
+      "business": 9
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      4,
+      4
+     ],
+     "days": [
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14"
+     ],
+     "peak": {
+      "day": "2026-12-13",
+      "count": 4,
+      "share": 0.44
+     },
+     "first_seen": {
+      "business": "2026-10-31"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "13c2b80823",
+      "title": "Wall Street Breakfast Podcast: G20 Opens In Miami Amid Trade Disputes",
+      "url": "https://seekingalpha.com/article/4977642-wall-street-breakfast-podcast-g20-opens-in-miami-amid-trade-disputes?source=feed_all_articles",
+      "source": "seeking-alpha",
+      "category": "business",
+      "published": "2026-12-14T14:20:00.000Z",
+      "summary": "The G20 opens in Miami, with Trump set to host Xi for dinner on Tuesday. (2:00) AstraZeneca is nearing a Rhythm deal worth more than $10.5 billion, The Wall Street Journal reports. And that's going to wrap it up for Wall Street Breakfast."
+     },
+     {
+      "id": "9244c62d22",
+      "title": "Stocks Rise Ahead of Busy Week; OpenAI’s New Model Wins Praise; Trump Hosts G20",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/bloomberg-brief-12-14-2026-video",
+      "source": "bloomberg",
+      "category": "business",
+      "published": "2026-12-14T12:32:06.000Z",
+      "summary": "US equity futures rise ahead of a week packed with central bank decisions and tech earnings. OpenAI’s latest model draws praise from early users after a rocky launch. President Trump hosts G-20 leaders in Florida, with Russian President Vla"
+     },
+     {
+      "id": "42c94cc715",
+      "title": "To Put A Smile On Trump’s Face, G20 Leaders Can Try These Trade Stats",
+      "url": "https://www.forbes.com/sites/kenroberts/2026/12/14/to-put-a-smile-on-trumps-face-g20-leaders-can-try-these-trade-stats/",
+      "source": "forbes",
+      "category": "business",
+      "published": "2026-12-14T10:30:00.000Z",
+      "summary": "Here are some ideas for how G20 heads of state can open a conversation with President Trump, comments that might leave him feeling good."
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 7.7,
+     "expected": 8,
+     "threshold": 7,
+     "model_p": 0.65,
+     "backtest": {
+      "cases": 10322,
+      "hits": 4884,
+      "origins": 47,
+      "horizon_days": 7,
+      "rate": 0.47,
+      "mean_model": 0.74,
+      "shift": -1.17
+     },
+     "final_p": 0.36
+    },
+    "resolution": "Counts distinct stories published 2026-12-15 to 2026-12-21 (UTC) whose headline contains \"g20\", across the 31 sources this site reads. 7 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 9,
+    "base_per_week": 0.3,
+    "lambda": 7.7
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-14-goldman-sachs",
+   "made": "2026-12-14",
+   "resolves": "2026-12-21",
+   "kind": "term-persistence",
+   "term": "goldman sachs",
+   "label": "Goldman Sachs",
+   "threshold": 7,
+   "p": 0.36,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"Goldman Sachs\" be in at least 7 stories between 2026-12-15 and 2026-12-21?",
+   "context": {
+    "definition": {
+     "text": "The Goldman Sachs Group, Inc. is an American multinational investment bank and financial services company. It was founded in 1869 and is headquartered in the Battery Park City neighborhood of Manhattan in New York City, with offices in many financial centers worldwide.",
+     "title": "Goldman Sachs",
+     "url": "https://en.wikipedia.org/wiki/Goldman_Sachs",
+     "source": "Wikipedia"
+    },
+    "mentions": {
+     "recent": 9,
+     "base_per_week": 0.3,
+     "ratio": 11.5,
+     "outlets": 3,
+     "by_category": {
+      "research": 0,
+      "tech": 0,
+      "business": 9
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      5,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "days": [
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14"
+     ],
+     "peak": {
+      "day": "2026-12-09",
+      "count": 5,
+      "share": 0.56
+     },
+     "first_seen": {
+      "business": "2026-10-20"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "f00250f9ec",
+      "title": "Goldman Sachs Tactical Tilt Overlay Fund Q3 2026 Commentary",
+      "url": "https://seekingalpha.com/article/4977462-goldman-sachs-tactical-tilt-overlay-fund-q3-2026-commentary?source=feed_all_articles",
+      "source": "seeking-alpha",
+      "category": "business",
+      "published": "2026-12-13T18:33:00.000Z",
+      "summary": ""
+     },
+     {
+      "id": "8a3c2ee339",
+      "title": "Resilient Consumers Overcome Holiday Inflation Headwinds: Goldman Sachs",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/consumers-overcome-holiday-inflation-headwinds-goldman-video",
+      "source": "bloomberg",
+      "category": "business",
+      "published": "2026-12-11T14:06:22.000Z",
+      "summary": ""
+     },
+     {
+      "id": "7970ec42af",
+      "title": "Equifax at Goldman Sachs conference: mortgage pain, new growth",
+      "url": "https://www.investing.com/news/transcripts/equifax-at-goldman-sachs-conference-mortgage-pain-new-growth-93CH-5077103",
+      "source": "investing",
+      "category": "business",
+      "published": "2026-12-09T18:08:59.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 7.7,
+     "expected": 8,
+     "threshold": 7,
+     "model_p": 0.65,
+     "backtest": {
+      "cases": 10322,
+      "hits": 4884,
+      "origins": 47,
+      "horizon_days": 7,
+      "rate": 0.47,
+      "mean_model": 0.74,
+      "shift": -1.17
+     },
+     "final_p": 0.36
+    },
+    "resolution": "Counts distinct stories published 2026-12-15 to 2026-12-21 (UTC) whose headline contains \"goldman sachs\", across the 31 sources this site reads. 7 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 9,
+    "base_per_week": 0.3,
+    "lambda": 7.7
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-14-york-times",
+   "made": "2026-12-14",
+   "resolves": "2026-12-21",
+   "kind": "term-persistence",
+   "term": "york times",
+   "label": "York Times",
+   "threshold": 4,
+   "p": 0.35,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"York Times\" be in at least 4 stories between 2026-12-15 and 2026-12-21?",
+   "context": {
+    "definition": null,
+    "mentions": {
+     "recent": 5,
+     "base_per_week": 0.7,
+     "ratio": 4.8,
+     "outlets": 4,
+     "by_category": {
+      "research": 0,
+      "tech": 4,
+      "business": 1
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "days": [
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14"
+     ],
+     "peak": {
+      "day": "2026-12-08",
+      "count": 4,
+      "share": 1
+     },
+     "first_seen": {
+      "tech": "2026-11-02",
+      "business": "2026-12-07"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "6bc4b238dc",
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "source": "ars-technica",
+      "category": "tech",
+      "published": "2026-12-08T19:22:29.000Z",
+      "summary": ""
+     },
+     {
+      "id": "735d35294e",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "techcrunch",
+      "category": "tech",
+      "published": "2026-12-08T15:01:22.000Z",
+      "summary": ""
+     },
+     {
+      "id": "127a1e8840",
+      "title": "The New York Times Wants Certain Grok Models Destroyed",
+      "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/08/the-new-york-times-wants-certain-grok-models-destroyed/",
+      "source": "forbes",
+      "category": "business",
+      "published": "2026-12-08T14:38:47.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 4.4,
+     "expected": 4,
+     "threshold": 4,
+     "model_p": 0.63,
+     "backtest": {
+      "cases": 10322,
+      "hits": 4884,
+      "origins": 47,
+      "horizon_days": 7,
+      "rate": 0.47,
+      "mean_model": 0.74,
+      "shift": -1.17
+     },
+     "final_p": 0.35
+    },
+    "resolution": "Counts distinct stories published 2026-12-15 to 2026-12-21 (UTC) whose headline contains \"york times\", across the 31 sources this site reads. 4 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 5,
+    "base_per_week": 0.7,
+    "lambda": 4.4
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-14-doordash",
+   "made": "2026-12-14",
+   "resolves": "2026-12-21",
+   "kind": "term-persistence",
+   "term": "doordash",
+   "label": "DoorDash",
+   "threshold": 4,
+   "p": 0.35,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"DoorDash\" be in at least 4 stories between 2026-12-15 and 2026-12-21?",
+   "context": {
+    "definition": {
+     "text": "DoorDash, Inc. is an American company operating online food ordering and food delivery. It trades under the symbol DASH.",
+     "title": "DoorDash",
+     "url": "https://en.wikipedia.org/wiki/DoorDash",
+     "source": "Wikipedia"
+    },
+    "mentions": {
+     "recent": 5,
+     "base_per_week": 0.7,
+     "ratio": 4.8,
+     "outlets": 3,
+     "by_category": {
+      "research": 0,
+      "tech": 4,
+      "business": 1
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "days": [
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14"
+     ],
+     "peak": {
+      "day": "2026-12-08",
+      "count": 1,
+      "share": 1
+     },
+     "first_seen": {
+      "tech": "2026-10-24",
+      "business": "2026-10-30"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "a31c5a2f13",
+      "title": "50% Off DoorDash Promo Code | December 2026",
+      "url": "https://www.wired.com/story/doordash-promo-code/",
+      "source": "wired",
+      "category": "tech",
+      "published": "2026-12-08T06:00:00.000Z",
+      "summary": ""
+     },
+     {
+      "id": "b9c85b8a18",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "techcrunch",
+      "category": "tech",
+      "published": "2026-12-07T23:21:34.000Z",
+      "summary": ""
+     },
+     {
+      "id": "a42a6d3e82",
+      "title": "DoorDash: No Light At The End Of The Valuation Tunnel",
+      "url": "https://seekingalpha.com/article/4975488-doordash-no-light-at-end-of-valuation-tunnel?source=feed_all_articles",
+      "source": "seeking-alpha",
+      "category": "business",
+      "published": "2026-12-07T17:15:33.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 4.4,
+     "expected": 4,
+     "threshold": 4,
+     "model_p": 0.63,
+     "backtest": {
+      "cases": 10322,
+      "hits": 4884,
+      "origins": 47,
+      "horizon_days": 7,
+      "rate": 0.47,
+      "mean_model": 0.74,
+      "shift": -1.17
+     },
+     "final_p": 0.35
+    },
+    "resolution": "Counts distinct stories published 2026-12-15 to 2026-12-21 (UTC) whose headline contains \"doordash\", across the 31 sources this site reads. 4 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 5,
+    "base_per_week": 0.7,
+    "lambda": 4.4
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-14-lng",
+   "made": "2026-12-14",
+   "resolves": "2026-12-21",
+   "kind": "term-persistence",
+   "term": "lng",
+   "label": "LNG",
+   "threshold": 4,
+   "p": 0.38,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"LNG\" be in at least 4 stories between 2026-12-15 and 2026-12-21?",
+   "context": {
+    "definition": null,
+    "mentions": {
+     "recent": 5,
+     "base_per_week": 2,
+     "ratio": 2.2,
+     "outlets": 4,
+     "by_category": {
+      "research": 0,
+      "tech": 0,
+      "business": 5
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      2
+     ],
+     "days": [
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14"
+     ],
+     "peak": {
+      "day": "2026-12-14",
+      "count": 2,
+      "share": 0.4
+     },
+     "first_seen": {
+      "business": "2026-10-19"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "972d73dfc3",
+      "title": "QatarEnergy Cuts 2027 LNG Supply to Top Indian Buyer by a Third",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/qatarenergy-cuts-2027-lng-supply-to-top-indian-buyer-by-a-third",
+      "source": "bloomberg",
+      "category": "business",
+      "published": "2026-12-14T12:18:40.000Z",
+      "summary": "QatarEnergy has told its biggest Indian customer it will cut liquefied natural gas supplies under a long-term contract by a third next year, offering an early indication of how the war in the Middle East will affect shipments into 2027."
+     },
+     {
+      "id": "9669949f62",
+      "title": "Exxon Is Set To Approve Nearly $45 Billion Of LNG Away From Hormuz",
+      "url": "https://www.forbes.com/sites/guneyyildiz/2026/12/14/exxon-is-set-to-approve-nearly-45-billion-of-lng-away-from-hormuz/",
+      "source": "forbes",
+      "category": "business",
+      "published": "2026-12-14T08:00:00.000Z",
+      "summary": "Exxon LNG plants planned in Mozambique and Papua New Guinea, nearly $45 billion with partners, show Asian buyers now value gas that avoids Hormuz."
+     },
+     {
+      "id": "39a7518d2f",
+      "title": "Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’",
+      "url": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf?syn-25a6b1a6=1",
+      "source": "ft",
+      "category": "business",
+      "published": "2026-12-13T12:00:08.000Z",
+      "summary": "Investments in Mozambique and Papua New Guinea to come as industry diversifies production away from Middle East"
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 4.6,
+     "expected": 5,
+     "threshold": 4,
+     "model_p": 0.67,
+     "backtest": {
+      "cases": 10322,
+      "hits": 4884,
+      "origins": 47,
+      "horizon_days": 7,
+      "rate": 0.47,
+      "mean_model": 0.74,
+      "shift": -1.17
+     },
+     "final_p": 0.38
+    },
+    "resolution": "Counts distinct stories published 2026-12-15 to 2026-12-21 (UTC) whose headline contains \"lng\", across the 31 sources this site reads. 4 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 5,
+    "base_per_week": 2,
+    "lambda": 4.6
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-14-speech-recognition",
+   "made": "2026-12-14",
+   "resolves": "2026-12-21",
+   "kind": "term-persistence",
+   "term": "speech recognition",
+   "label": "Automatic Speech Recognition",
+   "threshold": 4,
+   "p": 0.34,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"Automatic Speech Recognition\" be in at least 4 stories between 2026-12-15 and 2026-12-21?",
+   "context": {
+    "definition": null,
+    "mentions": {
+     "recent": 5,
+     "base_per_week": 0.3,
+     "ratio": 6.7,
+     "outlets": 3,
+     "by_category": {
+      "research": 4,
+      "tech": 1,
+      "business": 0
+     },
+     "daily": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "days": [
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14"
+     ],
+     "peak": {
+      "day": "2026-12-09",
+      "count": 2,
+      "share": 0.4
+     },
+     "first_seen": {
+      "research": "2026-10-19",
+      "tech": "2026-12-09"
+     },
+     "lag_days": 52
+    },
+    "examples": [
+     {
+      "id": "0c22060eab",
+      "title": "A Systematic Study of Dysarthric Speech Recognition across Etiologies and Severity Levels",
+      "url": "https://arxiv.org/abs/2612.13859",
+      "source": "arxiv-eess-as",
+      "category": "research",
+      "published": "2026-12-11T05:00:00.000Z",
+      "summary": ""
+     },
+     {
+      "id": "2a964702e7",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "hf-blog",
+      "category": "research",
+      "published": "2026-12-10T09:18:08.000Z",
+      "summary": "TranscribePsy2-0.6B beats Parakeet-TDT-0.6B-v3 on all 25 Open ASR Leaderboard test sets, with 19% fewer errors in English and 17% fewer in the multilingual track, and makes 20% fewer errors on average across the 24 languages of Common Voice"
+     },
+     {
+      "id": "e3597d00b6",
+      "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
+      "url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+      "source": "marktechpost",
+      "category": "tech",
+      "published": "2026-12-09T23:43:06.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 4.3,
+     "expected": 4,
+     "threshold": 4,
+     "model_p": 0.62,
+     "backtest": {
+      "cases": 10322,
+      "hits": 4884,
+      "origins": 47,
+      "horizon_days": 7,
+      "rate": 0.47,
+      "mean_model": 0.74,
+      "shift": -1.17
+     },
+     "final_p": 0.34
+    },
+    "resolution": "Counts distinct stories published 2026-12-15 to 2026-12-21 (UTC) whose headline contains \"speech recognition\", across the 31 sources this site reads. 4 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 5,
+    "base_per_week": 0.3,
+    "lambda": 4.3
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -25355,7 +26201,7 @@
    },
    "burst-persistence-v2": {
     "resolved": 35,
-    "open": 6,
+    "open": 12,
     "mean_brier": 0.207
    },
    "indicator-v1": {
@@ -25364,7 +26210,7 @@
     "mean_brier": 0.246
    }
   },
-  "open": 24,
+  "open": 30,
   "resolved": 118,
   "voided": 0,
   "mean_brier": 0.244,
