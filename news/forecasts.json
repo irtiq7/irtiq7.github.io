@@ -21203,10 +21203,11 @@
     "resolution": "Counts papers submitted to arXiv from 2026-12-07 to 2026-12-13 (UTC) whose abstract matches the search. Yes if the count is above the average of the last 8 weeks. Papers cross-listed or withdrawn later are not recounted."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 3,
+   "brier": 0.144,
+   "log_score": 0.478,
+   "result_note": "The value was 3 against a bar of 5 (-2)."
   },
   {
    "id": "f-2026-12-02-arxiv-llm",
@@ -21422,10 +21423,11 @@
     "resolution": "Counts papers submitted to arXiv from 2026-12-07 to 2026-12-13 (UTC) whose abstract matches the search. Yes if the count is above the average of the last 8 weeks. Papers cross-listed or withdrawn later are not recounted."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 1,
+   "observed": 843,
+   "brier": 0.27,
+   "log_score": 0.734,
+   "result_note": "The value was 843 against a bar of 840 (+3)."
   },
   {
    "id": "f-2026-12-02-arxiv-world-models",
@@ -21641,10 +21643,11 @@
     "resolution": "Counts papers submitted to arXiv from 2026-12-07 to 2026-12-13 (UTC) whose abstract matches the search. Yes if the count is above the average of the last 8 weeks. Papers cross-listed or withdrawn later are not recounted."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 1,
+   "observed": 103,
+   "brier": 0.137,
+   "log_score": 0.462,
+   "result_note": "The value was 103 against a bar of 91 (+12)."
   },
   {
    "id": "f-2026-12-03-dk-unemployment",
@@ -23806,10 +23809,11 @@
     "resolution": "Uses the last value on or before 14 December 2026 (not older than four days) from S&P Dow Jones Indices, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 7066.17,
+   "brier": 0.36,
+   "log_score": 0.916,
+   "result_note": "The value was 7,066.17, against 7,222.54 at the start (-156.37)."
   },
   {
    "id": "f-2026-12-08-us-vix",
@@ -24025,10 +24029,11 @@
     "resolution": "Uses the last value on or before 14 December 2026 (not older than four days) from Chicago Board Options Exchange, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 23.25,
+   "brier": 0.23,
+   "log_score": 0.654,
+   "result_note": "The value was 23.25, against 23.26 at the start (-0.01)."
   },
   {
    "id": "f-2026-12-08-arxiv-sound-localization",
@@ -24463,10 +24468,11 @@
     "resolution": "Uses the last value on or before 11 December 2026 (not older than four days) from Board of Governors of the Federal Reserve, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 1,
+   "observed": 6.9275,
+   "brier": 0.26,
+   "log_score": 0.713,
+   "result_note": "The value was 6.928, against 6.893 at the start (+0.035)."
   },
   {
    "id": "f-2026-12-09-us-oil",
@@ -26189,6 +26195,1320 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-12-15-us-stocks",
+   "made": "2026-12-15",
+   "resolves": "2026-12-24",
+   "kind": "indicator",
+   "indicator": "us-stocks",
+   "domain": "economy",
+   "label": "S&P 500 stock index",
+   "term": "us-stocks",
+   "h_steps": 1,
+   "target_date": "2026-12-18",
+   "threshold": 7066.17,
+   "direction": "higher",
+   "p": 0.58,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the S&P 500 stock index close higher on 18 December 2026 than on 11 December 2026 (7,066.17)?",
+   "context": {
+    "measure": {
+     "why": "An index of 500 large US companies, the usual shorthand for the stock market. These questions teach base rates: the index rises in more weeks than it falls, yet any single week is close to a coin flip.",
+     "unit": "points",
+     "source": {
+      "kind": "fred",
+      "series": "SP500",
+      "name": "S&P Dow Jones Indices, via FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+     },
+     "lag": "daily close",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-12-11",
+     "value": 7066.17
+    },
+    "history": [
+     {
+      "d": "2026-04-10",
+      "v": 6816.89
+     },
+     {
+      "d": "2026-04-17",
+      "v": 7126.06
+     },
+     {
+      "d": "2026-04-24",
+      "v": 7165.08
+     },
+     {
+      "d": "2026-05-01",
+      "v": 7230.12
+     },
+     {
+      "d": "2026-05-08",
+      "v": 7398.93
+     },
+     {
+      "d": "2026-05-15",
+      "v": 7408.5
+     },
+     {
+      "d": "2026-05-22",
+      "v": 7473.47
+     },
+     {
+      "d": "2026-05-29",
+      "v": 7580.06
+     },
+     {
+      "d": "2026-06-05",
+      "v": 7383.74
+     },
+     {
+      "d": "2026-06-12",
+      "v": 7431.46
+     },
+     {
+      "d": "2026-06-19",
+      "v": 7500.58
+     },
+     {
+      "d": "2026-06-26",
+      "v": 7354.02
+     },
+     {
+      "d": "2026-07-03",
+      "v": 7483.24
+     },
+     {
+      "d": "2026-07-10",
+      "v": 7575.39
+     },
+     {
+      "d": "2026-07-17",
+      "v": 7457.69
+     },
+     {
+      "d": "2026-07-24",
+      "v": 7411.98
+     },
+     {
+      "d": "2026-07-31",
+      "v": 7489.72
+     },
+     {
+      "d": "2026-08-07",
+      "v": 7757.64
+     },
+     {
+      "d": "2026-08-14",
+      "v": 7785.76
+     },
+     {
+      "d": "2026-08-21",
+      "v": 7674.37
+     },
+     {
+      "d": "2026-08-28",
+      "v": 7711.76
+     },
+     {
+      "d": "2026-09-04",
+      "v": 7718.6
+     },
+     {
+      "d": "2026-09-11",
+      "v": 7656.98
+     },
+     {
+      "d": "2026-09-18",
+      "v": 7650.5
+     },
+     {
+      "d": "2026-09-25",
+      "v": 7743.41
+     },
+     {
+      "d": "2026-10-02",
+      "v": 7722.72
+     },
+     {
+      "d": "2026-10-09",
+      "v": 7811.54
+     },
+     {
+      "d": "2026-10-16",
+      "v": 7659.44
+     },
+     {
+      "d": "2026-10-23",
+      "v": 7623.68
+     },
+     {
+      "d": "2026-10-30",
+      "v": 7580.07
+     },
+     {
+      "d": "2026-11-06",
+      "v": 7376.86
+     },
+     {
+      "d": "2026-11-13",
+      "v": 7561.67
+     },
+     {
+      "d": "2026-11-20",
+      "v": 6910.39
+     },
+     {
+      "d": "2026-11-27",
+      "v": 7297.49
+     },
+     {
+      "d": "2026-12-04",
+      "v": 7297.07
+     },
+     {
+      "d": "2026-12-11",
+      "v": 7066.17
+     }
+    ],
+    "trend": {
+     "change": -593.27,
+     "over": "8 weeks",
+     "high_52": 7811.54,
+     "low_52": 6368.85
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 514,
+     "window_hits": null,
+     "model_p": 0.36,
+     "expected": 7023.345,
+     "sd": 118.738,
+     "threshold": 7066.17,
+     "backtest": {
+      "n": 494,
+      "ok": true,
+      "base": 0.577,
+      "brier_model": 0.255,
+      "brier_base": 0.244,
+      "skill": -0.044,
+      "hit_rate": 0.54
+     },
+     "weight": 0,
+     "base_rate": 0.577,
+     "final_p": 0.58
+    },
+    "resolution": "Uses the last value on or before 18 December 2026 (not older than four days) from S&P Dow Jones Indices, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-15-usd-dkk",
+   "made": "2026-12-15",
+   "resolves": "2026-12-24",
+   "kind": "indicator",
+   "indicator": "usd-dkk",
+   "domain": "economy",
+   "label": "US dollar in Danish kroner",
+   "term": "usd-dkk",
+   "h_steps": 1,
+   "target_date": "2026-12-18",
+   "threshold": 6.9275,
+   "direction": "higher",
+   "p": 0.49,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the US dollar in Danish kroner close higher on 18 December 2026 than on 11 December 2026 (6.928)?",
+   "context": {
+    "measure": {
+     "why": "How many Danish kroner one US dollar buys. The krone is tied to the euro, so this moves with the euro–dollar rate. It matters for anyone paid in dollars and living in Denmark, or the other way round.",
+     "unit": "DKK per USD",
+     "source": {
+      "kind": "fred",
+      "series": "DEXDNUS",
+      "name": "Board of Governors of the Federal Reserve, via FRED",
+      "url": "https://fred.stlouisfed.org/series/DEXDNUS"
+     },
+     "lag": "daily, noon buying rate in New York",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-12-11",
+     "value": 6.9275
+    },
+    "history": [
+     {
+      "d": "2026-04-10",
+      "v": 6.3741
+     },
+     {
+      "d": "2026-04-17",
+      "v": 6.332
+     },
+     {
+      "d": "2026-04-24",
+      "v": 6.3769
+     },
+     {
+      "d": "2026-05-01",
+      "v": 6.3568
+     },
+     {
+      "d": "2026-05-08",
+      "v": 6.3467
+     },
+     {
+      "d": "2026-05-15",
+      "v": 6.4279
+     },
+     {
+      "d": "2026-05-22",
+      "v": 6.4394
+     },
+     {
+      "d": "2026-05-29",
+      "v": 6.3992
+     },
+     {
+      "d": "2026-06-05",
+      "v": 6.4803
+     },
+     {
+      "d": "2026-06-12",
+      "v": 6.458
+     },
+     {
+      "d": "2026-06-19",
+      "v": 6.5163
+     },
+     {
+      "d": "2026-06-26",
+      "v": 6.554
+     },
+     {
+      "d": "2026-07-03",
+      "v": 6.5288
+     },
+     {
+      "d": "2026-07-10",
+      "v": 6.5348
+     },
+     {
+      "d": "2026-07-17",
+      "v": 6.534
+     },
+     {
+      "d": "2026-07-24",
+      "v": 6.5665
+     },
+     {
+      "d": "2026-07-31",
+      "v": 6.4886
+     },
+     {
+      "d": "2026-08-07",
+      "v": 6.4675
+     },
+     {
+      "d": "2026-08-14",
+      "v": 6.4549
+     },
+     {
+      "d": "2026-08-21",
+      "v": 6.3981
+     },
+     {
+      "d": "2026-08-28",
+      "v": 6.4445
+     },
+     {
+      "d": "2026-09-04",
+      "v": 6.4327
+     },
+     {
+      "d": "2026-09-11",
+      "v": 6.4417
+     },
+     {
+      "d": "2026-09-18",
+      "v": 6.5197
+     },
+     {
+      "d": "2026-09-25",
+      "v": 6.5575
+     },
+     {
+      "d": "2026-10-02",
+      "v": 6.6574
+     },
+     {
+      "d": "2026-10-09",
+      "v": 6.678
+     },
+     {
+      "d": "2026-10-16",
+      "v": 6.6554
+     },
+     {
+      "d": "2026-10-23",
+      "v": 6.6729
+     },
+     {
+      "d": "2026-10-30",
+      "v": 6.6946
+     },
+     {
+      "d": "2026-11-06",
+      "v": 6.7016
+     },
+     {
+      "d": "2026-11-13",
+      "v": 6.7751
+     },
+     {
+      "d": "2026-11-20",
+      "v": 6.8066
+     },
+     {
+      "d": "2026-11-27",
+      "v": 6.8322
+     },
+     {
+      "d": "2026-12-04",
+      "v": 6.8929
+     },
+     {
+      "d": "2026-12-11",
+      "v": 6.9275
+     }
+    ],
+    "trend": {
+     "change": 0.2721,
+     "over": "8 weeks",
+     "high_52": 6.9275,
+     "low_52": 6.2832
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 2910,
+     "window_hits": null,
+     "model_p": 0.63,
+     "expected": 6.9469,
+     "sd": 0.0565,
+     "threshold": 6.9275,
+     "backtest": {
+      "n": 2890,
+      "ok": true,
+      "base": 0.491,
+      "brier_model": 0.256,
+      "brier_base": 0.25,
+      "skill": -0.026,
+      "hit_rate": 0.526
+     },
+     "weight": 0,
+     "base_rate": 0.491,
+     "final_p": 0.49
+    },
+    "resolution": "Uses the last value on or before 18 December 2026 (not older than four days) from Board of Governors of the Federal Reserve, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-15-us-vix",
+   "made": "2026-12-15",
+   "resolves": "2026-12-24",
+   "kind": "indicator",
+   "indicator": "us-vix",
+   "domain": "economy",
+   "label": "VIX volatility index",
+   "term": "us-vix",
+   "h_steps": 1,
+   "target_date": "2026-12-18",
+   "threshold": 23.25,
+   "direction": "higher",
+   "p": 0.47,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the VIX volatility index close higher on 18 December 2026 than on 11 December 2026 (23.25)?",
+   "context": {
+    "measure": {
+     "why": "The market's expected swing in US stocks over the next 30 days, drawn from option prices and often called the fear gauge. Low readings mean calm, spikes mean investors are paying for protection.",
+     "unit": "points",
+     "source": {
+      "kind": "fred",
+      "series": "VIXCLS",
+      "name": "Chicago Board Options Exchange, via FRED",
+      "url": "https://fred.stlouisfed.org/series/VIXCLS"
+     },
+     "lag": "daily close",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-12-11",
+     "value": 23.25
+    },
+    "history": [
+     {
+      "d": "2026-04-10",
+      "v": 19.23
+     },
+     {
+      "d": "2026-04-17",
+      "v": 17.48
+     },
+     {
+      "d": "2026-04-24",
+      "v": 18.71
+     },
+     {
+      "d": "2026-05-01",
+      "v": 16.99
+     },
+     {
+      "d": "2026-05-08",
+      "v": 17.19
+     },
+     {
+      "d": "2026-05-15",
+      "v": 18.43
+     },
+     {
+      "d": "2026-05-22",
+      "v": 16.7
+     },
+     {
+      "d": "2026-05-29",
+      "v": 15.32
+     },
+     {
+      "d": "2026-06-05",
+      "v": 21.51
+     },
+     {
+      "d": "2026-06-12",
+      "v": 17.68
+     },
+     {
+      "d": "2026-06-19",
+      "v": 16.78
+     },
+     {
+      "d": "2026-06-26",
+      "v": 18.41
+     },
+     {
+      "d": "2026-07-03",
+      "v": 15.81
+     },
+     {
+      "d": "2026-07-10",
+      "v": 15.03
+     },
+     {
+      "d": "2026-07-17",
+      "v": 18.77
+     },
+     {
+      "d": "2026-07-24",
+      "v": 18.58
+     },
+     {
+      "d": "2026-07-31",
+      "v": 15.99
+     },
+     {
+      "d": "2026-08-07",
+      "v": 14.9
+     },
+     {
+      "d": "2026-08-14",
+      "v": 14.25
+     },
+     {
+      "d": "2026-08-21",
+      "v": 15.13
+     },
+     {
+      "d": "2026-08-28",
+      "v": 14.43
+     },
+     {
+      "d": "2026-09-04",
+      "v": 14.53
+     },
+     {
+      "d": "2026-09-11",
+      "v": 15.84
+     },
+     {
+      "d": "2026-09-18",
+      "v": 14.81
+     },
+     {
+      "d": "2026-09-25",
+      "v": 14.87
+     },
+     {
+      "d": "2026-10-02",
+      "v": 15.31
+     },
+     {
+      "d": "2026-10-09",
+      "v": 14.84
+     },
+     {
+      "d": "2026-10-16",
+      "v": 19.99
+     },
+     {
+      "d": "2026-10-23",
+      "v": 19.45
+     },
+     {
+      "d": "2026-10-30",
+      "v": 19.42
+     },
+     {
+      "d": "2026-11-06",
+      "v": 25.64
+     },
+     {
+      "d": "2026-11-13",
+      "v": 19.3
+     },
+     {
+      "d": "2026-11-20",
+      "v": 35.89
+     },
+     {
+      "d": "2026-11-27",
+      "v": 23.76
+     },
+     {
+      "d": "2026-12-04",
+      "v": 21.67
+     },
+     {
+      "d": "2026-12-11",
+      "v": 23.25
+     }
+    ],
+    "trend": {
+     "change": 3.26,
+     "over": "8 weeks",
+     "high_52": 35.89,
+     "low_52": 13.6
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 1920,
+     "window_hits": null,
+     "model_p": 0.56,
+     "expected": 23.569,
+     "sd": 2.168,
+     "threshold": 23.25,
+     "backtest": {
+      "n": 1900,
+      "ok": true,
+      "base": 0.467,
+      "brier_model": 0.266,
+      "brier_base": 0.249,
+      "skill": -0.067,
+      "hit_rate": 0.438
+     },
+     "weight": 0,
+     "base_rate": 0.467,
+     "final_p": 0.47
+    },
+    "resolution": "Uses the last value on or before 18 December 2026 (not older than four days) from Chicago Board Options Exchange, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-15-arxiv-underwater",
+   "made": "2026-12-15",
+   "resolves": "2026-12-29",
+   "kind": "indicator",
+   "indicator": "arxiv-underwater",
+   "domain": "research",
+   "label": "arXiv papers on underwater acoustics and sonar",
+   "term": "arxiv-underwater",
+   "h_steps": 2,
+   "target_date": "2026-12-21",
+   "threshold": 4,
+   "direction": "above_avg",
+   "p": 0.36,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will arXiv receive more than 4 papers on underwater acoustics and sonar in the week starting 21 December 2026, the average of the last 8 weeks?",
+   "context": {
+    "measure": {
+     "why": "Papers submitted to arXiv in a week whose abstracts mention underwater acoustics, sonar or hydrophones. It shows how much researchers are publishing on the topic, not how good the work is.",
+     "unit": "papers",
+     "source": {
+      "kind": "arxiv",
+      "query": "(abs:\"underwater acoustic\" OR abs:sonar OR abs:hydrophone OR abs:\"underwater localization\")",
+      "name": "arXiv, by submission date",
+      "url": "https://arxiv.org/"
+     },
+     "lag": null,
+     "freq": "weekly"
+    },
+    "latest": {
+     "date": "2026-12-07",
+     "value": 3
+    },
+    "history": [
+     {
+      "d": "2026-04-06",
+      "v": 1
+     },
+     {
+      "d": "2026-04-13",
+      "v": 3
+     },
+     {
+      "d": "2026-04-20",
+      "v": 6
+     },
+     {
+      "d": "2026-04-27",
+      "v": 3
+     },
+     {
+      "d": "2026-05-04",
+      "v": 5
+     },
+     {
+      "d": "2026-05-11",
+      "v": 2
+     },
+     {
+      "d": "2026-05-18",
+      "v": 6
+     },
+     {
+      "d": "2026-05-25",
+      "v": 4
+     },
+     {
+      "d": "2026-06-01",
+      "v": 5
+     },
+     {
+      "d": "2026-06-08",
+      "v": 5
+     },
+     {
+      "d": "2026-06-15",
+      "v": 2
+     },
+     {
+      "d": "2026-06-22",
+      "v": 5
+     },
+     {
+      "d": "2026-06-29",
+      "v": 4
+     },
+     {
+      "d": "2026-07-06",
+      "v": 1
+     },
+     {
+      "d": "2026-07-13",
+      "v": 3
+     },
+     {
+      "d": "2026-07-20",
+      "v": 4
+     },
+     {
+      "d": "2026-07-27",
+      "v": 4
+     },
+     {
+      "d": "2026-08-03",
+      "v": 6
+     },
+     {
+      "d": "2026-08-10",
+      "v": 3
+     },
+     {
+      "d": "2026-08-17",
+      "v": 4
+     },
+     {
+      "d": "2026-08-24",
+      "v": 8
+     },
+     {
+      "d": "2026-08-31",
+      "v": 7
+     },
+     {
+      "d": "2026-09-07",
+      "v": 8
+     },
+     {
+      "d": "2026-09-14",
+      "v": 7
+     },
+     {
+      "d": "2026-09-21",
+      "v": 6
+     },
+     {
+      "d": "2026-09-28",
+      "v": 4
+     },
+     {
+      "d": "2026-10-05",
+      "v": 5
+     },
+     {
+      "d": "2026-10-12",
+      "v": 9
+     },
+     {
+      "d": "2026-10-19",
+      "v": 3
+     },
+     {
+      "d": "2026-10-26",
+      "v": 3
+     },
+     {
+      "d": "2026-11-02",
+      "v": 4
+     },
+     {
+      "d": "2026-11-09",
+      "v": 3
+     },
+     {
+      "d": "2026-11-16",
+      "v": 6
+     },
+     {
+      "d": "2026-11-23",
+      "v": 3
+     },
+     {
+      "d": "2026-11-30",
+      "v": 5
+     },
+     {
+      "d": "2026-12-07",
+      "v": 3
+     }
+    ],
+    "trend": {
+     "change": -6,
+     "over": "8 weeks",
+     "high_52": 9,
+     "low_52": 0
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "above_avg",
+     "k": 4,
+     "win": 8,
+     "h": 2,
+     "window_n": 69,
+     "window_hits": null,
+     "model_p": 0.46,
+     "expected": 3.8,
+     "sd": 1.7,
+     "threshold": 4,
+     "backtest": {
+      "n": 56,
+      "ok": true,
+      "base": 0.362,
+      "brier_model": 0.254,
+      "brier_base": 0.23,
+      "skill": -0.105,
+      "hit_rate": 0.625
+     },
+     "weight": 0,
+     "base_rate": 0.362,
+     "final_p": 0.36
+    },
+    "resolution": "Counts papers submitted to arXiv from 2026-12-21 to 2026-12-27 (UTC) whose abstract matches the search. Yes if the count is above the average of the last 8 weeks. Papers cross-listed or withdrawn later are not recounted."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-15-arxiv-llm",
+   "made": "2026-12-15",
+   "resolves": "2026-12-29",
+   "kind": "indicator",
+   "indicator": "arxiv-llm",
+   "domain": "research",
+   "label": "arXiv papers on language models",
+   "term": "arxiv-llm",
+   "h_steps": 2,
+   "target_date": "2026-12-21",
+   "threshold": 810,
+   "direction": "above_avg",
+   "p": 0.5,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will arXiv receive more than 810 papers on language models in the week starting 21 December 2026, the average of the last 8 weeks?",
+   "context": {
+    "measure": {
+     "why": "Papers submitted to arXiv in a week whose abstracts mention language models. A measure of research activity in the area that dominates AI news, not of quality.",
+     "unit": "papers",
+     "source": {
+      "kind": "arxiv",
+      "query": "abs:\"language model\"",
+      "name": "arXiv, by submission date",
+      "url": "https://arxiv.org/"
+     },
+     "lag": null,
+     "freq": "weekly"
+    },
+    "latest": {
+     "date": "2026-12-07",
+     "value": 843
+    },
+    "history": [
+     {
+      "d": "2026-04-06",
+      "v": 998
+     },
+     {
+      "d": "2026-04-13",
+      "v": 965
+     },
+     {
+      "d": "2026-04-20",
+      "v": 820
+     },
+     {
+      "d": "2026-04-27",
+      "v": 750
+     },
+     {
+      "d": "2026-05-04",
+      "v": 1057
+     },
+     {
+      "d": "2026-05-11",
+      "v": 1120
+     },
+     {
+      "d": "2026-05-18",
+      "v": 971
+     },
+     {
+      "d": "2026-05-25",
+      "v": 1208
+     },
+     {
+      "d": "2026-06-01",
+      "v": 1044
+     },
+     {
+      "d": "2026-06-08",
+      "v": 841
+     },
+     {
+      "d": "2026-06-15",
+      "v": 771
+     },
+     {
+      "d": "2026-06-22",
+      "v": 762
+     },
+     {
+      "d": "2026-06-29",
+      "v": 784
+     },
+     {
+      "d": "2026-07-06",
+      "v": 644
+     },
+     {
+      "d": "2026-07-13",
+      "v": 618
+     },
+     {
+      "d": "2026-07-20",
+      "v": 621
+     },
+     {
+      "d": "2026-07-27",
+      "v": 848
+     },
+     {
+      "d": "2026-08-03",
+      "v": 937
+     },
+     {
+      "d": "2026-08-10",
+      "v": 701
+     },
+     {
+      "d": "2026-08-17",
+      "v": 660
+     },
+     {
+      "d": "2026-08-24",
+      "v": 882
+     },
+     {
+      "d": "2026-08-31",
+      "v": 882
+     },
+     {
+      "d": "2026-09-07",
+      "v": 707
+     },
+     {
+      "d": "2026-09-14",
+      "v": 780
+     },
+     {
+      "d": "2026-09-21",
+      "v": 1004
+     },
+     {
+      "d": "2026-09-28",
+      "v": 1556
+     },
+     {
+      "d": "2026-10-05",
+      "v": 1082
+     },
+     {
+      "d": "2026-10-12",
+      "v": 956
+     },
+     {
+      "d": "2026-10-19",
+      "v": 816
+     },
+     {
+      "d": "2026-10-26",
+      "v": 732
+     },
+     {
+      "d": "2026-11-02",
+      "v": 941
+     },
+     {
+      "d": "2026-11-09",
+      "v": 565
+     },
+     {
+      "d": "2026-11-16",
+      "v": 800
+     },
+     {
+      "d": "2026-11-23",
+      "v": 844
+     },
+     {
+      "d": "2026-11-30",
+      "v": 972
+     },
+     {
+      "d": "2026-12-07",
+      "v": 843
+     }
+    ],
+    "trend": {
+     "change": -113,
+     "over": "8 weeks",
+     "high_52": 1556,
+     "low_52": 414
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "above_avg",
+     "k": 4,
+     "win": 8,
+     "h": 2,
+     "window_n": 69,
+     "window_hits": null,
+     "model_p": 0.6,
+     "expected": 860.2,
+     "sd": 197.7,
+     "threshold": 810,
+     "backtest": {
+      "n": 56,
+      "ok": true,
+      "base": 0.5,
+      "brier_model": 0.254,
+      "brier_base": 0.25,
+      "skill": -0.015,
+      "hit_rate": 0.607
+     },
+     "weight": 0,
+     "base_rate": 0.5,
+     "final_p": 0.5
+    },
+    "resolution": "Counts papers submitted to arXiv from 2026-12-21 to 2026-12-27 (UTC) whose abstract matches the search. Yes if the count is above the average of the last 8 weeks. Papers cross-listed or withdrawn later are not recounted."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-15-arxiv-world-models",
+   "made": "2026-12-15",
+   "resolves": "2026-12-29",
+   "kind": "indicator",
+   "indicator": "arxiv-world-models",
+   "domain": "research",
+   "label": "arXiv papers on world models",
+   "term": "arxiv-world-models",
+   "h_steps": 2,
+   "target_date": "2026-12-21",
+   "threshold": 93,
+   "direction": "above_avg",
+   "p": 0.64,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will arXiv receive more than 93 papers on world models in the week starting 21 December 2026, the average of the last 8 weeks?",
+   "context": {
+    "measure": {
+     "why": "Papers submitted to arXiv in a week whose abstracts mention world models, models that learn how an environment changes in response to actions. A gauge of how fast the idea is spreading in research.",
+     "unit": "papers",
+     "source": {
+      "kind": "arxiv",
+      "query": "(abs:\"world model\" OR abs:\"world models\")",
+      "name": "arXiv, by submission date",
+      "url": "https://arxiv.org/"
+     },
+     "lag": null,
+     "freq": "weekly"
+    },
+    "latest": {
+     "date": "2026-12-07",
+     "value": 103
+    },
+    "history": [
+     {
+      "d": "2026-04-06",
+      "v": 35
+     },
+     {
+      "d": "2026-04-13",
+      "v": 23
+     },
+     {
+      "d": "2026-04-20",
+      "v": 32
+     },
+     {
+      "d": "2026-04-27",
+      "v": 33
+     },
+     {
+      "d": "2026-05-04",
+      "v": 53
+     },
+     {
+      "d": "2026-05-11",
+      "v": 78
+     },
+     {
+      "d": "2026-05-18",
+      "v": 52
+     },
+     {
+      "d": "2026-05-25",
+      "v": 52
+     },
+     {
+      "d": "2026-06-01",
+      "v": 63
+     },
+     {
+      "d": "2026-06-08",
+      "v": 67
+     },
+     {
+      "d": "2026-06-15",
+      "v": 62
+     },
+     {
+      "d": "2026-06-22",
+      "v": 66
+     },
+     {
+      "d": "2026-06-29",
+      "v": 64
+     },
+     {
+      "d": "2026-07-06",
+      "v": 40
+     },
+     {
+      "d": "2026-07-13",
+      "v": 44
+     },
+     {
+      "d": "2026-07-20",
+      "v": 46
+     },
+     {
+      "d": "2026-07-27",
+      "v": 51
+     },
+     {
+      "d": "2026-08-03",
+      "v": 59
+     },
+     {
+      "d": "2026-08-10",
+      "v": 59
+     },
+     {
+      "d": "2026-08-17",
+      "v": 46
+     },
+     {
+      "d": "2026-08-24",
+      "v": 55
+     },
+     {
+      "d": "2026-08-31",
+      "v": 51
+     },
+     {
+      "d": "2026-09-07",
+      "v": 51
+     },
+     {
+      "d": "2026-09-14",
+      "v": 65
+     },
+     {
+      "d": "2026-09-21",
+      "v": 98
+     },
+     {
+      "d": "2026-09-28",
+      "v": 164
+     },
+     {
+      "d": "2026-10-05",
+      "v": 130
+     },
+     {
+      "d": "2026-10-12",
+      "v": 119
+     },
+     {
+      "d": "2026-10-19",
+      "v": 76
+     },
+     {
+      "d": "2026-10-26",
+      "v": 64
+     },
+     {
+      "d": "2026-11-02",
+      "v": 69
+     },
+     {
+      "d": "2026-11-09",
+      "v": 50
+     },
+     {
+      "d": "2026-11-16",
+      "v": 111
+     },
+     {
+      "d": "2026-11-23",
+      "v": 112
+     },
+     {
+      "d": "2026-11-30",
+      "v": 157
+     },
+     {
+      "d": "2026-12-07",
+      "v": 103
+     }
+    ],
+    "trend": {
+     "change": -16,
+     "over": "8 weeks",
+     "high_52": 164,
+     "low_52": 13
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "above_avg",
+     "k": 4,
+     "win": 8,
+     "h": 2,
+     "window_n": 69,
+     "window_hits": null,
+     "model_p": 0.96,
+     "expected": 113.4,
+     "sd": 11.6,
+     "threshold": 93,
+     "backtest": {
+      "n": 56,
+      "ok": true,
+      "base": 0.638,
+      "brier_model": 0.298,
+      "brier_base": 0.23,
+      "skill": -0.296,
+      "hit_rate": 0.554
+     },
+     "weight": 0,
+     "base_rate": 0.638,
+     "final_p": 0.64
+    },
+    "resolution": "Counts papers submitted to arXiv from 2026-12-21 to 2026-12-27 (UTC) whose abstract matches the search. Yes if the count is above the average of the last 8 weeks. Papers cross-listed or withdrawn later are not recounted."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -26205,18 +27525,18 @@
     "mean_brier": 0.207
    },
    "indicator-v1": {
-    "resolved": 68,
+    "resolved": 74,
     "open": 18,
-    "mean_brier": 0.246
+    "mean_brier": 0.245
    }
   },
   "open": 30,
-  "resolved": 118,
+  "resolved": 124,
   "voided": 0,
-  "mean_brier": 0.244,
+  "mean_brier": 0.243,
   "benchmark_brier": 0.25,
-  "skill": 0.02,
-  "mean_log_score": 0.681,
+  "skill": 0.03,
+  "mean_log_score": 0.68,
   "calibration": [
    {
     "range": "0-34%",
@@ -26226,9 +27546,9 @@
    },
    {
     "range": "34-67%",
-    "n": 99,
+    "n": 105,
     "mean_p": 0.49,
-    "observed": 0.3
+    "observed": 0.31
    },
    {
     "range": "67-100%",
