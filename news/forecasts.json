@@ -24748,10 +24748,11 @@
     "resolution": "Uses the last value on or before 15 December 2026 (not older than four days) from US Energy Information Administration, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 77.73,
+   "brier": 0.281,
+   "log_score": 0.755,
+   "result_note": "The value was 77.73, against 84.21 at the start (-6.48)."
   },
   {
    "id": "f-2026-12-11-us-jobless-claims",
@@ -27569,6 +27570,225 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-12-16-us-oil",
+   "made": "2026-12-16",
+   "resolves": "2026-12-28",
+   "kind": "indicator",
+   "indicator": "us-oil",
+   "domain": "economy",
+   "label": "WTI crude oil price",
+   "term": "us-oil",
+   "h_steps": 1,
+   "target_date": "2026-12-22",
+   "threshold": 77.73,
+   "direction": "higher",
+   "p": 0.53,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the WTI crude oil price close higher on 22 December 2026 than on 15 December 2026 (77.73)?",
+   "context": {
+    "measure": {
+     "why": "The spot price of West Texas Intermediate crude oil, a benchmark for energy costs that feed into inflation and transport prices. Day-to-day moves are close to a coin flip.",
+     "unit": "USD per barrel",
+     "source": {
+      "kind": "fred",
+      "series": "DCOILWTICO",
+      "name": "US Energy Information Administration, via FRED",
+      "url": "https://fred.stlouisfed.org/series/DCOILWTICO"
+     },
+     "lag": "daily, with a short delay",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-12-15",
+     "value": 77.73
+    },
+    "history": [
+     {
+      "d": "2026-04-14",
+      "v": 93.07
+     },
+     {
+      "d": "2026-04-21",
+      "v": 93.64
+     },
+     {
+      "d": "2026-04-28",
+      "v": 103.45
+     },
+     {
+      "d": "2026-05-05",
+      "v": 105.66
+     },
+     {
+      "d": "2026-05-12",
+      "v": 105.78
+     },
+     {
+      "d": "2026-05-19",
+      "v": 112.09
+     },
+     {
+      "d": "2026-05-26",
+      "v": 97.63
+     },
+     {
+      "d": "2026-06-02",
+      "v": 97.47
+     },
+     {
+      "d": "2026-06-09",
+      "v": 91.9
+     },
+     {
+      "d": "2026-06-16",
+      "v": 79.8
+     },
+     {
+      "d": "2026-06-23",
+      "v": 74.62
+     },
+     {
+      "d": "2026-06-30",
+      "v": 70.56
+     },
+     {
+      "d": "2026-07-07",
+      "v": 71.53
+     },
+     {
+      "d": "2026-07-14",
+      "v": 80.44
+     },
+     {
+      "d": "2026-07-21",
+      "v": 86.04
+     },
+     {
+      "d": "2026-07-28",
+      "v": 80.91
+     },
+     {
+      "d": "2026-08-04",
+      "v": 77.33
+     },
+     {
+      "d": "2026-08-11",
+      "v": 84.77
+     },
+     {
+      "d": "2026-08-18",
+      "v": 86.48
+     },
+     {
+      "d": "2026-08-25",
+      "v": 83.9
+     },
+     {
+      "d": "2026-09-01",
+      "v": 91.48
+     },
+     {
+      "d": "2026-09-08",
+      "v": 94.21
+     },
+     {
+      "d": "2026-09-15",
+      "v": 107.02
+     },
+     {
+      "d": "2026-09-22",
+      "v": 96.41
+     },
+     {
+      "d": "2026-09-29",
+      "v": 96.16
+     },
+     {
+      "d": "2026-10-06",
+      "v": 96.24
+     },
+     {
+      "d": "2026-10-13",
+      "v": 95.39
+     },
+     {
+      "d": "2026-10-20",
+      "v": 107.89
+     },
+     {
+      "d": "2026-10-27",
+      "v": 103.37
+     },
+     {
+      "d": "2026-11-03",
+      "v": 99.64
+     },
+     {
+      "d": "2026-11-10",
+      "v": 89.62
+     },
+     {
+      "d": "2026-11-17",
+      "v": 89.53
+     },
+     {
+      "d": "2026-11-24",
+      "v": 82.24
+     },
+     {
+      "d": "2026-12-01",
+      "v": 86.72
+     },
+     {
+      "d": "2026-12-08",
+      "v": 84.21
+     },
+     {
+      "d": "2026-12-15",
+      "v": 77.73
+     }
+    ],
+    "trend": {
+     "change": -30.16,
+     "over": "8 weeks",
+     "high_52": 114.58,
+     "low_52": 56.97
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 2119,
+     "window_hits": null,
+     "model_p": 0.32,
+     "expected": 75.904,
+     "sd": 3.845,
+     "threshold": 77.73,
+     "backtest": {
+      "n": 2099,
+      "ok": true,
+      "base": 0.531,
+      "brier_model": 0.26,
+      "brier_base": 0.249,
+      "skill": -0.045,
+      "hit_rate": 0.502
+     },
+     "weight": 0,
+     "base_rate": 0.531,
+     "final_p": 0.53
+    },
+    "resolution": "Uses the last value on or before 22 December 2026 (not older than four days) from US Energy Information Administration, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -27585,18 +27805,18 @@
     "mean_brier": 0.207
    },
    "indicator-v1": {
-    "resolved": 74,
+    "resolved": 75,
     "open": 18,
     "mean_brier": 0.245
    }
   },
   "open": 24,
-  "resolved": 130,
+  "resolved": 131,
   "voided": 0,
-  "mean_brier": 0.241,
+  "mean_brier": 0.242,
   "benchmark_brier": 0.25,
-  "skill": 0.04,
-  "mean_log_score": 0.676,
+  "skill": 0.03,
+  "mean_log_score": 0.677,
   "calibration": [
    {
     "range": "0-34%",
@@ -27606,9 +27826,9 @@
    },
    {
     "range": "34-67%",
-    "n": 111,
+    "n": 112,
     "mean_p": 0.49,
-    "observed": 0.3
+    "observed": 0.29
    },
    {
     "range": "67-100%",
