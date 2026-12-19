@@ -26472,10 +26472,11 @@
     "resolution": "Uses the last value on or before 18 December 2026 (not older than four days) from S&P Dow Jones Indices, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 1,
+   "observed": 7196.6,
+   "brier": 0.176,
+   "log_score": 0.545,
+   "result_note": "The value was 7,196.6, against 7,066.17 at the start (+130.43)."
   },
   {
    "id": "f-2026-12-15-usd-dkk",
@@ -28009,6 +28010,225 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-12-19-us-stocks",
+   "made": "2026-12-19",
+   "resolves": "2026-12-30",
+   "kind": "indicator",
+   "indicator": "us-stocks",
+   "domain": "economy",
+   "label": "S&P 500 stock index",
+   "term": "us-stocks",
+   "h_steps": 1,
+   "target_date": "2026-12-24",
+   "threshold": 7196.6,
+   "direction": "higher",
+   "p": 0.62,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the S&P 500 stock index close higher on 24 December 2026 than on 17 December 2026 (7,196.6)?",
+   "context": {
+    "measure": {
+     "why": "An index of 500 large US companies, the usual shorthand for the stock market. These questions teach base rates: the index rises in more weeks than it falls, yet any single week is close to a coin flip.",
+     "unit": "points",
+     "source": {
+      "kind": "fred",
+      "series": "SP500",
+      "name": "S&P Dow Jones Indices, via FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+     },
+     "lag": "daily close",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-12-17",
+     "value": 7196.6
+    },
+    "history": [
+     {
+      "d": "2026-04-16",
+      "v": 7041.28
+     },
+     {
+      "d": "2026-04-23",
+      "v": 7108.4
+     },
+     {
+      "d": "2026-04-30",
+      "v": 7209.01
+     },
+     {
+      "d": "2026-05-07",
+      "v": 7337.11
+     },
+     {
+      "d": "2026-05-14",
+      "v": 7501.24
+     },
+     {
+      "d": "2026-05-21",
+      "v": 7445.72
+     },
+     {
+      "d": "2026-05-28",
+      "v": 7563.63
+     },
+     {
+      "d": "2026-06-04",
+      "v": 7584.31
+     },
+     {
+      "d": "2026-06-11",
+      "v": 7394.3
+     },
+     {
+      "d": "2026-06-18",
+      "v": 7500.58
+     },
+     {
+      "d": "2026-06-25",
+      "v": 7357.49
+     },
+     {
+      "d": "2026-07-02",
+      "v": 7483.24
+     },
+     {
+      "d": "2026-07-09",
+      "v": 7543.64
+     },
+     {
+      "d": "2026-07-16",
+      "v": 7533.77
+     },
+     {
+      "d": "2026-07-23",
+      "v": 7408.3
+     },
+     {
+      "d": "2026-07-30",
+      "v": 7437.63
+     },
+     {
+      "d": "2026-08-06",
+      "v": 7709.96
+     },
+     {
+      "d": "2026-08-13",
+      "v": 7798.99
+     },
+     {
+      "d": "2026-08-20",
+      "v": 7641.16
+     },
+     {
+      "d": "2026-08-27",
+      "v": 7730.99
+     },
+     {
+      "d": "2026-09-03",
+      "v": 7747.71
+     },
+     {
+      "d": "2026-09-10",
+      "v": 7591.7
+     },
+     {
+      "d": "2026-09-17",
+      "v": 7637.76
+     },
+     {
+      "d": "2026-09-24",
+      "v": 7704.13
+     },
+     {
+      "d": "2026-10-01",
+      "v": 7666.45
+     },
+     {
+      "d": "2026-10-08",
+      "v": 7765.36
+     },
+     {
+      "d": "2026-10-15",
+      "v": 7744.06
+     },
+     {
+      "d": "2026-10-22",
+      "v": 7663.43
+     },
+     {
+      "d": "2026-10-29",
+      "v": 7720.39
+     },
+     {
+      "d": "2026-11-05",
+      "v": 7353.73
+     },
+     {
+      "d": "2026-11-12",
+      "v": 7592.4
+     },
+     {
+      "d": "2026-11-19",
+      "v": 7175.83
+     },
+     {
+      "d": "2026-11-26",
+      "v": 7182.78
+     },
+     {
+      "d": "2026-12-03",
+      "v": 7405.98
+     },
+     {
+      "d": "2026-12-10",
+      "v": 7046.57
+     },
+     {
+      "d": "2026-12-17",
+      "v": 7196.6
+     }
+    ],
+    "trend": {
+     "change": -466.83,
+     "over": "8 weeks",
+     "high_52": 7798.99,
+     "low_52": 6477.16
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 514,
+     "window_hits": null,
+     "model_p": 0.45,
+     "expected": 7183.506,
+     "sd": 107.194,
+     "threshold": 7196.6,
+     "backtest": {
+      "n": 494,
+      "ok": true,
+      "base": 0.621,
+      "brier_model": 0.255,
+      "brier_base": 0.235,
+      "skill": -0.084,
+      "hit_rate": 0.538
+     },
+     "weight": 0,
+     "base_rate": 0.621,
+     "final_p": 0.62
+    },
+    "resolution": "Uses the last value on or before 24 December 2026 (not older than four days) from S&P Dow Jones Indices, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -28025,18 +28245,18 @@
     "mean_brier": 0.207
    },
    "indicator-v1": {
-    "resolved": 76,
+    "resolved": 77,
     "open": 18,
-    "mean_brier": 0.245
+    "mean_brier": 0.244
    }
   },
   "open": 24,
-  "resolved": 132,
+  "resolved": 133,
   "voided": 0,
-  "mean_brier": 0.242,
+  "mean_brier": 0.241,
   "benchmark_brier": 0.25,
-  "skill": 0.03,
-  "mean_log_score": 0.677,
+  "skill": 0.04,
+  "mean_log_score": 0.676,
   "calibration": [
    {
     "range": "0-34%",
@@ -28046,9 +28266,9 @@
    },
    {
     "range": "34-67%",
-    "n": 113,
+    "n": 114,
     "mean_p": 0.49,
-    "observed": 0.29
+    "observed": 0.3
    },
    {
     "range": "67-100%",
