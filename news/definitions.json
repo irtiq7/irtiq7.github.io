@@ -106,6 +106,10 @@
    "source": "Wikipedia"
   }
  },
+ "dune part": {
+  "checked": "2026-12-21",
+  "def": null
+ },
  "ecb": {
   "checked": "2026-11-30",
   "def": null
@@ -343,8 +347,25 @@
   "checked": "2026-12-07",
   "def": null
  },
+ "test-time": {
+  "checked": "2026-12-21",
+  "def": null
+ },
+ "tiktok": {
+  "checked": "2026-12-21",
+  "def": {
+   "text": "TikTok is a Chinese social networking service and short-form online video platform. It hosts user-submitted videos, which range in duration from three seconds to 60 minutes.",
+   "title": "TikTok",
+   "url": "https://en.wikipedia.org/wiki/TikTok",
+   "source": "Wikipedia"
+  }
+ },
  "touchscreen macbook": {
   "checked": "2026-11-02",
+  "def": null
+ },
+ "u.s inflation data": {
+  "checked": "2026-12-21",
   "def": null
  },
  "warren buffett": {

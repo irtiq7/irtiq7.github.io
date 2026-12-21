@@ -28449,6 +28449,702 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-12-21-test-time",
+   "made": "2026-12-21",
+   "resolves": "2027-01-04",
+   "kind": "term-spread",
+   "term": "test-time",
+   "label": "Test-Time",
+   "threshold": 1,
+   "p": 0.25,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"Test-Time\", so far only in research coverage, reach a tech or business story by 2027-01-04?",
+   "context": {
+    "definition": null,
+    "mentions": {
+     "recent": 5,
+     "base_per_week": 1.5,
+     "ratio": 2.7,
+     "outlets": 3,
+     "by_category": {
+      "research": 5,
+      "tech": 0,
+      "business": 0
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      3
+     ],
+     "days": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21"
+     ],
+     "peak": {
+      "day": "2026-12-21",
+      "count": 3,
+      "share": 0.6
+     },
+     "first_seen": {
+      "research": "2026-11-02"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "812d3a98bd",
+      "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+      "url": "https://arxiv.org/abs/2612.29759",
+      "source": "arxiv-cs-ai",
+      "category": "research",
+      "published": "2026-12-21T05:00:00.000Z",
+      "summary": "Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop."
+     },
+     {
+      "id": "6107418ac3",
+      "title": "When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training",
+      "url": "https://arxiv.org/abs/2612.29462",
+      "source": "arxiv-cs-lg",
+      "category": "research",
+      "published": "2026-12-21T05:00:00.000Z",
+      "summary": "Test-Time Training (TTT) fits fast parameters to token targets. We ask when the fast state is additive in the targets and when earlier targets alter later writes."
+     },
+     {
+      "id": "5e9edb2c5d",
+      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+      "url": "https://arxiv.org/abs/2612.27445",
+      "source": "arxiv-cs-ro",
+      "category": "research",
+      "published": "2026-12-18T05:00:00.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "spread",
+     "backtest": {
+      "cases": 835,
+      "hits": 211,
+      "horizon_days": 14,
+      "rate": 0.25,
+      "prior": 0.25,
+      "p": 0.25
+     },
+     "final_p": 0.25
+    },
+    "resolution": "Counts distinct tech or business stories published 2026-12-22 to 2027-01-04 (UTC) whose headline contains \"test-time\". One is enough for yes."
+   },
+   "inputs": {
+    "recent_7d": 5,
+    "base_per_week": 1.5
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-21-dune-part",
+   "made": "2026-12-21",
+   "resolves": "2026-12-28",
+   "kind": "term-persistence",
+   "term": "dune part",
+   "label": "Dune Part",
+   "threshold": 5,
+   "p": 0.31,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"Dune Part\" be in at least 5 stories between 2026-12-22 and 2026-12-28?",
+   "context": {
+    "definition": null,
+    "mentions": {
+     "recent": 6,
+     "base_per_week": 0.4,
+     "ratio": 7.4,
+     "outlets": 3,
+     "by_category": {
+      "research": 0,
+      "tech": 4,
+      "business": 2
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      2,
+      1,
+      0
+     ],
+     "days": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21"
+     ],
+     "peak": {
+      "day": "2026-12-18",
+      "count": 2,
+      "share": 0.33
+     },
+     "first_seen": {
+      "tech": "2026-10-27",
+      "business": "2026-12-09"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "a556258be8",
+      "title": "‘Dune: Part Three’ Premiere Cancelled In China—Here’s Why",
+      "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/20/dune-part-three-premiere-cancelled-in-china-heres-why/",
+      "source": "forbes",
+      "category": "business",
+      "published": "2026-12-20T15:54:20.000Z",
+      "summary": ""
+     },
+     {
+      "id": "4f524aab29",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "source": "ars-technica",
+      "category": "tech",
+      "published": "2026-12-19T21:46:30.000Z",
+      "summary": "Director Denis Villeneuve read Frank Herbert’s Dune at 14 and dreamed of bringing the novel to the big screen on a suitably epic scale. But Villeneuve felt that the story of Paul Atreides (Timothee Chalamet) would be incomplete without a th"
+     },
+     {
+      "id": "5c81ed9e73",
+      "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
+      "url": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
+      "source": "wired",
+      "category": "tech",
+      "published": "2026-12-19T12:30:00.000Z",
+      "summary": "Unfortunately, the third and final installment, which hit theaters Friday, is little more than that.Which is to say, director Denis Villeneuve’s Dune: Part Three looks stunning. Whereas Dune: Part Two cast a skeptical eye on Paul’s savior-c"
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 5.2,
+     "expected": 5,
+     "threshold": 5,
+     "model_p": 0.59,
+     "backtest": {
+      "cases": 9669,
+      "hits": 4614,
+      "origins": 46,
+      "horizon_days": 7,
+      "rate": 0.48,
+      "mean_model": 0.74,
+      "shift": -1.15
+     },
+     "final_p": 0.31
+    },
+    "resolution": "Counts distinct stories published 2026-12-22 to 2026-12-28 (UTC) whose headline contains \"dune part\", across the 31 sources this site reads. 5 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 6,
+    "base_per_week": 0.4,
+    "lambda": 5.2
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-21-g20",
+   "made": "2026-12-21",
+   "resolves": "2026-12-28",
+   "kind": "term-persistence",
+   "term": "g20",
+   "label": "G20",
+   "threshold": 5,
+   "p": 0.49,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"G20\" be in at least 5 stories between 2026-12-22 and 2026-12-28?",
+   "context": {
+    "definition": {
+     "text": "The Group of 20 (G20) is an intergovernmental forum comprising 19 sovereign countries, the European Union (EU), and the African Union (AU).",
+     "title": "G20",
+     "url": "https://en.wikipedia.org/wiki/G20",
+     "source": "Wikipedia"
+    },
+    "mentions": {
+     "recent": 7,
+     "base_per_week": 2.3,
+     "ratio": 2.7,
+     "outlets": 4,
+     "by_category": {
+      "research": 0,
+      "tech": 0,
+      "business": 7
+     },
+     "daily": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      4,
+      4,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "days": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21"
+     ],
+     "peak": {
+      "day": "2026-12-16",
+      "count": 1,
+      "share": 0.33
+     },
+     "first_seen": {
+      "business": "2026-10-31"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "7934c1d5e9",
+      "title": "Putin’s G20 ‘Appearance’ Can’t Hide Russia’s Energy Transition Problem",
+      "url": "https://www.forbes.com/sites/kensilverstein/2026/12/20/putins-g20-appearance-cant-hide-russias-energy-transition-problem/",
+      "source": "forbes",
+      "category": "business",
+      "published": "2026-12-20T13:45:00.000Z",
+      "summary": ""
+     },
+     {
+      "id": "5080a1d4af",
+      "title": "What the G20 actually had to say about climate and clean energy",
+      "url": "https://www.ft.com/content/cdc489dc-eedb-47c5-a716-c49964cdc9a9?syn-25a6b1a6=1",
+      "source": "ft",
+      "category": "business",
+      "published": "2026-12-18T12:01:09.000Z",
+      "summary": "World leaders staged a renewable power bragging contest at this week’s summit"
+     },
+     {
+      "id": "13c2b80823",
+      "title": "Wall Street Breakfast Podcast: G20 Opens In Miami Amid Trade Disputes",
+      "url": "https://seekingalpha.com/article/4977642-wall-street-breakfast-podcast-g20-opens-in-miami-amid-trade-disputes?source=feed_all_articles",
+      "source": "seeking-alpha",
+      "category": "business",
+      "published": "2026-12-14T14:20:00.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 6.3,
+     "expected": 6,
+     "threshold": 5,
+     "model_p": 0.75,
+     "backtest": {
+      "cases": 9669,
+      "hits": 4614,
+      "origins": 46,
+      "horizon_days": 7,
+      "rate": 0.48,
+      "mean_model": 0.74,
+      "shift": -1.15
+     },
+     "final_p": 0.49
+    },
+    "resolution": "Counts distinct stories published 2026-12-22 to 2026-12-28 (UTC) whose headline contains \"g20\", across the 31 sources this site reads. 5 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 7,
+    "base_per_week": 2.3,
+    "lambda": 6.3
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-21-tiktok",
+   "made": "2026-12-21",
+   "resolves": "2026-12-28",
+   "kind": "term-persistence",
+   "term": "tiktok",
+   "label": "TikTok",
+   "threshold": 4,
+   "p": 0.38,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"TikTok\" be in at least 4 stories between 2026-12-22 and 2026-12-28?",
+   "context": {
+    "definition": {
+     "text": "TikTok is a Chinese social networking service and short-form online video platform. It hosts user-submitted videos, which range in duration from three seconds to 60 minutes.",
+     "title": "TikTok",
+     "url": "https://en.wikipedia.org/wiki/TikTok",
+     "source": "Wikipedia"
+    },
+    "mentions": {
+     "recent": 5,
+     "base_per_week": 1.9,
+     "ratio": 2.3,
+     "outlets": 4,
+     "by_category": {
+      "research": 0,
+      "tech": 4,
+      "business": 1
+     },
+     "daily": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     "days": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21"
+     ],
+     "peak": {
+      "day": "2026-12-17",
+      "count": 3,
+      "share": 1
+     },
+     "first_seen": {
+      "business": "2026-10-26",
+      "tech": "2026-10-28"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "31d6cf9652",
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+      "source": "ars-technica",
+      "category": "tech",
+      "published": "2026-12-17T18:46:25.000Z",
+      "summary": ""
+     },
+     {
+      "id": "68b2281ef8",
+      "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+      "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+      "source": "techcrunch",
+      "category": "tech",
+      "published": "2026-12-17T15:14:50.000Z",
+      "summary": ""
+     },
+     {
+      "id": "1cb39447e6",
+      "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+      "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+      "source": "wired",
+      "category": "tech",
+      "published": "2026-12-17T13:10:27.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 4.5,
+     "expected": 5,
+     "threshold": 4,
+     "model_p": 0.66,
+     "backtest": {
+      "cases": 9669,
+      "hits": 4614,
+      "origins": 46,
+      "horizon_days": 7,
+      "rate": 0.48,
+      "mean_model": 0.74,
+      "shift": -1.15
+     },
+     "final_p": 0.38
+    },
+    "resolution": "Counts distinct stories published 2026-12-22 to 2026-12-28 (UTC) whose headline contains \"tiktok\", across the 31 sources this site reads. 4 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 5,
+    "base_per_week": 1.9,
+    "lambda": 4.5
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-21-inflation-data",
+   "made": "2026-12-21",
+   "resolves": "2026-12-28",
+   "kind": "term-persistence",
+   "term": "inflation data",
+   "label": "U.S Inflation Data",
+   "threshold": 5,
+   "p": 0.35,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"U.S Inflation Data\" be in at least 5 stories between 2026-12-22 and 2026-12-28?",
+   "context": {
+    "definition": null,
+    "mentions": {
+     "recent": 6,
+     "base_per_week": 2.3,
+     "ratio": 2.3,
+     "outlets": 4,
+     "by_category": {
+      "research": 0,
+      "tech": 0,
+      "business": 6
+     },
+     "daily": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "days": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21"
+     ],
+     "peak": {
+      "day": "2026-12-15",
+      "count": 2,
+      "share": 0.4
+     },
+     "first_seen": {
+      "business": "2026-10-29"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "8eb8b0f4ae",
+      "title": "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
+      "source": "bloomberg",
+      "category": "business",
+      "published": "2026-12-20T23:44:11.000Z",
+      "summary": "Gold was steady — after a weekly loss — as a rally in the dollar moderated ahead of US inflation data due this week."
+     },
+     {
+      "id": "5239f459b9",
+      "title": "Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+      "url": "https://www.investing.com/news/economy-news/inflation-data-headlines-holidayshortened-week-as-investors-hope-for-santa-rally-5094619",
+      "source": "investing",
+      "category": "business",
+      "published": "2026-12-18T21:49:00.000Z",
+      "summary": ""
+     },
+     {
+      "id": "ac9848c32d",
+      "title": "Pound sinks after inflation data casts doubt on extent of rate rises",
+      "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
+      "source": "ft",
+      "category": "business",
+      "published": "2026-12-16T17:12:06.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 5.4,
+     "expected": 5,
+     "threshold": 5,
+     "model_p": 0.63,
+     "backtest": {
+      "cases": 9669,
+      "hits": 4614,
+      "origins": 46,
+      "horizon_days": 7,
+      "rate": 0.48,
+      "mean_model": 0.74,
+      "shift": -1.15
+     },
+     "final_p": 0.35
+    },
+    "resolution": "Counts distinct stories published 2026-12-22 to 2026-12-28 (UTC) whose headline contains \"inflation data\", across the 31 sources this site reads. 5 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 6,
+    "base_per_week": 2.3,
+    "lambda": 5.4
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -28461,7 +29157,7 @@
    },
    "burst-persistence-v2": {
     "resolved": 41,
-    "open": 6,
+    "open": 11,
     "mean_brier": 0.207
    },
    "indicator-v1": {
@@ -28470,7 +29166,7 @@
     "mean_brier": 0.244
    }
   },
-  "open": 24,
+  "open": 29,
   "resolved": 134,
   "voided": 0,
   "mean_brier": 0.241,
