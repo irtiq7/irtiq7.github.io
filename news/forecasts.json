@@ -25551,10 +25551,20 @@
     "base_per_week": 0.3,
     "lambda": 7.7
    },
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 3,
+   "brier": 0.13,
+   "log_score": 0.446,
+   "daily_after": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "result_note": "3 stories over 7 days, at most 1 on any one day; mentions kept building."
   },
   {
    "id": "f-2026-12-14-goldman-sachs",
@@ -25694,10 +25704,20 @@
     "base_per_week": 0.3,
     "lambda": 7.7
    },
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 0,
+   "brier": 0.13,
+   "log_score": 0.446,
+   "daily_after": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "result_note": "0 stories over 7 days, at most 0 on any one day; no mentions at all."
   },
   {
    "id": "f-2026-12-14-york-times",
@@ -25833,10 +25853,20 @@
     "base_per_week": 0.7,
     "lambda": 4.4
    },
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 0,
+   "brier": 0.122,
+   "log_score": 0.431,
+   "daily_after": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "result_note": "0 stories over 7 days, at most 0 on any one day; no mentions at all."
   },
   {
    "id": "f-2026-12-14-doordash",
@@ -25977,10 +26007,20 @@
     "base_per_week": 0.7,
     "lambda": 4.4
    },
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 0,
+   "brier": 0.122,
+   "log_score": 0.431,
+   "daily_after": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "result_note": "0 stories over 7 days, at most 0 on any one day; no mentions at all."
   },
   {
    "id": "f-2026-12-14-lng",
@@ -26115,10 +26155,20 @@
     "base_per_week": 2,
     "lambda": 4.6
    },
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 3,
+   "brier": 0.144,
+   "log_score": 0.478,
+   "daily_after": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "result_note": "3 stories over 7 days, at most 2 on any one day; mentions faded as the window went on."
   },
   {
    "id": "f-2026-12-14-speech-recognition",
@@ -26254,10 +26304,20 @@
     "base_per_week": 0.3,
     "lambda": 4.3
    },
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 0,
+   "brier": 0.116,
+   "log_score": 0.416,
+   "daily_after": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "result_note": "0 stories over 7 days, at most 0 on any one day; no mentions at all."
   },
   {
    "id": "f-2026-12-15-us-stocks",
@@ -29596,9 +29656,9 @@
     "mean_brier": 0.32
    },
    "burst-persistence-v2": {
-    "resolved": 41,
-    "open": 11,
-    "mean_brier": 0.207
+    "resolved": 47,
+    "open": 5,
+    "mean_brier": 0.197
    },
    "indicator-v1": {
     "resolved": 80,
@@ -29606,13 +29666,13 @@
     "mean_brier": 0.245
    }
   },
-  "open": 29,
-  "resolved": 136,
+  "open": 23,
+  "resolved": 142,
   "voided": 0,
-  "mean_brier": 0.242,
+  "mean_brier": 0.237,
   "benchmark_brier": 0.25,
-  "skill": 0.03,
-  "mean_log_score": 0.677,
+  "skill": 0.05,
+  "mean_log_score": 0.667,
   "calibration": [
    {
     "range": "0-34%",
@@ -29622,9 +29682,9 @@
    },
    {
     "range": "34-67%",
-    "n": 117,
-    "mean_p": 0.49,
-    "observed": 0.31
+    "n": 123,
+    "mean_p": 0.48,
+    "observed": 0.29
    },
    {
     "range": "67-100%",
