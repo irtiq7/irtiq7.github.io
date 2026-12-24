@@ -28070,10 +28070,11 @@
     "resolution": "Uses the last value on or before 23 December 2026 (not older than four days) from Board of Governors of the Federal Reserve, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 1,
+   "observed": 5.02,
+   "brier": 0.26,
+   "log_score": 0.713,
+   "result_note": "The value was 5.02, against 4.9 at the start (+0.12)."
   },
   {
    "id": "f-2026-12-19-us-stocks",
@@ -29865,6 +29866,225 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-12-24-us-10y-yield",
+   "made": "2026-12-24",
+   "resolves": "2027-01-04",
+   "kind": "indicator",
+   "indicator": "us-10y-yield",
+   "domain": "economy",
+   "label": "US 10-year Treasury yield",
+   "term": "us-10y-yield",
+   "h_steps": 1,
+   "target_date": "2026-12-29",
+   "threshold": 5.02,
+   "direction": "higher",
+   "p": 0.48,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the US 10-year Treasury yield close higher on 29 December 2026 than on 22 December 2026 (5.02%)?",
+   "context": {
+    "measure": {
+     "why": "The yield on 10-year US government bonds, a benchmark for mortgage and company borrowing rates. Short-term moves are close to a coin flip, so these questions mostly teach how little can be predicted.",
+     "unit": "%",
+     "source": {
+      "kind": "fred",
+      "series": "DGS10",
+      "name": "Board of Governors of the Federal Reserve, via FRED",
+      "url": "https://fred.stlouisfed.org/series/DGS10"
+     },
+     "lag": "daily close",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-12-22",
+     "value": 5.02
+    },
+    "history": [
+     {
+      "d": "2026-04-21",
+      "v": 4.3
+     },
+     {
+      "d": "2026-04-28",
+      "v": 4.36
+     },
+     {
+      "d": "2026-05-05",
+      "v": 4.43
+     },
+     {
+      "d": "2026-05-12",
+      "v": 4.46
+     },
+     {
+      "d": "2026-05-19",
+      "v": 4.67
+     },
+     {
+      "d": "2026-05-26",
+      "v": 4.5
+     },
+     {
+      "d": "2026-06-02",
+      "v": 4.46
+     },
+     {
+      "d": "2026-06-09",
+      "v": 4.53
+     },
+     {
+      "d": "2026-06-16",
+      "v": 4.43
+     },
+     {
+      "d": "2026-06-23",
+      "v": 4.5
+     },
+     {
+      "d": "2026-06-30",
+      "v": 4.44
+     },
+     {
+      "d": "2026-07-07",
+      "v": 4.55
+     },
+     {
+      "d": "2026-07-14",
+      "v": 4.58
+     },
+     {
+      "d": "2026-07-21",
+      "v": 4.63
+     },
+     {
+      "d": "2026-07-28",
+      "v": 4.61
+     },
+     {
+      "d": "2026-08-04",
+      "v": 4.63
+     },
+     {
+      "d": "2026-08-11",
+      "v": 4.7
+     },
+     {
+      "d": "2026-08-18",
+      "v": 4.71
+     },
+     {
+      "d": "2026-08-25",
+      "v": 4.64
+     },
+     {
+      "d": "2026-09-01",
+      "v": 4.79
+     },
+     {
+      "d": "2026-09-08",
+      "v": 4.8
+     },
+     {
+      "d": "2026-09-15",
+      "v": 5
+     },
+     {
+      "d": "2026-09-22",
+      "v": 4.96
+     },
+     {
+      "d": "2026-09-29",
+      "v": 5.26
+     },
+     {
+      "d": "2026-10-06",
+      "v": 5.27
+     },
+     {
+      "d": "2026-10-13",
+      "v": 5.21
+     },
+     {
+      "d": "2026-10-20",
+      "v": 5.12
+     },
+     {
+      "d": "2026-10-27",
+      "v": 4.99
+     },
+     {
+      "d": "2026-11-03",
+      "v": 4.95
+     },
+     {
+      "d": "2026-11-10",
+      "v": 4.98
+     },
+     {
+      "d": "2026-11-17",
+      "v": 5.1
+     },
+     {
+      "d": "2026-11-24",
+      "v": 4.91
+     },
+     {
+      "d": "2026-12-01",
+      "v": 5.06
+     },
+     {
+      "d": "2026-12-08",
+      "v": 5.01
+     },
+     {
+      "d": "2026-12-15",
+      "v": 4.84
+     },
+     {
+      "d": "2026-12-22",
+      "v": 5.02
+     }
+    ],
+    "trend": {
+     "change": 0.03,
+     "over": "8 weeks",
+     "high_52": 5.27,
+     "low_52": 4.04
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 3383,
+     "window_hits": null,
+     "model_p": 0.49,
+     "expected": 5.023,
+     "sd": 0.106,
+     "threshold": 5.02,
+     "backtest": {
+      "n": 3363,
+      "ok": true,
+      "base": 0.484,
+      "brier_model": 0.257,
+      "brier_base": 0.25,
+      "skill": -0.03,
+      "hit_rate": 0.525
+     },
+     "weight": 0,
+     "base_rate": 0.484,
+     "final_p": 0.48
+    },
+    "resolution": "Uses the last value on or before 29 December 2026 (not older than four days) from Board of Governors of the Federal Reserve, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -29881,13 +30101,13 @@
     "mean_brier": 0.197
    },
    "indicator-v1": {
-    "resolved": 81,
+    "resolved": 82,
     "open": 18,
     "mean_brier": 0.245
    }
   },
   "open": 23,
-  "resolved": 143,
+  "resolved": 144,
   "voided": 0,
   "mean_brier": 0.237,
   "benchmark_brier": 0.25,
@@ -29902,7 +30122,7 @@
    },
    {
     "range": "34-67%",
-    "n": 124,
+    "n": 125,
     "mean_p": 0.48,
     "observed": 0.3
    },
