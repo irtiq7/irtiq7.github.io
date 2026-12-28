@@ -29427,10 +29427,11 @@
     "resolution": "Uses the last value on or before 25 December 2026 (not older than four days) from Board of Governors of the Federal Reserve, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 6.9792,
+   "brier": 0.24,
+   "log_score": 0.673,
+   "result_note": "The value was 6.979, against 6.991 at the start (-0.012)."
   },
   {
    "id": "f-2026-12-22-arxiv-sound-localization",
@@ -31161,6 +31162,225 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-12-28-usd-dkk",
+   "made": "2026-12-28",
+   "resolves": "2027-01-06",
+   "kind": "indicator",
+   "indicator": "usd-dkk",
+   "domain": "economy",
+   "label": "US dollar in Danish kroner",
+   "term": "usd-dkk",
+   "h_steps": 1,
+   "target_date": "2026-12-31",
+   "threshold": 6.9792,
+   "direction": "higher",
+   "p": 0.5,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the US dollar in Danish kroner close higher on 31 December 2026 than on 24 December 2026 (6.979)?",
+   "context": {
+    "measure": {
+     "why": "How many Danish kroner one US dollar buys. The krone is tied to the euro, so this moves with the euro–dollar rate. It matters for anyone paid in dollars and living in Denmark, or the other way round.",
+     "unit": "DKK per USD",
+     "source": {
+      "kind": "fred",
+      "series": "DEXDNUS",
+      "name": "Board of Governors of the Federal Reserve, via FRED",
+      "url": "https://fred.stlouisfed.org/series/DEXDNUS"
+     },
+     "lag": "daily, noon buying rate in New York",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-12-24",
+     "value": 6.9792
+    },
+    "history": [
+     {
+      "d": "2026-04-23",
+      "v": 6.3852
+     },
+     {
+      "d": "2026-04-30",
+      "v": 6.3711
+     },
+     {
+      "d": "2026-05-07",
+      "v": 6.3521
+     },
+     {
+      "d": "2026-05-14",
+      "v": 6.3992
+     },
+     {
+      "d": "2026-05-21",
+      "v": 6.4474
+     },
+     {
+      "d": "2026-05-28",
+      "v": 6.415
+     },
+     {
+      "d": "2026-06-04",
+      "v": 6.4263
+     },
+     {
+      "d": "2026-06-11",
+      "v": 6.4909
+     },
+     {
+      "d": "2026-06-18",
+      "v": 6.5163
+     },
+     {
+      "d": "2026-06-25",
+      "v": 6.5652
+     },
+     {
+      "d": "2026-07-02",
+      "v": 6.5288
+     },
+     {
+      "d": "2026-07-09",
+      "v": 6.5336
+     },
+     {
+      "d": "2026-07-16",
+      "v": 6.5298
+     },
+     {
+      "d": "2026-07-23",
+      "v": 6.5728
+     },
+     {
+      "d": "2026-07-30",
+      "v": 6.4874
+     },
+     {
+      "d": "2026-08-06",
+      "v": 6.4881
+     },
+     {
+      "d": "2026-08-13",
+      "v": 6.4829
+     },
+     {
+      "d": "2026-08-20",
+      "v": 6.4005
+     },
+     {
+      "d": "2026-08-27",
+      "v": 6.4136
+     },
+     {
+      "d": "2026-09-03",
+      "v": 6.4307
+     },
+     {
+      "d": "2026-09-10",
+      "v": 6.428
+     },
+     {
+      "d": "2026-09-17",
+      "v": 6.5125
+     },
+     {
+      "d": "2026-09-24",
+      "v": 6.5734
+     },
+     {
+      "d": "2026-10-01",
+      "v": 6.6553
+     },
+     {
+      "d": "2026-10-08",
+      "v": 6.6786
+     },
+     {
+      "d": "2026-10-15",
+      "v": 6.6713
+     },
+     {
+      "d": "2026-10-22",
+      "v": 6.6658
+     },
+     {
+      "d": "2026-10-29",
+      "v": 6.6939
+     },
+     {
+      "d": "2026-11-05",
+      "v": 6.6525
+     },
+     {
+      "d": "2026-11-12",
+      "v": 6.7611
+     },
+     {
+      "d": "2026-11-19",
+      "v": 6.8064
+     },
+     {
+      "d": "2026-11-26",
+      "v": 6.811
+     },
+     {
+      "d": "2026-12-03",
+      "v": 6.9064
+     },
+     {
+      "d": "2026-12-10",
+      "v": 6.9171
+     },
+     {
+      "d": "2026-12-17",
+      "v": 6.9777
+     },
+     {
+      "d": "2026-12-24",
+      "v": 6.9792
+     }
+    ],
+    "trend": {
+     "change": 0.2853,
+     "over": "8 weeks",
+     "high_52": 6.9792,
+     "low_52": 6.2525
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 2912,
+     "window_hits": null,
+     "model_p": 0.61,
+     "expected": 6.9974,
+     "sd": 0.0639,
+     "threshold": 6.9792,
+     "backtest": {
+      "n": 2892,
+      "ok": true,
+      "base": 0.495,
+      "brier_model": 0.255,
+      "brier_base": 0.25,
+      "skill": -0.021,
+      "hit_rate": 0.531
+     },
+     "weight": 0,
+     "base_rate": 0.495,
+     "final_p": 0.5
+    },
+    "resolution": "Uses the last value on or before 31 December 2026 (not older than four days) from Board of Governors of the Federal Reserve, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -31177,13 +31397,13 @@
     "mean_brier": 0.197
    },
    "indicator-v1": {
-    "resolved": 85,
+    "resolved": 86,
     "open": 18,
     "mean_brier": 0.243
    }
   },
   "open": 26,
-  "resolved": 147,
+  "resolved": 148,
   "voided": 0,
   "mean_brier": 0.236,
   "benchmark_brier": 0.25,
@@ -31198,7 +31418,7 @@
    },
    {
     "range": "34-67%",
-    "n": 128,
+    "n": 129,
     "mean_p": 0.48,
     "observed": 0.3
    },
