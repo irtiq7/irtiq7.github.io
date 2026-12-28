@@ -30745,6 +30745,422 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-12-28-trade-truce",
+   "made": "2026-12-28",
+   "resolves": "2027-01-04",
+   "kind": "term-persistence",
+   "term": "trade truce",
+   "label": "US-China Trade Truce",
+   "threshold": 7,
+   "p": 0.36,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"US-China Trade Truce\" be in at least 7 stories between 2026-12-29 and 2027-01-04?",
+   "context": {
+    "definition": null,
+    "mentions": {
+     "recent": 9,
+     "base_per_week": 0.3,
+     "ratio": 11.9,
+     "outlets": 5,
+     "by_category": {
+      "research": 0,
+      "tech": 1,
+      "business": 8
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      6,
+      0,
+      0,
+      0,
+      0
+     ],
+     "days": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28"
+     ],
+     "peak": {
+      "day": "2026-12-24",
+      "count": 6,
+      "share": 0.67
+     },
+     "first_seen": {
+      "business": "2026-12-15",
+      "tech": "2026-12-22"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "ef779aaa09",
+      "title": "Trade Truce Helps Extend Stock Rally",
+      "url": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main",
+      "source": "wsj",
+      "category": "business",
+      "published": "2026-12-24T18:21:00.000Z",
+      "summary": ""
+     },
+     {
+      "id": "7a7f8f7f9a",
+      "title": "Stocks edge higher following US-China trade truce extension",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
+      "source": "bloomberg",
+      "category": "business",
+      "published": "2026-12-24T16:16:58.000Z",
+      "summary": ""
+     },
+     {
+      "id": "3f8d9dcec2",
+      "title": "U.S. stock futures tick up after Wall St gains on trade truce extension",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
+      "source": "investing",
+      "category": "business",
+      "published": "2026-12-24T06:02:56.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 7.7,
+     "expected": 8,
+     "threshold": 7,
+     "model_p": 0.65,
+     "backtest": {
+      "cases": 9559,
+      "hits": 4418,
+      "origins": 46,
+      "horizon_days": 7,
+      "rate": 0.46,
+      "mean_model": 0.74,
+      "shift": -1.2
+     },
+     "final_p": 0.36
+    },
+    "resolution": "Counts distinct stories published 2026-12-29 to 2027-01-04 (UTC) whose headline contains \"trade truce\", across the 31 sources this site reads. 7 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 9,
+    "base_per_week": 0.3,
+    "lambda": 7.7
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-28-pce",
+   "made": "2026-12-28",
+   "resolves": "2027-01-04",
+   "kind": "term-persistence",
+   "term": "pce",
+   "label": "pce",
+   "threshold": 4,
+   "p": 0.32,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"pce\" be in at least 4 stories between 2026-12-29 and 2027-01-04?",
+   "context": {
+    "definition": null,
+    "mentions": {
+     "recent": 5,
+     "base_per_week": 0,
+     "ratio": 11,
+     "outlets": 3,
+     "by_category": {
+      "research": 0,
+      "tech": 0,
+      "business": 5
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "days": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28"
+     ],
+     "peak": {
+      "day": "2026-12-23",
+      "count": 5,
+      "share": 1
+     },
+     "first_seen": {
+      "business": "2026-11-23"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "dfde89788e",
+      "title": "November PCE: The Fed Is Walking Into A Trap",
+      "url": "https://seekingalpha.com/article/4980040-november-pce-the-fed-is-walking-into-a-trap?source=feed_all_articles",
+      "source": "seeking-alpha",
+      "category": "business",
+      "published": "2026-12-23T21:33:09.000Z",
+      "summary": ""
+     },
+     {
+      "id": "16fdb6bcb3",
+      "title": "Treasury, European Bond Yields Climb After U.S. PCE Data",
+      "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main",
+      "source": "wsj",
+      "category": "business",
+      "published": "2026-12-23T15:03:00.000Z",
+      "summary": ""
+     },
+     {
+      "id": "2b17f67f62",
+      "title": "US Stock Futures Steady as Traders Await Key PCE Inflation Print",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
+      "source": "bloomberg",
+      "category": "business",
+      "published": "2026-12-23T13:22:28.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 4.3,
+     "expected": 4,
+     "threshold": 4,
+     "model_p": 0.61,
+     "backtest": {
+      "cases": 9559,
+      "hits": 4418,
+      "origins": 46,
+      "horizon_days": 7,
+      "rate": 0.46,
+      "mean_model": 0.74,
+      "shift": -1.2
+     },
+     "final_p": 0.32
+    },
+    "resolution": "Counts distinct stories published 2026-12-29 to 2027-01-04 (UTC) whose headline contains \"pce\", across the 31 sources this site reads. 4 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 5,
+    "base_per_week": 0,
+    "lambda": 4.3
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-28-year-end",
+   "made": "2026-12-28",
+   "resolves": "2027-01-04",
+   "kind": "term-persistence",
+   "term": "year-end",
+   "label": "Year-End Review",
+   "threshold": 5,
+   "p": 0.46,
+   "model": "burst-persistence-v2",
+   "basis": "emerging",
+   "question": "Will \"Year-End Review\" be in at least 5 stories between 2026-12-29 and 2027-01-04?",
+   "context": {
+    "definition": null,
+    "mentions": {
+     "recent": 7,
+     "base_per_week": 1.5,
+     "ratio": 3.8,
+     "outlets": 4,
+     "by_category": {
+      "research": 0,
+      "tech": 0,
+      "business": 7
+     },
+     "daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      3,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "days": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28"
+     ],
+     "peak": {
+      "day": "2026-12-22",
+      "count": 1,
+      "share": 0.25
+     },
+     "first_seen": {
+      "business": "2026-11-01",
+      "tech": "2026-11-05"
+     },
+     "lag_days": null
+    },
+    "examples": [
+     {
+      "id": "658d7a55f4",
+      "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+      "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+      "source": "marketwatch",
+      "category": "business",
+      "published": "2026-12-27T14:00:00.000Z",
+      "summary": ""
+     },
+     {
+      "id": "4712050cd5",
+      "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+      "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+      "source": "ft",
+      "category": "business",
+      "published": "2026-12-25T14:00:08.000Z",
+      "summary": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher"
+     },
+     {
+      "id": "d0b610db2d",
+      "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
+      "source": "bloomberg",
+      "category": "business",
+      "published": "2026-12-24T13:23:26.000Z",
+      "summary": ""
+     }
+    ],
+    "reasoning": {
+     "kind": "persistence",
+     "lambda": 6.2,
+     "expected": 6,
+     "threshold": 5,
+     "model_p": 0.74,
+     "backtest": {
+      "cases": 9559,
+      "hits": 4418,
+      "origins": 46,
+      "horizon_days": 7,
+      "rate": 0.46,
+      "mean_model": 0.74,
+      "shift": -1.2
+     },
+     "final_p": 0.46
+    },
+    "resolution": "Counts distinct stories published 2026-12-29 to 2027-01-04 (UTC) whose headline contains \"year-end\", across the 31 sources this site reads. 5 or more is yes."
+   },
+   "inputs": {
+    "recent_7d": 7,
+    "base_per_week": 1.5,
+    "lambda": 6.2
+   },
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -30757,7 +31173,7 @@
    },
    "burst-persistence-v2": {
     "resolved": 47,
-    "open": 5,
+    "open": 8,
     "mean_brier": 0.197
    },
    "indicator-v1": {
@@ -30766,7 +31182,7 @@
     "mean_brier": 0.243
    }
   },
-  "open": 23,
+  "open": 26,
   "resolved": 147,
   "voided": 0,
   "mean_brier": 0.236,

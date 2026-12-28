@@ -334,6 +334,10 @@
    "source": "Wikipedia"
   }
  },
+ "pce": {
+  "checked": "2026-12-28",
+  "def": null
+ },
  "php": {
   "checked": "2026-10-26",
   "def": {
@@ -368,6 +372,10 @@
   "checked": "2026-12-21",
   "def": null
  },
+ "us-china trade truce": {
+  "checked": "2026-12-28",
+  "def": null
+ },
  "warren buffett": {
   "checked": "2026-12-07",
   "def": {
@@ -376,6 +384,10 @@
    "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
    "source": "Wikipedia"
   }
+ },
+ "year-end review": {
+  "checked": "2026-12-28",
+  "def": null
  },
  "york times": {
   "checked": "2026-12-14",
