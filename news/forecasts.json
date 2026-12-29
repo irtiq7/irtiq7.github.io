@@ -27194,10 +27194,11 @@
     "resolution": "Counts papers submitted to arXiv from 2026-12-21 to 2026-12-27 (UTC) whose abstract matches the search. Yes if the count is above the average of the last 8 weeks. Papers cross-listed or withdrawn later are not recounted."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 1,
+   "brier": 0.13,
+   "log_score": 0.446,
+   "result_note": "The value was 1 against a bar of 4 (-3)."
   },
   {
    "id": "f-2026-12-15-arxiv-llm",
@@ -27413,10 +27414,11 @@
     "resolution": "Counts papers submitted to arXiv from 2026-12-21 to 2026-12-27 (UTC) whose abstract matches the search. Yes if the count is above the average of the last 8 weeks. Papers cross-listed or withdrawn later are not recounted."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 686,
+   "brier": 0.25,
+   "log_score": 0.693,
+   "result_note": "The value was 686 against a bar of 810 (-124)."
   },
   {
    "id": "f-2026-12-15-arxiv-world-models",
@@ -27632,10 +27634,11 @@
     "resolution": "Counts papers submitted to arXiv from 2026-12-21 to 2026-12-27 (UTC) whose abstract matches the search. Yes if the count is above the average of the last 8 weeks. Papers cross-listed or withdrawn later are not recounted."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 1,
+   "observed": 100,
+   "brier": 0.13,
+   "log_score": 0.446,
+   "result_note": "The value was 100 against a bar of 93 (+7)."
   },
   {
    "id": "f-2026-12-16-us-oil",
@@ -31381,6 +31384,663 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-12-29-arxiv-underwater",
+   "made": "2026-12-29",
+   "resolves": "2027-01-12",
+   "kind": "indicator",
+   "indicator": "arxiv-underwater",
+   "domain": "research",
+   "label": "arXiv papers on underwater acoustics and sonar",
+   "term": "arxiv-underwater",
+   "h_steps": 2,
+   "target_date": "2027-01-04",
+   "threshold": 4,
+   "direction": "above_avg",
+   "p": 0.35,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will arXiv receive more than 4 papers on underwater acoustics and sonar in the week starting 4 January 2027, the average of the last 8 weeks?",
+   "context": {
+    "measure": {
+     "why": "Papers submitted to arXiv in a week whose abstracts mention underwater acoustics, sonar or hydrophones. It shows how much researchers are publishing on the topic, not how good the work is.",
+     "unit": "papers",
+     "source": {
+      "kind": "arxiv",
+      "query": "(abs:\"underwater acoustic\" OR abs:sonar OR abs:hydrophone OR abs:\"underwater localization\")",
+      "name": "arXiv, by submission date",
+      "url": "https://arxiv.org/"
+     },
+     "lag": null,
+     "freq": "weekly"
+    },
+    "latest": {
+     "date": "2026-12-21",
+     "value": 1
+    },
+    "history": [
+     {
+      "d": "2026-04-20",
+      "v": 6
+     },
+     {
+      "d": "2026-04-27",
+      "v": 3
+     },
+     {
+      "d": "2026-05-04",
+      "v": 5
+     },
+     {
+      "d": "2026-05-11",
+      "v": 2
+     },
+     {
+      "d": "2026-05-18",
+      "v": 6
+     },
+     {
+      "d": "2026-05-25",
+      "v": 4
+     },
+     {
+      "d": "2026-06-01",
+      "v": 5
+     },
+     {
+      "d": "2026-06-08",
+      "v": 5
+     },
+     {
+      "d": "2026-06-15",
+      "v": 2
+     },
+     {
+      "d": "2026-06-22",
+      "v": 5
+     },
+     {
+      "d": "2026-06-29",
+      "v": 4
+     },
+     {
+      "d": "2026-07-06",
+      "v": 1
+     },
+     {
+      "d": "2026-07-13",
+      "v": 3
+     },
+     {
+      "d": "2026-07-20",
+      "v": 4
+     },
+     {
+      "d": "2026-07-27",
+      "v": 4
+     },
+     {
+      "d": "2026-08-03",
+      "v": 6
+     },
+     {
+      "d": "2026-08-10",
+      "v": 3
+     },
+     {
+      "d": "2026-08-17",
+      "v": 4
+     },
+     {
+      "d": "2026-08-24",
+      "v": 8
+     },
+     {
+      "d": "2026-08-31",
+      "v": 7
+     },
+     {
+      "d": "2026-09-07",
+      "v": 8
+     },
+     {
+      "d": "2026-09-14",
+      "v": 7
+     },
+     {
+      "d": "2026-09-21",
+      "v": 6
+     },
+     {
+      "d": "2026-09-28",
+      "v": 4
+     },
+     {
+      "d": "2026-10-05",
+      "v": 5
+     },
+     {
+      "d": "2026-10-12",
+      "v": 9
+     },
+     {
+      "d": "2026-10-19",
+      "v": 3
+     },
+     {
+      "d": "2026-10-26",
+      "v": 3
+     },
+     {
+      "d": "2026-11-02",
+      "v": 4
+     },
+     {
+      "d": "2026-11-09",
+      "v": 3
+     },
+     {
+      "d": "2026-11-16",
+      "v": 6
+     },
+     {
+      "d": "2026-11-23",
+      "v": 3
+     },
+     {
+      "d": "2026-11-30",
+      "v": 5
+     },
+     {
+      "d": "2026-12-07",
+      "v": 3
+     },
+     {
+      "d": "2026-12-14",
+      "v": 5
+     },
+     {
+      "d": "2026-12-21",
+      "v": 1
+     }
+    ],
+    "trend": {
+     "change": -2,
+     "over": "8 weeks",
+     "high_52": 9,
+     "low_52": 1
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "above_avg",
+     "k": 4,
+     "win": 8,
+     "h": 2,
+     "window_n": 71,
+     "window_hits": null,
+     "model_p": 0.27,
+     "expected": 3,
+     "sd": 1.7,
+     "threshold": 4,
+     "backtest": {
+      "n": 58,
+      "ok": true,
+      "base": 0.35,
+      "brier_model": 0.251,
+      "brier_base": 0.226,
+      "skill": -0.112,
+      "hit_rate": 0.638
+     },
+     "weight": 0,
+     "base_rate": 0.35,
+     "final_p": 0.35
+    },
+    "resolution": "Counts papers submitted to arXiv from 2027-01-04 to 2027-01-10 (UTC) whose abstract matches the search. Yes if the count is above the average of the last 8 weeks. Papers cross-listed or withdrawn later are not recounted."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-29-arxiv-llm",
+   "made": "2026-12-29",
+   "resolves": "2027-01-12",
+   "kind": "indicator",
+   "indicator": "arxiv-llm",
+   "domain": "research",
+   "label": "arXiv papers on language models",
+   "term": "arxiv-llm",
+   "h_steps": 2,
+   "target_date": "2027-01-04",
+   "threshold": 810,
+   "direction": "above_avg",
+   "p": 0.5,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will arXiv receive more than 810 papers on language models in the week starting 4 January 2027, the average of the last 8 weeks?",
+   "context": {
+    "measure": {
+     "why": "Papers submitted to arXiv in a week whose abstracts mention language models. A measure of research activity in the area that dominates AI news, not of quality.",
+     "unit": "papers",
+     "source": {
+      "kind": "arxiv",
+      "query": "abs:\"language model\"",
+      "name": "arXiv, by submission date",
+      "url": "https://arxiv.org/"
+     },
+     "lag": null,
+     "freq": "weekly"
+    },
+    "latest": {
+     "date": "2026-12-21",
+     "value": 686
+    },
+    "history": [
+     {
+      "d": "2026-04-20",
+      "v": 820
+     },
+     {
+      "d": "2026-04-27",
+      "v": 750
+     },
+     {
+      "d": "2026-05-04",
+      "v": 1057
+     },
+     {
+      "d": "2026-05-11",
+      "v": 1120
+     },
+     {
+      "d": "2026-05-18",
+      "v": 971
+     },
+     {
+      "d": "2026-05-25",
+      "v": 1208
+     },
+     {
+      "d": "2026-06-01",
+      "v": 1044
+     },
+     {
+      "d": "2026-06-08",
+      "v": 841
+     },
+     {
+      "d": "2026-06-15",
+      "v": 771
+     },
+     {
+      "d": "2026-06-22",
+      "v": 762
+     },
+     {
+      "d": "2026-06-29",
+      "v": 784
+     },
+     {
+      "d": "2026-07-06",
+      "v": 644
+     },
+     {
+      "d": "2026-07-13",
+      "v": 618
+     },
+     {
+      "d": "2026-07-20",
+      "v": 621
+     },
+     {
+      "d": "2026-07-27",
+      "v": 848
+     },
+     {
+      "d": "2026-08-03",
+      "v": 937
+     },
+     {
+      "d": "2026-08-10",
+      "v": 701
+     },
+     {
+      "d": "2026-08-17",
+      "v": 660
+     },
+     {
+      "d": "2026-08-24",
+      "v": 882
+     },
+     {
+      "d": "2026-08-31",
+      "v": 882
+     },
+     {
+      "d": "2026-09-07",
+      "v": 707
+     },
+     {
+      "d": "2026-09-14",
+      "v": 780
+     },
+     {
+      "d": "2026-09-21",
+      "v": 1004
+     },
+     {
+      "d": "2026-09-28",
+      "v": 1556
+     },
+     {
+      "d": "2026-10-05",
+      "v": 1082
+     },
+     {
+      "d": "2026-10-12",
+      "v": 956
+     },
+     {
+      "d": "2026-10-19",
+      "v": 816
+     },
+     {
+      "d": "2026-10-26",
+      "v": 732
+     },
+     {
+      "d": "2026-11-02",
+      "v": 941
+     },
+     {
+      "d": "2026-11-09",
+      "v": 565
+     },
+     {
+      "d": "2026-11-16",
+      "v": 800
+     },
+     {
+      "d": "2026-11-23",
+      "v": 844
+     },
+     {
+      "d": "2026-11-30",
+      "v": 972
+     },
+     {
+      "d": "2026-12-07",
+      "v": 843
+     },
+     {
+      "d": "2026-12-14",
+      "v": 866
+     },
+     {
+      "d": "2026-12-21",
+      "v": 686
+     }
+    ],
+    "trend": {
+     "change": -46,
+     "over": "8 weeks",
+     "high_52": 1556,
+     "low_52": 414
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "above_avg",
+     "k": 4,
+     "win": 8,
+     "h": 2,
+     "window_n": 71,
+     "window_hits": null,
+     "model_p": 0.46,
+     "expected": 791.9,
+     "sd": 197.7,
+     "threshold": 810,
+     "backtest": {
+      "n": 58,
+      "ok": true,
+      "base": 0.5,
+      "brier_model": 0.254,
+      "brier_base": 0.25,
+      "skill": -0.017,
+      "hit_rate": 0.603
+     },
+     "weight": 0,
+     "base_rate": 0.5,
+     "final_p": 0.5
+    },
+    "resolution": "Counts papers submitted to arXiv from 2027-01-04 to 2027-01-10 (UTC) whose abstract matches the search. Yes if the count is above the average of the last 8 weeks. Papers cross-listed or withdrawn later are not recounted."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-29-arxiv-world-models",
+   "made": "2026-12-29",
+   "resolves": "2027-01-12",
+   "kind": "indicator",
+   "indicator": "arxiv-world-models",
+   "domain": "research",
+   "label": "arXiv papers on world models",
+   "term": "arxiv-world-models",
+   "h_steps": 2,
+   "target_date": "2027-01-04",
+   "threshold": 104,
+   "direction": "above_avg",
+   "p": 0.65,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will arXiv receive more than 104 papers on world models in the week starting 4 January 2027, the average of the last 8 weeks?",
+   "context": {
+    "measure": {
+     "why": "Papers submitted to arXiv in a week whose abstracts mention world models, models that learn how an environment changes in response to actions. A gauge of how fast the idea is spreading in research.",
+     "unit": "papers",
+     "source": {
+      "kind": "arxiv",
+      "query": "(abs:\"world model\" OR abs:\"world models\")",
+      "name": "arXiv, by submission date",
+      "url": "https://arxiv.org/"
+     },
+     "lag": null,
+     "freq": "weekly"
+    },
+    "latest": {
+     "date": "2026-12-21",
+     "value": 100
+    },
+    "history": [
+     {
+      "d": "2026-04-20",
+      "v": 32
+     },
+     {
+      "d": "2026-04-27",
+      "v": 33
+     },
+     {
+      "d": "2026-05-04",
+      "v": 53
+     },
+     {
+      "d": "2026-05-11",
+      "v": 78
+     },
+     {
+      "d": "2026-05-18",
+      "v": 52
+     },
+     {
+      "d": "2026-05-25",
+      "v": 52
+     },
+     {
+      "d": "2026-06-01",
+      "v": 63
+     },
+     {
+      "d": "2026-06-08",
+      "v": 67
+     },
+     {
+      "d": "2026-06-15",
+      "v": 62
+     },
+     {
+      "d": "2026-06-22",
+      "v": 66
+     },
+     {
+      "d": "2026-06-29",
+      "v": 64
+     },
+     {
+      "d": "2026-07-06",
+      "v": 40
+     },
+     {
+      "d": "2026-07-13",
+      "v": 44
+     },
+     {
+      "d": "2026-07-20",
+      "v": 46
+     },
+     {
+      "d": "2026-07-27",
+      "v": 51
+     },
+     {
+      "d": "2026-08-03",
+      "v": 59
+     },
+     {
+      "d": "2026-08-10",
+      "v": 59
+     },
+     {
+      "d": "2026-08-17",
+      "v": 46
+     },
+     {
+      "d": "2026-08-24",
+      "v": 55
+     },
+     {
+      "d": "2026-08-31",
+      "v": 51
+     },
+     {
+      "d": "2026-09-07",
+      "v": 51
+     },
+     {
+      "d": "2026-09-14",
+      "v": 65
+     },
+     {
+      "d": "2026-09-21",
+      "v": 98
+     },
+     {
+      "d": "2026-09-28",
+      "v": 164
+     },
+     {
+      "d": "2026-10-05",
+      "v": 130
+     },
+     {
+      "d": "2026-10-12",
+      "v": 119
+     },
+     {
+      "d": "2026-10-19",
+      "v": 76
+     },
+     {
+      "d": "2026-10-26",
+      "v": 64
+     },
+     {
+      "d": "2026-11-02",
+      "v": 69
+     },
+     {
+      "d": "2026-11-09",
+      "v": 50
+     },
+     {
+      "d": "2026-11-16",
+      "v": 111
+     },
+     {
+      "d": "2026-11-23",
+      "v": 112
+     },
+     {
+      "d": "2026-11-30",
+      "v": 157
+     },
+     {
+      "d": "2026-12-07",
+      "v": 103
+     },
+     {
+      "d": "2026-12-14",
+      "v": 129
+     },
+     {
+      "d": "2026-12-21",
+      "v": 100
+     }
+    ],
+    "trend": {
+     "change": 36,
+     "over": "8 weeks",
+     "high_52": 164,
+     "low_52": 13
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "above_avg",
+     "k": 4,
+     "win": 8,
+     "h": 2,
+     "window_n": 71,
+     "window_hits": null,
+     "model_p": 0.75,
+     "expected": 111.8,
+     "sd": 11.6,
+     "threshold": 104,
+     "backtest": {
+      "n": 58,
+      "ok": true,
+      "base": 0.65,
+      "brier_model": 0.287,
+      "brier_base": 0.226,
+      "skill": -0.271,
+      "hit_rate": 0.569
+     },
+     "weight": 0,
+     "base_rate": 0.65,
+     "final_p": 0.65
+    },
+    "resolution": "Counts papers submitted to arXiv from 2027-01-04 to 2027-01-10 (UTC) whose abstract matches the search. Yes if the count is above the average of the last 8 weeks. Papers cross-listed or withdrawn later are not recounted."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -31397,18 +32057,18 @@
     "mean_brier": 0.197
    },
    "indicator-v1": {
-    "resolved": 86,
+    "resolved": 89,
     "open": 18,
-    "mean_brier": 0.243
+    "mean_brier": 0.24
    }
   },
   "open": 26,
-  "resolved": 148,
+  "resolved": 151,
   "voided": 0,
-  "mean_brier": 0.236,
+  "mean_brier": 0.235,
   "benchmark_brier": 0.25,
   "skill": 0.06,
-  "mean_log_score": 0.665,
+  "mean_log_score": 0.662,
   "calibration": [
    {
     "range": "0-34%",
@@ -31418,7 +32078,7 @@
    },
    {
     "range": "34-67%",
-    "n": 129,
+    "n": 132,
     "mean_p": 0.48,
     "observed": 0.3
    },
