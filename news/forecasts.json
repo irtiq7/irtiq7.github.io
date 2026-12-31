@@ -30568,10 +30568,11 @@
     "resolution": "Uses the last value on or before 30 December 2026 (not older than four days) from S&P Dow Jones Indices, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 7331.44,
+   "brier": 0.372,
+   "log_score": 0.942,
+   "result_note": "The value was 7,331.44, against 7,378.44 at the start (-47)."
   },
   {
    "id": "f-2026-12-25-us-vix",
@@ -30787,10 +30788,11 @@
     "resolution": "Uses the last value on or before 30 December 2026 (not older than four days) from Chicago Board Options Exchange, via FRED. Yes if it is above the starting value."
    },
    "inputs": {},
-   "outcome": null,
-   "observed": null,
-   "brier": null,
-   "log_score": null
+   "outcome": 0,
+   "observed": 15.55,
+   "brier": 0.23,
+   "log_score": 0.654,
+   "result_note": "The value was 15.55, against 15.68 at the start (-0.13)."
   },
   {
    "id": "f-2026-12-28-trade-truce",
@@ -32521,6 +32523,444 @@
    "observed": null,
    "brier": null,
    "log_score": null
+  },
+  {
+   "id": "f-2026-12-31-us-stocks",
+   "made": "2026-12-31",
+   "resolves": "2027-01-12",
+   "kind": "indicator",
+   "indicator": "us-stocks",
+   "domain": "economy",
+   "label": "S&P 500 stock index",
+   "term": "us-stocks",
+   "h_steps": 1,
+   "target_date": "2027-01-06",
+   "threshold": 7331.44,
+   "direction": "higher",
+   "p": 0.61,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the S&P 500 stock index close higher on 6 January 2027 than on 30 December 2026 (7,331.44)?",
+   "context": {
+    "measure": {
+     "why": "An index of 500 large US companies, the usual shorthand for the stock market. These questions teach base rates: the index rises in more weeks than it falls, yet any single week is close to a coin flip.",
+     "unit": "points",
+     "source": {
+      "kind": "fred",
+      "series": "SP500",
+      "name": "S&P Dow Jones Indices, via FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+     },
+     "lag": "daily close",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-12-30",
+     "value": 7331.44
+    },
+    "history": [
+     {
+      "d": "2026-04-29",
+      "v": 7135.95
+     },
+     {
+      "d": "2026-05-06",
+      "v": 7365.12
+     },
+     {
+      "d": "2026-05-13",
+      "v": 7444.25
+     },
+     {
+      "d": "2026-05-20",
+      "v": 7432.97
+     },
+     {
+      "d": "2026-05-27",
+      "v": 7520.36
+     },
+     {
+      "d": "2026-06-03",
+      "v": 7553.68
+     },
+     {
+      "d": "2026-06-10",
+      "v": 7266.99
+     },
+     {
+      "d": "2026-06-17",
+      "v": 7420.1
+     },
+     {
+      "d": "2026-06-24",
+      "v": 7358.22
+     },
+     {
+      "d": "2026-07-01",
+      "v": 7483.23
+     },
+     {
+      "d": "2026-07-08",
+      "v": 7482.71
+     },
+     {
+      "d": "2026-07-15",
+      "v": 7572.4
+     },
+     {
+      "d": "2026-07-22",
+      "v": 7498.96
+     },
+     {
+      "d": "2026-07-29",
+      "v": 7316.15
+     },
+     {
+      "d": "2026-08-05",
+      "v": 7723.55
+     },
+     {
+      "d": "2026-08-12",
+      "v": 7748.5
+     },
+     {
+      "d": "2026-08-19",
+      "v": 7707.98
+     },
+     {
+      "d": "2026-08-26",
+      "v": 7675.7
+     },
+     {
+      "d": "2026-09-02",
+      "v": 7666.6
+     },
+     {
+      "d": "2026-09-09",
+      "v": 7636.36
+     },
+     {
+      "d": "2026-09-16",
+      "v": 7551.81
+     },
+     {
+      "d": "2026-09-23",
+      "v": 7706.03
+     },
+     {
+      "d": "2026-09-30",
+      "v": 7651.54
+     },
+     {
+      "d": "2026-10-07",
+      "v": 7801.77
+     },
+     {
+      "d": "2026-10-14",
+      "v": 7718.94
+     },
+     {
+      "d": "2026-10-21",
+      "v": 7757.17
+     },
+     {
+      "d": "2026-10-28",
+      "v": 7743.98
+     },
+     {
+      "d": "2026-11-04",
+      "v": 7688.62
+     },
+     {
+      "d": "2026-11-11",
+      "v": 7619.38
+     },
+     {
+      "d": "2026-11-18",
+      "v": 7323.63
+     },
+     {
+      "d": "2026-11-25",
+      "v": 7182.78
+     },
+     {
+      "d": "2026-12-02",
+      "v": 7401.26
+     },
+     {
+      "d": "2026-12-09",
+      "v": 7258.07
+     },
+     {
+      "d": "2026-12-16",
+      "v": 6974.08
+     },
+     {
+      "d": "2026-12-23",
+      "v": 7378.44
+     },
+     {
+      "d": "2026-12-30",
+      "v": 7331.44
+     }
+    ],
+    "trend": {
+     "change": -357.18,
+     "over": "8 weeks",
+     "high_52": 7801.77,
+     "low_52": 6575.32
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 514,
+     "window_hits": null,
+     "model_p": 0.5,
+     "expected": 7332.091,
+     "sd": 106.782,
+     "threshold": 7331.44,
+     "backtest": {
+      "n": 494,
+      "ok": true,
+      "base": 0.607,
+      "brier_model": 0.26,
+      "brier_base": 0.238,
+      "skill": -0.091,
+      "hit_rate": 0.52
+     },
+     "weight": 0,
+     "base_rate": 0.607,
+     "final_p": 0.61
+    },
+    "resolution": "Uses the last value on or before 6 January 2027 (not older than four days) from S&P Dow Jones Indices, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
+  },
+  {
+   "id": "f-2026-12-31-us-vix",
+   "made": "2026-12-31",
+   "resolves": "2027-01-11",
+   "kind": "indicator",
+   "indicator": "us-vix",
+   "domain": "economy",
+   "label": "VIX volatility index",
+   "term": "us-vix",
+   "h_steps": 1,
+   "target_date": "2027-01-05",
+   "threshold": 15.55,
+   "direction": "higher",
+   "p": 0.48,
+   "model": "indicator-v1",
+   "basis": "indicator",
+   "question": "Will the VIX volatility index close higher on 5 January 2027 than on 29 December 2026 (15.55)?",
+   "context": {
+    "measure": {
+     "why": "The market's expected swing in US stocks over the next 30 days, drawn from option prices and often called the fear gauge. Low readings mean calm, spikes mean investors are paying for protection.",
+     "unit": "points",
+     "source": {
+      "kind": "fred",
+      "series": "VIXCLS",
+      "name": "Chicago Board Options Exchange, via FRED",
+      "url": "https://fred.stlouisfed.org/series/VIXCLS"
+     },
+     "lag": "daily close",
+     "freq": "daily"
+    },
+    "latest": {
+     "date": "2026-12-29",
+     "value": 15.55
+    },
+    "history": [
+     {
+      "d": "2026-04-28",
+      "v": 17.83
+     },
+     {
+      "d": "2026-05-05",
+      "v": 17.38
+     },
+     {
+      "d": "2026-05-12",
+      "v": 17.99
+     },
+     {
+      "d": "2026-05-19",
+      "v": 18.06
+     },
+     {
+      "d": "2026-05-26",
+      "v": 17.01
+     },
+     {
+      "d": "2026-06-02",
+      "v": 15.77
+     },
+     {
+      "d": "2026-06-09",
+      "v": 19.87
+     },
+     {
+      "d": "2026-06-16",
+      "v": 16.41
+     },
+     {
+      "d": "2026-06-23",
+      "v": 19.49
+     },
+     {
+      "d": "2026-06-30",
+      "v": 16.45
+     },
+     {
+      "d": "2026-07-07",
+      "v": 16.13
+     },
+     {
+      "d": "2026-07-14",
+      "v": 16.5
+     },
+     {
+      "d": "2026-07-21",
+      "v": 17.05
+     },
+     {
+      "d": "2026-07-28",
+      "v": 18.21
+     },
+     {
+      "d": "2026-08-04",
+      "v": 16.5
+     },
+     {
+      "d": "2026-08-11",
+      "v": 15.28
+     },
+     {
+      "d": "2026-08-18",
+      "v": 15.84
+     },
+     {
+      "d": "2026-08-25",
+      "v": 15.45
+     },
+     {
+      "d": "2026-09-01",
+      "v": 16.34
+     },
+     {
+      "d": "2026-09-08",
+      "v": 15.72
+     },
+     {
+      "d": "2026-09-15",
+      "v": 17.2
+     },
+     {
+      "d": "2026-09-22",
+      "v": 14.21
+     },
+     {
+      "d": "2026-09-29",
+      "v": 16.04
+     },
+     {
+      "d": "2026-10-06",
+      "v": 15.01
+     },
+     {
+      "d": "2026-10-13",
+      "v": 15.27
+     },
+     {
+      "d": "2026-10-20",
+      "v": 17.31
+     },
+     {
+      "d": "2026-10-27",
+      "v": 17.52
+     },
+     {
+      "d": "2026-11-03",
+      "v": 20.83
+     },
+     {
+      "d": "2026-11-10",
+      "v": 19.46
+     },
+     {
+      "d": "2026-11-17",
+      "v": 25.46
+     },
+     {
+      "d": "2026-11-24",
+      "v": 26.36
+     },
+     {
+      "d": "2026-12-01",
+      "v": 19.08
+     },
+     {
+      "d": "2026-12-08",
+      "v": 21.83
+     },
+     {
+      "d": "2026-12-15",
+      "v": 25.4
+     },
+     {
+      "d": "2026-12-22",
+      "v": 17.35
+     },
+     {
+      "d": "2026-12-29",
+      "v": 15.55
+     }
+    ],
+    "trend": {
+     "change": -5.28,
+     "over": "8 weeks",
+     "high_52": 26.95,
+     "low_52": 14.21
+    },
+    "reasoning": {
+     "method": "normal",
+     "q": "higher",
+     "k": 6,
+     "win": null,
+     "h": 1,
+     "window_n": 1923,
+     "window_hits": null,
+     "model_p": 0.37,
+     "expected": 14.724,
+     "sd": 2.449,
+     "threshold": 15.55,
+     "backtest": {
+      "n": 1903,
+      "ok": true,
+      "base": 0.479,
+      "brier_model": 0.27,
+      "brier_base": 0.25,
+      "skill": -0.081,
+      "hit_rate": 0.427
+     },
+     "weight": 0,
+     "base_rate": 0.479,
+     "final_p": 0.48
+    },
+    "resolution": "Uses the last value on or before 5 January 2027 (not older than four days) from Chicago Board Options Exchange, via FRED. Yes if it is above the starting value."
+   },
+   "inputs": {},
+   "outcome": null,
+   "observed": null,
+   "brier": null,
+   "log_score": null
   }
  ],
  "summary": {
@@ -32537,18 +32977,18 @@
     "mean_brier": 0.193
    },
    "indicator-v1": {
-    "resolved": 91,
+    "resolved": 93,
     "open": 18,
-    "mean_brier": 0.241
+    "mean_brier": 0.242
    }
   },
   "open": 22,
-  "resolved": 157,
+  "resolved": 159,
   "voided": 0,
-  "mean_brier": 0.233,
+  "mean_brier": 0.234,
   "benchmark_brier": 0.25,
-  "skill": 0.07,
-  "mean_log_score": 0.659,
+  "skill": 0.06,
+  "mean_log_score": 0.661,
   "calibration": [
    {
     "range": "0-34%",
@@ -32558,9 +32998,9 @@
    },
    {
     "range": "34-67%",
-    "n": 137,
+    "n": 139,
     "mean_p": 0.48,
-    "observed": 0.3
+    "observed": 0.29
    },
    {
     "range": "67-100%",
